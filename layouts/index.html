@@ -14,9 +14,9 @@
 {{- $summary := replace (replace (replace $live.left "{n}" (string (len $events))) "{what}" $first.what) "{time}" $firstTime -}}
 {{- $summary = printf "%s %s" (index $live.greet 0) $summary -}}
 {{- $members := 4 -}}
-{{- $monthly := partial "money.html" (dict "amount" 1.99 "lang" $lang) -}}
-{{- $perHead := partial "money.html" (dict "amount" (div 1.99 $members) "lang" $lang) -}}
-{{- $zero := cond (eq $lang "en") "€0" "0 €" -}}
+{{- $monthly := partial "money.html" (dict "amount" $price.amount_month "lang" $lang "currency" $price.currency) -}}
+{{- $perHead := partial "money.html" (dict "amount" (div (float $price.amount_month) $members) "lang" $lang "currency" $price.currency) -}}
+{{- $zero := cond (eq $price.currency "DKK") "0 kr." (cond (eq $lang "en") "€0" "0 €") -}}
 
 <section class="wrap hero">
   <div class="hero-copy">
@@ -193,7 +193,7 @@
         <h3>{{ $price.family_title }}<span class="price-trial">{{ $price.trial }}</span></h3>
         <span class="price-figure"><span data-price-amount>{{ $monthly }}</span><span class="price-unit" data-price-unit>{{ $price.per_month }}</span></span>
         <p class="copy" data-price-note>{{ $price.month_note }}</p>
-        <noscript><p class="copy">{{ replace $price.year_note "{m}" (partial "money.html" (dict "amount" (div 19.99 12) "lang" $lang)) }}</p></noscript>
+        <noscript><p class="copy">{{ partial "money.html" (dict "amount" $price.amount_year "lang" $lang "currency" $price.currency) }} {{ $price.per_year }} · {{ replace $price.year_note "{m}" (partial "money.html" (dict "amount" (div (float $price.amount_year) 12) "lang" $lang "currency" $price.currency)) }}</p></noscript>
         <div class="per-head">
           <span class="per-head-line" data-per-head aria-live="polite">{{ replace (replace $price.per_head "{n}" (string $members)) "{p}" $perHead }}</span>
           <span class="stepper js-only">
@@ -204,7 +204,9 @@
       </div>
     </div>
     <div class="pricing-cta">{{ partial "appstore-button.html" (dict "page" . "ct" "web-pricing") }}</div>
+    <p class="price-fine">{{ $price.region_note }}</p>
     <p class="price-fine">{{ $price.trial_note }} {{ $price.trial_end }} {{ $price.no_sub }}</p>
+    <p class="price-fine">{{ $price.renewal_note }}</p>
   </div>
 </section>
 
@@ -260,7 +262,7 @@
   "colors" $colors
   "live" $live
   "demo" (dict "draft" $demo.draft "fresh" $demo.fresh "fam" $demo.fam "priv" $demo.priv)
-  "price" (dict "perMonth" $price.per_month "perYear" $price.per_year "monthNote" $price.month_note "yearNote" $price.year_note "perHead" $price.per_head)
+  "price" (dict "currency" $price.currency "amountMonth" $price.amount_month "amountYear" $price.amount_year "perMonth" $price.per_month "perYear" $price.per_year "monthNote" $price.month_note "yearNote" $price.year_note "perHead" $price.per_head)
 }}
 <script type="application/json" id="tt-data">{{ $data | jsonify | safeJS }}</script>
 {{ end }}

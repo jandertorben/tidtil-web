@@ -14,7 +14,7 @@ faq:
   - q: "Skal mit barn have en konto?"
     a: "Nej. TidTil har ingen egen brugerkonto – hverken til dig eller dit barn. Appen bruger Apples iCloud- og CloudKit-infrastruktur."
   - q: "Skal hvert familiemedlem have et abonnement?"
-    a: "Nej. Ét familieabonnement dækker jeres familie: 1,99 € om måneden eller 19,99 € om året."
+    a: "Nej. Ét familieabonnement dækker jeres familie: 19,00 kr. om måneden eller 149,00 kr. om året i den danske App Store."
   - q: "Ser børnene alle aftaler?"
     a: "Kun de aftaler, der er synlige for familien. Ved oprettelsen vælger I, om en aftale forbliver privat eller er synlig for familien."
 ---
@@ -37,7 +37,7 @@ Når I opretter en aftale, besvarer I dermed det spørgsmål, familielivet i vir
 
 Barnet behøver hverken en egen iPhone eller et separat login: TidTil har **ingen egen brugerkonto** og intet ekstra kodeord – til nogen i familien. Til cloud-funktionerne bruger appen Apples iCloud- og CloudKit-infrastruktur.
 
-Prisen bliver også ved ét enkelt abonnement: Familiedeling koster 1,99 € om måneden eller 19,99 € om året, og **ét abonnement dækker hele jeres familie**. Hvert medlem behøver ikke sit eget.
+Prisen bliver også ved ét enkelt abonnement: Familiedeling koster 19,00 kr. om måneden eller 149,00 kr. om året i den danske App Store, og **ét abonnement dækker hele jeres familie**. Hvert medlem behøver ikke sit eget.
 
 ## Privat forbliver stadig privat
 

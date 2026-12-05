@@ -59,7 +59,7 @@ TidTil isn't meant to replace a full calendar app – it's deliberately leaner. 
 <tr><th></th><th>TidTil</th><th>Apple Calendar</th><th>Google Calendar</th><th>FamCal</th></tr>
 </thead>
 <tbody>
-<tr><td>Price (family)</td><td>€1.99/month or €19.99/year</td><td>Free</td><td>Free</td><td>Free with in-app purchases, several subscription and purchase tiers from €3.99<sup>3</sup></td></tr>
+<tr><td>Price (family)</td><td>€1.99/month or €19.99/year (German App Store)</td><td>Free</td><td>Free</td><td>Free with in-app purchases, several subscription and purchase tiers from €3.99<sup>3</sup></td></tr>
 <tr><td>Private/shared per event</td><td>Yes, for every event</td><td>No – the shared Family calendar is a separate calendar; there's no per-event visibility setting<sup>1,2</sup></td><td>Yes, with a caveat – members with edit permissions can still see events marked private<sup>4</sup></td><td>Not documented in official sources<sup>5,6</sup></td></tr>
 <tr><td>Family members without their own account</td><td>Yes, by name only</td><td>No – every member needs an Apple ID, including children (as a Child Account)<sup>7</sup></td><td>No – every member needs their own Google Account<sup>8</sup></td><td>Not documented in official sources<sup>5,6</sup></td></tr>
 <tr><td>Task lists, notes &amp; extras</td><td>Deliberately not included</td><td>Not part of the Calendar app (separate Reminders app)</td><td>Not part of the Calendar app (separate Tasks app)</td><td>Yes – tasks, notes, recipes, trip expenses and more<sup>6</sup></td></tr>
@@ -108,7 +108,7 @@ Yes. You can set an individual reminder for each event. There's also an optional
 
 ## TidTil for iPhone
 
-TidTil is free to use for personal events. Shared family syncing costs €1.99 per month or €19.99 per year; one subscription covers your family.
+TidTil is free to use for personal events. Shared family syncing costs €1.99 per month or €19.99 per year in the German App Store; one subscription covers your family.
 
 {{< appstore-button >}}
 

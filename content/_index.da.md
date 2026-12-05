@@ -116,6 +116,12 @@ stance:
   tidtil_text: "Aftaler, dagens overblik, familiemedlemmer og privat eller fælles. Åbn, overblik, opret – færdig."
 
 price:
+  currency: "DKK"
+  region: "DK"
+  amount_month: 19
+  amount_year: 149
+  region_note: "Priserne gælder i den danske App Store. Se din lokale App Store for priser i andre lande."
+  renewal_note: "Et betalt abonnement fornyes automatisk. Hvis du vil undgå fornyelse, skal du opsige senest 24 timer før udløb i indstillingerne for din Apple-konto."
   title: "Personlig er gratis. Del, når I har brug for det."
   personal_title: "TidTil Personlig"
   personal_text: "Dine egne aftaler på din enhed, også dem, du henter fra Apple Kalender. Altid."
@@ -125,14 +131,14 @@ price:
   year: "År"
   per_month: "/ måned"
   per_year: "/ år"
-  month_note: "1,99 € / måned · Kan opsiges månedligt. Én betaler for hele familien."
-  year_note: "19,99 € / år · Svarer til {m} om måneden. Kan opsiges når som helst, inden perioden slutter. Én betaler for hele familien."
+  month_note: "Én betaler for hele familien."
+  year_note: "Svarer til {m} om måneden. Én betaler for hele familien."
   per_head: "For {n} personer er det {p} pr. person pr. måned."
   fewer: "Færre"
   more: "Flere"
   trial_note: "Prøv gratis i 14 dage: engangsprøveperiode, ingen automatisk fornyelse."
   trial_end: "Prøveperioden slutter automatisk – ingen opsigelse nødvendig."
-  no_sub: "Uden abonnement bliver personlige aftaler på din enhed."
+  no_sub: "Dine personlige aftaler er fortsat gratis."
 
 privacy:
   title: "Privatliv er ikke ekstraudstyr."
@@ -157,13 +163,13 @@ faq:
   - q: "Skal jeg have en konto?"
     a: "Nej. Der er ingen separat brugerkonto og ingen ekstra adgangskode. TidTil bruger Apples iCloud- og CloudKit-infrastruktur."
   - q: "Skal hvert familiemedlem have et abonnement?"
-    a: "Nej. TidTil Familie koster 1,99 € pr. måned eller 19,99 € pr. år. Én betaler for hele familien."
+    a: "Nej. Kun den, der opretter familiedelingen, har brug for et abonnement. Inviterede familiemedlemmer betaler ikke særskilt. Se priserne i din lokale App Store."
   - q: "Kan jeg prøve TidTil Familie gratis?"
     a: "Ja, i 14 dage. Det er en engangsprøveperiode uden automatisk fornyelse."
   - q: "Hvad sker der uden abonnement?"
-    a: "TidTil er fortsat gratis på din enhed. Du kan blot ikke invitere familiemedlemmer eller synkronisere med dem."
+    a: "Dine personlige aftaler er fortsat gratis. Når familiens prøveperiode eller abonnement udløber, kan I stadig se eksisterende familieaftaler. Familiedeling skal være aktiv, før I kan dele nye aftaler."
   - q: "Hvor gemmes mine data?"
-    a: "I jeres iCloud. TidTil driver ingen servere til kalenderdata; intet analyseres til reklameformål."
+    a: "På din enhed og i Apples iCloud. Private aftaler bliver i dit eget område. Delte aftaler kan kun ses af inviterede medlemmer via iCloud-deling. TidTil driver ingen servere til kalenderdata."
   - q: "Kan børn uden iPhone være med?"
     a: "Ja. Opret dem én gang med navn, og tildel aftaler som til alle andre."
   - q: "Hvad betyder »privat«?"

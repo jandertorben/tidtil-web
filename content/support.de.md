@@ -22,12 +22,13 @@ Vielleicht hilft schon einer dieser Hinweise:
   bereits auf ihrem iPhone und müssen die Einladung angenommen haben. Der
   Einladungs-Link kann die App nicht selbst installieren – erst installieren,
   dann den Link antippen.
-- **Nichts wird synchronisiert?** Prüfe, ob auf allen Geräten dasselbe bzw. ein
-  angemeldetes iCloud-Konto aktiv ist und iCloud für TidTil erlaubt ist.
+- **Nichts wird synchronisiert?** Jedes Familienmitglied meldet sich mit seinem eigenen
+  Apple Account bei iCloud an. Prüft, ob iCloud für TidTil auf jedem iPhone
+  aktiviert ist und alle ihre Einladung angenommen haben.
 - **Erinnerungen kommen nicht?** Erlaube TidTil in den iPhone-Einstellungen unter
   „Mitteilungen" das Senden von Benachrichtigungen.
 
 ## Datenschutz
 
 Wie TidTil mit deinen Daten umgeht, liest du auf der [Datenschutz-Seite](../datenschutz/).
-Kurz: Alles bleibt in deiner persönlichen iCloud.
+Private Termine bleiben in deinem persönlichen iCloud-Bereich. Gemeinsame Termine sind für eingeladene Mitglieder in der iCloud-Familienfreigabe sichtbar.

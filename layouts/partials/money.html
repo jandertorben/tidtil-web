@@ -1,5 +1,6 @@
-{{- /* Preis im Format der Seitensprache: DE/DA „1,99 €“ (geschütztes Leerzeichen), EN „€1.99“. */ -}}
+{{- /* Preis im Format der Seitensprache: DE „1,99 €“, EN „€1.99“, DA „19,00 kr.“ (geschütztes Leerzeichen). */ -}}
 {{- $n := printf "%.2f" (float .amount) -}}
 {{- $s := printf "%s €" (replace $n "." ",") -}}
 {{- if eq .lang "en" }}{{ $s = printf "€%s" $n }}{{ end -}}
+{{- if eq .currency "DKK" }}{{ $s = printf "%s kr." (replace $n "." ",") }}{{ end -}}
 {{- return $s -}}

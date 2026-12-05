@@ -116,6 +116,12 @@ stance:
   tidtil_text: "Events, today’s overview, family members and private or shared. Open, glance, add – done."
 
 price:
+  currency: "EUR"
+  region: "DE"
+  amount_month: 1.99
+  amount_year: 19.99
+  region_note: "Prices shown are for the German App Store. Check your local App Store for pricing in your country."
+  renewal_note: "A paid subscription renews automatically. To prevent renewal, cancel at least 24 hours before the current period ends in your Apple Account settings."
   title: "Personal is free. Share when you need it."
   personal_title: "TidTil Personal"
   personal_text: "Your own events on your device, including those brought over from Apple Calendar. For good."
@@ -125,14 +131,14 @@ price:
   year: "Year"
   per_month: "/ month"
   per_year: "/ year"
-  month_note: "€1.99 / month · Cancel monthly. One person pays for the whole family."
-  year_note: "€19.99 / year · Works out at {m} a month. Cancel any time before the period ends. One person pays for the whole family."
+  month_note: "One person pays for the whole family."
+  year_note: "Works out at {m} a month. One person pays for the whole family."
   per_head: "For {n} people that’s {p} per person per month."
   fewer: "Fewer"
   more: "More"
   trial_note: "Try free for 14 days: a one-time trial, with no automatic renewal."
   trial_end: "The trial ends automatically – no need to cancel."
-  no_sub: "Without a subscription, personal events stay on your device."
+  no_sub: "Your personal events remain free."
 
 privacy:
   title: "Privacy is not an extra."
@@ -157,13 +163,13 @@ faq:
   - q: "Do I need an account?"
     a: "No. There is no separate user account and no extra password. TidTil uses Apple’s iCloud and CloudKit infrastructure."
   - q: "Does every family member need a subscription?"
-    a: "No. TidTil Family costs €1.99 per month or €19.99 per year. One person pays for the whole family."
+    a: "No. Only the person who sets up family sharing needs a subscription. Invited family members do not pay separately. Check your local App Store for prices."
   - q: "Can I try TidTil Family for free?"
     a: "Yes, for 14 days. It is a one-time trial with no automatic renewal."
   - q: "What happens without a subscription?"
-    a: "TidTil stays free on your device. You just can’t invite family members or sync with them."
+    a: "Your personal events remain free. When the family trial or subscription ends, existing family events remain readable. To share new events again, family sharing must be active."
   - q: "Where is my data stored?"
-    a: "In your iCloud. TidTil runs no servers for calendar data; nothing is analysed for advertising."
+    a: "On your device and in Apple’s iCloud. Private events stay in your personal area. Shared events are visible only to invited members through iCloud sharing. TidTil runs no servers for calendar data."
   - q: "Can children without an iPhone be included?"
     a: "Yes. Add them once by name and assign events like anyone else."
   - q: "What does “private” mean?"

@@ -59,7 +59,7 @@ TidTil ist kein Ersatz für einen vollständigen Kalender, sondern bewusst schla
 <tr><th></th><th>TidTil</th><th>Apple Kalender</th><th>Google Kalender</th><th>FamCal</th></tr>
 </thead>
 <tbody>
-<tr><td>Preis (Familie)</td><td>1,99&nbsp;€/Monat oder 19,99&nbsp;€/Jahr</td><td>Kostenlos</td><td>Kostenlos</td><td>Kostenlos mit In-App-Käufen, mehrere Abo- und Kaufstufen ab 3,99&nbsp;€<sup>3</sup></td></tr>
+<tr><td>Preis (Familie)</td><td>1,99&nbsp;€/Monat oder 19,99&nbsp;€/Jahr (deutscher App Store)</td><td>Kostenlos</td><td>Kostenlos</td><td>Kostenlos mit In-App-Käufen, mehrere Abo- und Kaufstufen ab 3,99&nbsp;€<sup>3</sup></td></tr>
 <tr><td>Privat/gemeinsam pro Termin wählbar</td><td>Ja, bei jedem Termin</td><td>Nein – der Familienkalender ist ein separater, gemeinsamer Kalender; keine Sichtbarkeits-Einstellung pro Termin<sup>1,2</sup></td><td>Ja, mit Einschränkung – Mitglieder mit Bearbeitungsrechten sehen als privat markierte Termine trotzdem<sup>4</sup></td><td>In offiziellen Quellen nicht dokumentiert<sup>5,6</sup></td></tr>
 <tr><td>Familienmitglieder ohne eigenen Account</td><td>Ja, nur mit Namen</td><td>Nein – jedes Mitglied benötigt eine Apple-ID, auch Kinder (als Kinder-Account)<sup>7</sup></td><td>Nein – jedes Mitglied benötigt ein eigenes Google-Konto<sup>8</sup></td><td>In offiziellen Quellen nicht dokumentiert<sup>5,6</sup></td></tr>
 <tr><td>Aufgabenlisten, Notizen &amp; Extras</td><td>Bewusst nicht enthalten</td><td>Nicht Teil der Kalender-App (separate Erinnerungen-App)</td><td>Nicht Teil der Kalender-App (separate Tasks-App)</td><td>Ja – u.&nbsp;a. Aufgaben, Notizen, Rezepte, Reisekosten<sup>6</sup></td></tr>
@@ -108,7 +108,7 @@ Ja. Für einzelne Termine könnt ihr jeweils eine Erinnerung einstellen. Zusätz
 
 ## TidTil für iPhone
 
-TidTil ist für persönliche Termine kostenlos nutzbar. Die gemeinsame Familiensynchronisierung kostet 1,99 € pro Monat oder 19,99 € pro Jahr; ein Abo reicht für eure Familie.
+TidTil ist für persönliche Termine kostenlos nutzbar. Die gemeinsame Familiensynchronisierung kostet 1,99 € pro Monat oder 19,99 € pro Jahr (deutscher App Store); ein Abo reicht für eure Familie.
 
 {{< appstore-button >}}
 

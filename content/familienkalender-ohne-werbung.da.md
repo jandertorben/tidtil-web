@@ -16,7 +16,7 @@ faq:
   - q: "Hvor ligger mine aftaler?"
     a: "TidTil driver ingen egne servere til jeres kalenderdata. Cloud-funktionerne bygger på Apples iCloud- og CloudKit-infrastruktur."
   - q: "Er TidTil gratis?"
-    a: "På din egen enhed er TidTil gratis at bruge. Kun familiedeling med fælles synkronisering koster 1,99 € om måneden eller 19,99 € om året – og ét abonnement dækker hele familien."
+    a: "På din egen enhed er TidTil gratis at bruge. Kun familiedeling med fælles synkronisering koster 19,00 kr. om måneden eller 149,00 kr. om året i den danske App Store – og ét abonnement dækker hele familien."
 ---
 
 ## En familiekalender uden reklamer
@@ -49,7 +49,7 @@ Hvordan det ser ud i hverdagen, kan I læse på siden [Familiekalender til iPhon
 
 På jeres egen enhed er TidTil gratis også fremover: opret og administrér aftaler, og se dem i dagsoverblikket, helt uden abonnement.
 
-Det eneste, der koster, er **familiedeling**, hvor I kan invitere familiemedlemmer og synkronisere aftaler med hinanden: 1,99 € om måneden eller 19,99 € om året. Ét abonnement dækker hele familien – hvert medlem behøver ikke sit eget.
+Det eneste, der koster, er **familiedeling**, hvor I kan invitere familiemedlemmer og synkronisere aftaler med hinanden: 19,00 kr. om måneden eller 149,00 kr. om året i den danske App Store. Ét abonnement dækker hele familien – hvert medlem behøver ikke sit eget.
 
 ## Hvem det betyder noget for
 
