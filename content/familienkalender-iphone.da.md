@@ -59,7 +59,7 @@ TidTil skal ikke erstatte en fuld kalender-app – det er bevidst enklere. Denne
 <tr><th></th><th>TidTil</th><th>Apple Kalender</th><th>Google Kalender</th><th>FamCal</th></tr>
 </thead>
 <tbody>
-<tr><td>Pris (familie)</td><td>1,99&nbsp;€/måned eller 19,99&nbsp;€/år</td><td>Gratis</td><td>Gratis</td><td>Gratis med køb i appen, flere abonnements- og købsniveauer fra 3,99&nbsp;€<sup>3</sup></td></tr>
+<tr><td>Pris (familie)</td><td>19,00&nbsp;kr./måned eller 149,00&nbsp;kr./år (dansk App Store)</td><td>Gratis</td><td>Gratis</td><td>Gratis med køb i appen, flere abonnements- og købsniveauer fra 3,99&nbsp;€<sup>3</sup></td></tr>
 <tr><td>Privat/fælles pr. aftale</td><td>Ja, for hver aftale</td><td>Nej – familiekalenderen er en separat, fælles kalender; ingen synlighedsindstilling pr. aftale<sup>1,2</sup></td><td>Ja, med forbehold – medlemmer med redigeringsrettigheder kan stadig se aftaler markeret som private<sup>4</sup></td><td>Ikke dokumenteret i officielle kilder<sup>5,6</sup></td></tr>
 <tr><td>Familiemedlemmer uden egen konto</td><td>Ja, kun med navn</td><td>Nej – hvert medlem skal have et Apple-ID, også børn (som børnekonto)<sup>7</sup></td><td>Nej – hvert medlem skal have sin egen Google-konto<sup>8</sup></td><td>Ikke dokumenteret i officielle kilder<sup>5,6</sup></td></tr>
 <tr><td>Opgavelister, notater &amp; ekstra</td><td>Bevidst ikke inkluderet</td><td>Ikke del af Kalender-appen (separat Påmindelser-app)</td><td>Ikke del af Kalender-appen (separat Tasks-app)</td><td>Ja – bl.&nbsp;a. opgaver, notater, opskrifter, rejseudgifter<sup>6</sup></td></tr>
@@ -108,7 +108,7 @@ Ja. I kan indstille en individuel påmindelse for hver aftale. Der findes desude
 
 ## TidTil til iPhone
 
-TidTil kan bruges gratis til personlige aftaler. Fælles familiesynkronisering koster 1,99 € om måneden eller 19,99 € om året; ét abonnement dækker jeres familie.
+TidTil kan bruges gratis til personlige aftaler. Fælles familiesynkronisering koster 19,00 kr. om måneden eller 149,00 kr. om året i den danske App Store; ét abonnement dækker jeres familie.
 
 {{< appstore-button >}}
 

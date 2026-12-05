@@ -15,7 +15,7 @@ faq:
   - q: "Do I need an account?"
     a: "No. TidTil has no account of its own and no extra password. The app uses Apple's iCloud and CloudKit infrastructure for its cloud features."
   - q: "What does TidTil Family cost?"
-    a: "€1.99 per month or €19.99 per year. One person pays for the whole family. Try free for 14 days: a one-time trial, with no automatic renewal."
+    a: "€1.99 per month or €19.99 per year in the German App Store. One person pays for the whole family. Try free for 14 days: a one-time trial, with no automatic renewal."
   - q: "Is TidTil free on my own device?"
     a: "Yes. On your own device TidTil stays free to use. Family sharing with shared syncing is the paid part."
   - q: "Does TidTil have a shopping list?"
@@ -52,7 +52,7 @@ These are individual reviews, not a description of FamilyWall’s product. Famil
 <tr><td>Pop-ups</td><td>None</td><td>1-star complaint of 5 Nov 2026 about upgrade offers that arrived as an urgent message. A subscription is not mentioned there<sup>2</sup></td></tr>
 <tr><td>Account of its own</td><td>None. Sync via iCloud</td><td>Not sourced here</td></tr>
 <tr><td>Ad tracking</td><td>None</td><td>Not sourced here</td></tr>
-<tr><td>Price (family)</td><td>TidTil Family: €1.99/month or €19.99/year. One person pays for the whole family</td><td>Not sourced here</td></tr>
+<tr><td>Price (family)</td><td>TidTil Family: €1.99/month or €19.99/year (German App Store). One person pays for the whole family</td><td>Not sourced here</td></tr>
 <tr><td>Shopping list</td><td>Not included</td><td>Not sourced here</td></tr>
 <tr><td>Bringing a calendar over</td><td>No import of a calendar from another app. A one-off import of events from Apple Calendar: title, start and end</td><td>Not sourced here</td></tr>
 </tbody>
@@ -81,7 +81,7 @@ TidTil runs **no servers of its own for your calendar data**.
 
 On your own device TidTil stays free to use: create and manage events and see them in the daily overview, with no subscription.
 
-The paid part is **family sharing**, which lets you invite family members and sync events with each other. TidTil Family costs €1.99 per month or €19.99 per year. One person pays for the whole family.
+The paid part is **family sharing**, which lets you invite family members and sync events with each other. TidTil Family costs €1.99 per month or €19.99 per year in the German App Store. One person pays for the whole family.
 
 Try free for 14 days: a one-time trial, with no automatic renewal. The trial ends automatically – no need to cancel.
 

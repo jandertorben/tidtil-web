@@ -16,7 +16,7 @@ faq:
   - q: "Wo liegen meine Termine?"
     a: "TidTil betreibt keine eigenen Server für eure Kalenderdaten. Die vorgesehenen Cloud-Funktionen basieren auf Apples iCloud- und CloudKit-Infrastruktur."
   - q: "Ist TidTil kostenlos?"
-    a: "Auf dem eigenen Gerät bleibt TidTil kostenlos nutzbar. Nur die Familienfreigabe mit gemeinsamer Synchronisierung kostet 1,99 € pro Monat oder 19,99 € pro Jahr – ein Abo reicht für die ganze Familie."
+    a: "Auf dem eigenen Gerät bleibt TidTil kostenlos nutzbar. Nur die Familienfreigabe mit gemeinsamer Synchronisierung kostet 1,99 € pro Monat oder 19,99 € pro Jahr (deutscher App Store) – ein Abo reicht für die ganze Familie."
 ---
 
 ## Ein Familienkalender ohne Werbung
@@ -49,7 +49,7 @@ Wie das im Alltag aussieht, steht auf der Seite [Familienkalender fürs iPhone](
 
 Auf dem eigenen Gerät bleibt TidTil dauerhaft kostenlos: Termine anlegen, verwalten und im Tagesüberblick sehen, ohne Abo.
 
-Kostenpflichtig ist nur die **Familienfreigabe**, mit der ihr Familienmitglieder einladen und Termine untereinander synchronisieren könnt: 1,99 € pro Monat oder 19,99 € pro Jahr. Ein Abo reicht für eure gesamte Familie – nicht jedes Mitglied braucht ein eigenes.
+Kostenpflichtig ist nur die **Familienfreigabe**, mit der ihr Familienmitglieder einladen und Termine untereinander synchronisieren könnt: 1,99 € pro Monat oder 19,99 € pro Jahr (deutscher App Store). Ein Abo reicht für eure gesamte Familie – nicht jedes Mitglied braucht ein eigenes.
 
 ## Für wen das wichtig ist
 

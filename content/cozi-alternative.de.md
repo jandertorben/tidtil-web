@@ -15,7 +15,7 @@ faq:
   - q: "Brauche ich ein Benutzerkonto?"
     a: "Nein. Für TidTil gibt es kein eigenes Benutzerkonto und kein zusätzliches Passwort. Die App nutzt Apples iCloud- und CloudKit-Infrastruktur für die vorgesehenen Cloud-Funktionen."
   - q: "Was kostet TidTil Familie?"
-    a: "1,99 € pro Monat oder 19,99 € pro Jahr. Einer zahlt für die ganze Familie. 14 Tage gratis testen: einmalige Testphase, keine automatische Verlängerung."
+    a: "1,99 € pro Monat oder 19,99 € pro Jahr (deutscher App Store). Einer zahlt für die ganze Familie. 14 Tage gratis testen: einmalige Testphase, keine automatische Verlängerung."
   - q: "Ist TidTil auf dem eigenen Gerät kostenlos?"
     a: "Ja. Auf dem eigenen Gerät bleibt TidTil kostenlos nutzbar. Kostenpflichtig ist die Familienfreigabe mit gemeinsamer Synchronisierung."
   - q: "Hat TidTil eine Einkaufsliste?"
@@ -52,7 +52,7 @@ Das sind Erfahrungsberichte einzelner Nutzer, keine Beschreibung des Angebots vo
 <tr><td>Pop-ups</td><td>Keine</td><td>Beschwerde über ein wiederkehrendes Pop-up zum kostenpflichtigen Angebot (4 Sterne, 11.10.2026)<sup>2</sup></td></tr>
 <tr><td>Eigenes Konto</td><td>Keines. Synchronisierung über iCloud</td><td>Hier nicht belegt</td></tr>
 <tr><td>Werbe-Tracking</td><td>Keines</td><td>Hier nicht belegt</td></tr>
-<tr><td>Preis (Familie)</td><td>TidTil Familie: 1,99&nbsp;€/Monat oder 19,99&nbsp;€/Jahr. Einer zahlt für die ganze Familie</td><td>Hier nicht belegt</td></tr>
+<tr><td>Preis (Familie)</td><td>TidTil Familie: 1,99&nbsp;€/Monat oder 19,99&nbsp;€/Jahr (deutscher App Store). Einer zahlt für die ganze Familie</td><td>Hier nicht belegt</td></tr>
 <tr><td>Einkaufsliste</td><td>Nicht enthalten</td><td>Hier nicht belegt</td></tr>
 <tr><td>Kalender übernehmen</td><td>Keinen Kalender aus einer anderen App. Einmalig Termine aus dem Apple Kalender: Titel, Beginn und Ende</td><td>Hier nicht belegt</td></tr>
 </tbody>
@@ -82,7 +82,7 @@ TidTil betreibt **keine eigenen Server für eure Kalenderdaten**.
 
 Auf dem eigenen Gerät bleibt TidTil kostenlos nutzbar: Termine anlegen, verwalten und im Tagesüberblick sehen, ohne Abo.
 
-Kostenpflichtig ist die **Familienfreigabe**, mit der ihr Familienmitglieder einladen und Termine untereinander synchronisieren könnt. TidTil Familie kostet 1,99 € pro Monat oder 19,99 € pro Jahr. Einer zahlt für die ganze Familie.
+Kostenpflichtig ist die **Familienfreigabe**, mit der ihr Familienmitglieder einladen und Termine untereinander synchronisieren könnt. TidTil Familie kostet 1,99 € pro Monat oder 19,99 € pro Jahr (deutscher App Store). Einer zahlt für die ganze Familie.
 
 14 Tage gratis testen: einmalige Testphase, keine automatische Verlängerung. Der Test endet automatisch – keine Kündigung nötig.
 

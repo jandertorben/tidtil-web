@@ -16,7 +16,7 @@ faq:
   - q: "Where is my data stored?"
     a: "TidTil runs no servers of its own for your calendar data. The cloud features are based on Apple's iCloud and CloudKit infrastructure."
   - q: "Is TidTil free?"
-    a: "On your own device TidTil stays free to use. Only family sharing with shared syncing costs €1.99 per month or €19.99 per year – and one subscription covers the whole family."
+    a: "On your own device TidTil stays free to use. Only family sharing with shared syncing costs €1.99 per month or €19.99 per year in the German App Store – and one subscription covers the whole family."
 ---
 
 ## A family calendar without ads
@@ -49,7 +49,7 @@ For how that works day to day, see [Family Calendar for iPhone](/family-calendar
 
 On your own device TidTil stays free for good: create and manage events and see them in the daily overview, no subscription needed.
 
-The only paid part is **family sharing**, which lets you invite family members and sync events with each other: €1.99 per month or €19.99 per year. One subscription covers your entire family – not every member needs their own.
+The only paid part is **family sharing**, which lets you invite family members and sync events with each other: €1.99 per month or €19.99 per year in the German App Store. One subscription covers your entire family – not every member needs their own.
 
 ## Who this matters for
 

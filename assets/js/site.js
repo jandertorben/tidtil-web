@@ -96,6 +96,7 @@
 
   var money = function (n) {
     var s = n.toFixed(2);
+    if (T.price.currency === "DKK") return s.replace(".", ",") + " kr.";
     return T.lang === "en" ? "€" + s : s.replace(".", ",") + " €";
   };
   var dur = function (m) {
@@ -239,10 +240,10 @@
 
   function renderPrice() {
     var yearly = bill === "y";
-    if (amountEl) amountEl.textContent = money(yearly ? 19.99 : 1.99);
+    if (amountEl) amountEl.textContent = money(yearly ? T.price.amountYear : T.price.amountMonth);
     if (unitEl) unitEl.textContent = yearly ? T.price.perYear : T.price.perMonth;
-    if (noteEl) noteEl.textContent = yearly ? fill(T.price.yearNote, { m: money(19.99 / 12) }) : T.price.monthNote;
-    if (perHeadEl) perHeadEl.textContent = fill(T.price.perHead, { n: members, p: money((yearly ? 19.99 / 12 : 1.99) / members) });
+    if (noteEl) noteEl.textContent = yearly ? fill(T.price.yearNote, { m: money(T.price.amountYear / 12) }) : T.price.monthNote;
+    if (perHeadEl) perHeadEl.textContent = fill(T.price.perHead, { n: members, p: money((yearly ? T.price.amountYear / 12 : T.price.amountMonth) / members) });
     billBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.bill === bill)); });
     stepBtns.forEach(function (b) {
       b.disabled = +b.dataset.members < 0 ? members <= 2 : members >= 10;

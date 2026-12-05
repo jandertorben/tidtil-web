@@ -21,12 +21,13 @@ Måske hjælper et af disse råd allerede:
 - **Aftaler vises ikke hos familien?** Alle involverede skal have TidTil
   installeret på deres iPhone i forvejen og have accepteret invitationen.
   Invitationslinket kan ikke selv installere appen – installer først, tryk så på linket.
-- **Intet synkroniseres?** Tjek, at der er logget ind med en iCloud-konto, som er aktiv på alle
-  enheder, og at iCloud er tilladt for TidTil.
+- **Intet synkroniseres?** Hvert familiemedlem logger ind på iCloud med sin egen
+  Apple-konto. Tjek, at iCloud er slået til for TidTil på hver iPhone,
+  og at alle har accepteret deres invitation.
 - **Påmindelser kommer ikke?** Tillad TidTil at sende notifikationer i iPhone-
   indstillingerne under "Meddelelser".
 
 ## Privatliv
 
 Hvordan TidTil behandler dine data, kan du læse på [Privatliv-siden](../privatliv/).
-Kort sagt: Alt bliver i din personlige iCloud.
+Private aftaler bliver i dit eget iCloud-område. Delte aftaler kan ses af de inviterede medlemmer via iCloud-deling.

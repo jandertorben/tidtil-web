@@ -119,6 +119,12 @@ stance:
   tidtil_text: "Termine, Tagesüberblick, Familienmitglieder und privat oder gemeinsam. Öffnen, Überblick, eintragen – fertig."
 
 price:
+  currency: "EUR"
+  region: "DE"
+  amount_month: 1.99
+  amount_year: 19.99
+  region_note: "Die angezeigten Preise gelten im deutschen App Store. Andere Länder können abweichen."
+  renewal_note: "Ein abgeschlossenes Abo verlängert sich automatisch. Um das zu verhindern, kündige es mindestens 24 Stunden vor Ablauf über deine Apple-Account-Einstellungen."
   title: "Persönlich kostenlos. Gemeinsam, wenn ihr es braucht."
   personal_title: "TidTil Persönlich"
   personal_text: "Eigene Termine auf deinem Gerät, auch aus dem Apple Kalender übernommen. Dauerhaft."
@@ -128,14 +134,14 @@ price:
   year: "Jahr"
   per_month: "/ Monat"
   per_year: "/ Jahr"
-  month_note: "1,99 € / Monat · Monatlich kündbar. Einer zahlt für die ganze Familie."
-  year_note: "19,99 € / Jahr · Entspricht {m} im Monat. Kündbar zum Ende der Laufzeit. Einer zahlt für die ganze Familie."
+  month_note: "Einer zahlt für die ganze Familie."
+  year_note: "Entspricht {m} im Monat. Einer zahlt für die ganze Familie."
   per_head: "Bei {n} Personen sind das {p} pro Kopf und Monat."
   fewer: "Weniger"
   more: "Mehr"
   trial_note: "14 Tage gratis testen: einmalige Testphase, keine automatische Verlängerung."
   trial_end: "Der Test endet automatisch – keine Kündigung nötig."
-  no_sub: "Ohne Abo bleiben persönliche Termine auf deinem Gerät erhalten."
+  no_sub: "Deine persönlichen Termine bleiben kostenlos."
 
 privacy:
   title: "Privat ist kein Extra."
@@ -160,13 +166,13 @@ faq:
   - q: "Brauche ich ein Konto?"
     a: "Nein. Es gibt kein eigenes Benutzerkonto und kein zusätzliches Passwort. TidTil nutzt Apples iCloud- und CloudKit-Infrastruktur."
   - q: "Braucht jedes Familienmitglied ein Abo?"
-    a: "Nein. TidTil Familie kostet 1,99 €/Monat oder 19,99 €/Jahr. Einer zahlt für die ganze Familie."
+    a: "Nein. Nur wer die Familienfreigabe einrichtet, braucht das Abo. Eingeladene Familienmitglieder zahlen nicht extra. Die Preise für dein Land siehst du im App Store."
   - q: "Kann ich TidTil Familie kostenlos testen?"
     a: "Ja, 14 Tage gratis. Es ist eine einmalige Testphase ohne automatische Verlängerung."
   - q: "Was passiert ohne Abo?"
-    a: "TidTil bleibt auf deinem Gerät kostenlos. Ohne Familienabo kannst du nur keine Familienmitglieder einladen und keine Termine mit ihnen teilen."
+    a: "Deine persönlichen Termine bleiben kostenlos. Wenn der Test oder das Abo der Familienfreigabe endet, bleiben bestehende Familientermine lesbar. Neue Termine könnt ihr erst mit aktiver Familienfreigabe wieder miteinander teilen."
   - q: "Wo liegen meine Daten?"
-    a: "In eurer iCloud. TidTil betreibt keine eigenen Server für Kalenderdaten; nichts wird zu Werbezwecken ausgewertet."
+    a: "Auf deinem Gerät und in Apples iCloud. Private Termine bleiben in deinem persönlichen Bereich. Gemeinsame Termine sind nur für eingeladene Mitglieder in der iCloud-Familienfreigabe sichtbar. TidTil betreibt keine eigenen Server für Kalenderdaten."
   - q: "Können Kinder ohne iPhone dabei sein?"
     a: "Ja. Einmal mit Namen anlegen, dann ganz normal Termine zuordnen."
   - q: "Was bedeutet „privat“?"

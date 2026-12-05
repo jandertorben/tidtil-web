@@ -82,6 +82,7 @@
 </script>
 
 {{ if .IsHome }}
+{{- $price := .Params.price }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -95,9 +96,9 @@
   "image": {{ $ogImage | jsonify | safeJS }},
   "screenshot": {{ printf "img/2.6/hero-tag-%s.webp" .Site.Language.Lang | absURL | jsonify | safeJS }},
   "offers": [
-    {"@type":"Offer","name":{{ i18n "offer_name_personal" | jsonify | safeJS }},"price":"0","priceCurrency":"EUR"},
-    {"@type":"Offer","name":{{ i18n "offer_name_family_monthly" | jsonify | safeJS }},"price":"1.99","priceCurrency":"EUR"},
-    {"@type":"Offer","name":{{ i18n "offer_name_family_yearly" | jsonify | safeJS }},"price":"19.99","priceCurrency":"EUR"}
+    {"@type":"Offer","name":{{ i18n "offer_name_personal" | jsonify | safeJS }},"price":"0","priceCurrency":{{ $price.currency | jsonify | safeJS }},"eligibleRegion":{{ $price.region | jsonify | safeJS }}},
+    {"@type":"Offer","name":{{ i18n "offer_name_family_monthly" | jsonify | safeJS }},"price":{{ $price.amount_month | jsonify | safeJS }},"priceCurrency":{{ $price.currency | jsonify | safeJS }},"eligibleRegion":{{ $price.region | jsonify | safeJS }}},
+    {"@type":"Offer","name":{{ i18n "offer_name_family_yearly" | jsonify | safeJS }},"price":{{ $price.amount_year | jsonify | safeJS }},"priceCurrency":{{ $price.currency | jsonify | safeJS }},"eligibleRegion":{{ $price.region | jsonify | safeJS }}}
   ],
   "inLanguage": {{ .Site.Language.Lang | jsonify | safeJS }},
   "publisher": {"@type":"Person","name":"Torben Jander"}

@@ -14,7 +14,7 @@ faq:
   - q: "Braucht mein Kind ein eigenes Konto?"
     a: "Nein. TidTil hat kein eigenes Benutzerkonto – weder für dich noch für dein Kind. Die App nutzt Apples iCloud- und CloudKit-Infrastruktur."
   - q: "Braucht jedes Familienmitglied ein Abo?"
-    a: "Nein. Ein Familienabo reicht für eure Familie: 1,99 € pro Monat oder 19,99 € pro Jahr."
+    a: "Nein. Ein Familienabo reicht für eure Familie: 1,99 € pro Monat oder 19,99 € pro Jahr (deutscher App Store)."
   - q: "Sehen die Kinder alle Termine?"
     a: "Nur die Termine, die für die Familie sichtbar sind. Beim Anlegen entscheidet ihr bei jedem Termin, ob er privat bleibt oder für die Familie sichtbar ist."
 ---
@@ -37,7 +37,7 @@ Beim Anlegen eines Termins beantwortet ihr damit die Frage, um die es im Familie
 
 Für das Kind braucht ihr weder ein eigenes iPhone noch einen eigenen Zugang: TidTil hat **kein eigenes Benutzerkonto** und kein zusätzliches Passwort – für niemanden in der Familie. Für die vorgesehenen Cloud-Funktionen nutzt die App Apples iCloud- und CloudKit-Infrastruktur.
 
-Auch preislich bleibt es bei einem einzigen Abo: Die Familienfreigabe kostet 1,99 € pro Monat oder 19,99 € pro Jahr, und **ein Abo reicht für eure gesamte Familie**. Nicht jedes Mitglied braucht ein eigenes.
+Auch preislich bleibt es bei einem einzigen Abo: Die Familienfreigabe kostet 1,99 € pro Monat oder 19,99 € pro Jahr (deutscher App Store), und **ein Abo reicht für eure gesamte Familie**. Nicht jedes Mitglied braucht ein eigenes.
 
 ## Privat bleibt trotzdem privat
 

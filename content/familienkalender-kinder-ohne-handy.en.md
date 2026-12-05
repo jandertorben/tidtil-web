@@ -14,7 +14,7 @@ faq:
   - q: "Does my child need an account?"
     a: "No. TidTil has no account of its own – neither for you nor for your child. The app uses Apple's iCloud and CloudKit infrastructure."
   - q: "Does every family member need a subscription?"
-    a: "No. One family subscription covers your family: €1.99 per month or €19.99 per year."
+    a: "No. One family subscription covers your family: €1.99 per month or €19.99 per year in the German App Store."
   - q: "Do the children see every event?"
     a: "Only the events that are visible to the family. When creating an event you decide whether it stays private or is visible to the family."
 ---
@@ -37,7 +37,7 @@ Creating an event therefore answers the question family life actually revolves a
 
 Your child needs neither an iPhone of their own nor a separate login: TidTil has **no account of its own** and no extra password – for anyone in the family. For its cloud features the app uses Apple's iCloud and CloudKit infrastructure.
 
-The price stays a single subscription too: family sharing costs €1.99 per month or €19.99 per year, and **one subscription covers your entire family**. Not every member needs their own.
+The price stays a single subscription too: family sharing costs €1.99 per month or €19.99 per year in the German App Store, and **one subscription covers your entire family**. Not every member needs their own.
 
 ## Private still stays private
 
