@@ -1,7 +1,7 @@
 ---
 title: "Privacy"
 slug: "privacy"
-updated: "15 November 2026"
+updated: "6 December 2026"
 description: "Privacy at TidTil – transparent information about the app and website."
 ---
 
@@ -234,7 +234,9 @@ The following are processed:
 
 These reports are stored in the **public database of our iCloud container**. Only we as the provider have access, in order to reply to you and fix the problem; other users of the app cannot view your report. The legal basis is Art. 6(1)(f) GDPR (legitimate interest in fixing errors and improving the app), or your consent through deliberate submission.
 
-**Not transmitted** are your name, your profile photo, your events or the data of your family members. Please do not include personal data in the text that is not necessary for handling your request.
+CloudKit assigns a pseudonymous creator ID to each report. This links the text, technical details and any attached screenshot to the same iCloud account within TidTil. The ID does not tell us your name or email address.
+
+TidTil does not automatically include your name, profile photo, events or family members’ details. When writing your message or choosing a screenshot, check which personal details you want to share with us.
 
 We keep reports only as long as needed to process them. On request we will delete your report — simply write to the address given below.
 

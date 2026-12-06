@@ -1,7 +1,7 @@
 ---
 title: "Privatliv"
 slug: "privatliv"
-updated: "15. november 2026"
+updated: "6. december 2026"
 description: "Privatliv hos TidTil – transparent information om appen og hjemmesiden."
 ---
 
@@ -234,7 +234,9 @@ Følgende behandles:
 
 Disse meldinger gemmes i den **offentlige database i vores iCloud-container**. Kun vi som udbyder har adgang, så vi kan svare dig og rette fejlen; andre brugere af appen kan ikke se din melding. Retsgrundlaget er art. 6, stk. 1, litra f, i GDPR (legitim interesse i fejlretning og forbedring af appen) eller dit samtykke ved bevidst indsendelse.
 
-**Overføres ikke:** dit navn, dit profilbillede, dine aftaler eller dine familiemedlemmers data. Undlad venligst at angive personoplysninger i teksten, som ikke er nødvendige for behandlingen.
+CloudKit knytter hver melding til et pseudonymt bruger-id. Det forbinder teksten, de tekniske oplysninger og et eventuelt skærmbillede med den samme iCloud-konto i TidTil. Id'et oplyser hverken dit navn eller din e-mailadresse.
+
+TidTil tilføjer ikke automatisk dit navn, dit profilbillede, dine aftaler eller oplysninger om dine familiemedlemmer. Tjek, hvilke personoplysninger du ønsker at dele, når du skriver din besked eller vælger et skærmbillede.
 
 Vi opbevarer kun meldinger, så længe det er nødvendigt for at behandle dem. På anmodning sletter vi din melding — skriv blot til adressen nedenfor.
 

@@ -1,7 +1,7 @@
 ---
 title: "Datenschutz"
 slug: "datenschutz"
-updated: "15. November 2026"
+updated: "6. Dezember 2026"
 description: "Datenschutz bei TidTil: lokale Speicherung, iCloud/CloudKit, TidTil Familie, Käufe, Feedback und Website transparent erklärt."
 ---
 
@@ -234,7 +234,9 @@ Dabei werden verarbeitet:
 
 Diese Meldungen werden in der **öffentlichen Datenbank unseres iCloud-Containers** gespeichert. Zugriff darauf haben ausschließlich wir als Anbieter, um dir zu antworten und den Fehler zu beheben; andere Nutzer der App können deine Meldung nicht einsehen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Fehlerbehebung und Verbesserung der App) bzw. deine Einwilligung durch das bewusste Absenden.
 
-**Nicht übermittelt werden** dein Name, dein Profilfoto, deine Termine sowie die Daten deiner Familienmitglieder. Bitte gib im Text keine personenbezogenen Daten an, die für die Bearbeitung nicht erforderlich sind.
+CloudKit ordnet jede Meldung einer pseudonymen Erstellerkennung zu. Dadurch lassen sich Text, technische Angaben und ein angehängter Screenshot demselben iCloud-Konto innerhalb von TidTil zuordnen. Aus der Kennung erhalten wir weder deinen Namen noch deine E-Mail-Adresse.
+
+TidTil fügt deinen Namen, dein Profilfoto, deine Termine und Angaben zu Familienmitgliedern nicht automatisch hinzu. Achte beim Schreiben und bei der Auswahl eines Screenshots darauf, welche persönlichen Angaben du mit uns teilst.
 
 Wir speichern die Meldungen nur so lange, wie es zur Bearbeitung erforderlich ist. Auf Wunsch löschen wir deine Meldung – schreib uns dazu einfach an die unten genannte Adresse.
 
