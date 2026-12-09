@@ -90,6 +90,8 @@ soon:
       text: "Wer größere Schrift eingestellt hat, sieht die Termine in der Tagesansicht jetzt mit mehr Platz."
     - title: "Alles im Profil"
       text: "Familie und Einladungen, der Kalender mit Arbeitswoche, Feiertagen und Import sowie die Einstellungen liegen jetzt gesammelt im Profil. Dort schaltest du auch den Tagesüberblick am Morgen ein oder aus."
+    - title: "Siri versteht mehr"
+      text: "Siri erkennt mehr Formulierungen, um einen Termin anzulegen, zum Beispiel „Mit TidTil einen Termin anlegen“."
     - title: "Weiter dabei aus 2.6"
       text: "Kalenderimport aus dem Apple Kalender, Früh- oder Spätschicht am Profilkreis, Feiertage für dein Bundesland, die Woche im Querformat und das iPhone Duo quer aufgeklappt."
 
