@@ -89,6 +89,8 @@ soon:
       text: "Bruger du større tekst, får aftalerne i dagsvisningen nu mere plads."
     - title: "Alt samlet i profilen"
       text: "Familie og invitationer, kalenderen med arbejdsuge og import samt indstillingerne er nu samlet i profilen. Her slår du også dagsoverblikket om morgenen til eller fra."
+    - title: "Siri forstår mere"
+      text: "Siri genkender flere måder at oprette en aftale på, f.eks. »Opret en aftale med TidTil«."
     - title: "Stadig med fra 2.6"
       text: "Kalenderimport fra Apple Kalender, tidlig eller sen vagt ved profilcirklen, ugen på tværs og iPhone Duo foldet ud på tværs."
 

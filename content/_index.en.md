@@ -89,6 +89,8 @@ soon:
       text: "If you use larger text, events in the day view now get more room."
     - title: "Everything in your profile"
       text: "Family and invitations, the calendar with work week and import, and your settings are now gathered in your profile. That is also where you turn the morning overview on or off."
+    - title: "Siri understands more"
+      text: "Siri recognises more ways to add an event, such as “Add an event with TidTil”."
     - title: "Still here from 2.6"
       text: "Calendar import from Apple Calendar, early or late shift on your profile circle, your week in landscape and iPhone Duo opened in landscape."
 
