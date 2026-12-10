@@ -1,4 +1,4 @@
-<footer class="site-footer">
+<footer class="site-footer{{ if .IsHome }} is-night{{ end }}">
   <div class="wrap footer-inner">
     <div class="footer-brand">
       <span class="brand"><img src="{{ "img/tidtil-icon-light.png" | relURL }}" alt="" width="28" height="28" loading="lazy">TidTil</span>
@@ -37,5 +37,8 @@
       <a href="mailto:{{ .Site.Params.email }}">{{ i18n "nav_contact" }}</a>
     </nav>
   </div>
-  <div class="wrap footer-copy">© {{ now.Year }} TidTil</div>
+  <div class="wrap footer-copy">© {{ now.Year }} TidTil
+    {{- /* Pflicht-Hinweis laut Apple-Marketing-Richtlinien. Bleibt englisch: Übersetzungen bräuchten Apples Freigabe. */}}
+    <p class="footer-legal" lang="en">Apple, the Apple logo, iPhone, iPad, iCloud and Siri are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc., registered in the U.S. and other countries.</p>
+  </div>
 </footer>

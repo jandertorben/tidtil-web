@@ -375,3 +375,52 @@ html:not(.js) .js-only{display:none!important}
 /* 404 */
 .error-page{padding-bottom:clamp(72px,8vw,120px)}
 .error-page .doc-head{border-bottom:0}
+
+/* ---------- v3 · Ein Tag, eine Seite ----------
+   Die Seite läuft wie ein Tag in der App: Uhrzeiten statt Nummern,
+   die Jetzt-Linie aus der Tagesansicht, die Kreise aus dem App-Icon,
+   und am Ende wird es Abend. */
+:root{--logo-sage:#5e8a6c;--logo-gold:#c8a764;--logo-bronze:#5c4218}
+
+/* Uhrzeit über einem Abschnitt */
+.clock{flex:none;font-family:var(--serif);font-size:clamp(24px,2.2vw,32px);font-weight:400;line-height:1;color:var(--dim);font-feature-settings:"tnum" 1,"lnum" 1;display:flex;align-items:center;gap:16px}
+.clock::after{content:"";flex:0 0 48px;height:1px;background:currentColor;opacity:.6}
+.clock-dark{color:var(--sand)}
+
+/* Hero: Kreise + echtes iPhone */
+.hero{align-items:center}
+.hero-art{flex:1 1 420px;max-width:600px;position:relative;aspect-ratio:1/1.05;display:grid;place-items:center}
+.hero-art .circles{position:absolute;inset:4% 2%;width:96%;height:auto}
+.hero-phone{position:relative;width:clamp(190px,42%,260px);height:auto;filter:drop-shadow(0 28px 36px rgba(29,23,20,.28))}
+@media (prefers-reduced-motion:no-preference){
+  .hero-art .circles circle,.hero-art .circles path{transform-box:fill-box;transform-origin:center;animation:tt-rise 1.2s cubic-bezier(.2,.7,.2,1) both}
+  .hero-art .circles circle:nth-child(2){animation-delay:.12s}
+  .hero-art .circles path{animation-delay:.24s}
+}
+@keyframes tt-rise{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+
+/* Jetzt-Linie, wie in der Tagesansicht */
+.now-line{display:flex;align-items:center;gap:12px;padding-bottom:clamp(40px,5vw,72px)}
+.now-dot{width:10px;height:10px;border-radius:50%;background:var(--logo-bronze);flex:none}
+.now-rule{flex:1;height:1px;background:var(--logo-bronze)}
+.now-tag{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--logo-bronze);background:var(--sand-tint);padding:4px 10px}
+
+/* Zeit für uns: goldener Kreis hinter dem iPhone */
+.zeit-art{flex:0 1 460px;width:min(100%,460px);aspect-ratio:1/1.05;position:relative;display:grid;place-items:center}
+.zeit-art::before{content:"";position:absolute;width:82%;aspect-ratio:1;left:2%;top:6%;border-radius:50%;background:var(--logo-gold)}
+.zeit-art img{position:relative;width:clamp(180px,50%,240px);height:auto;filter:drop-shadow(0 28px 36px rgba(29,23,20,.28))}
+
+/* Am Ende wird es Abend: FAQ hell, dann Nacht in einem Stück */
+.privacy-band{border-bottom:1px solid var(--dark-rule)}
+.closing{background:var(--ink);color:var(--bg)}
+.closing-inner{padding-top:clamp(72px,9vw,128px);padding-bottom:clamp(72px,9vw,128px)}
+.closing-copy .circles{width:88px;height:88px}
+.closing-copy h2{color:var(--bg)}
+.closing .proof{color:var(--dark-text)}
+.site-footer.is-night{background:var(--ink);border-top:1px solid var(--dark-rule)}
+.site-footer.is-night,.site-footer.is-night a,.site-footer.is-night .brand{color:var(--bg)}
+.site-footer.is-night .footer-made,.site-footer.is-night .footer-copy{color:var(--dark-text)}
+.site-footer.is-night a:hover{color:var(--sand)}
+.footer-legal{margin-top:8px;font-size:12px;line-height:1.5;max-width:60em}
+.features-intro .clock,.pricing-head .clock{flex:1 0 100%;max-width:none}
+.h-display{font-size:clamp(44px,3vw + 36px,88px)}
