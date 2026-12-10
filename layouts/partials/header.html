@@ -3,7 +3,7 @@
 {{- $support := .Site.GetPage "support" -}}
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="{{ $home }}"><img src="{{ "img/tidtil-icon-light.png" | relURL }}" alt="" width="28" height="28">TidTil</a>
+    <a class="brand" href="{{ $home }}">{{ partial "app-icon.html" 32 }}TidTil</a>
 
     <nav class="site-nav" id="site-nav" aria-label="{{ i18n "nav_label" }}">
       <a href="{{ $home }}#features">{{ i18n "nav_features" }}</a>

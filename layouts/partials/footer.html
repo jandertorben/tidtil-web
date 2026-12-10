@@ -1,7 +1,7 @@
 <footer class="site-footer{{ if .IsHome }} is-night{{ end }}">
   <div class="wrap footer-inner">
     <div class="footer-brand">
-      <span class="brand"><img src="{{ "img/tidtil-icon-light.png" | relURL }}" alt="" width="28" height="28" loading="lazy">TidTil</span>
+      <span class="brand">{{ partial "app-icon.html" 31 }}TidTil</span>
       <span class="footer-made">{{ i18n "footer_made" }}</span>
       <nav class="footer-social" aria-label="{{ i18n "footer_social" }}">
         {{ $social := slice

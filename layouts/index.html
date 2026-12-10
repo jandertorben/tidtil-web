@@ -78,7 +78,7 @@
   <div class="feature-stack">
     {{- with index $r 0 }}
     <div class="feature">
-      <figure class="photo feature-photo"><img src="{{ .image | relURL }}"{{ if fileExists (printf "static/%s" (replace .image ".webp" "@2x.webp")) }} srcset="{{ .image | relURL }} 1x, {{ replace .image ".webp" "@2x.webp" | relURL }} 2x"{{ end }} alt="{{ .alt }}" width="{{ .width | default 1003 }}" height="{{ .height | default 1568 }}" loading="lazy" decoding="async"{{ with .position }} style="object-position:{{ . | safeCSS }}"{{ end }}></figure>
+      {{ partial "feature-media.html" (dict "row" . "tone" "sage" "cls" "feature-photo") }}
       <div class="feature-text">
         <h3 class="h-feature">{{ .title }}</h3>
         <p class="copy">{{ .text }}</p>
@@ -91,22 +91,20 @@
         <h3 class="h-feature">{{ .title }}</h3>
         <p class="copy">{{ .text }}</p>
       </div>
-      <figure class="photo feature-photo"><img src="{{ .image | relURL }}"{{ if fileExists (printf "static/%s" (replace .image ".webp" "@2x.webp")) }} srcset="{{ .image | relURL }} 1x, {{ replace .image ".webp" "@2x.webp" | relURL }} 2x"{{ end }} alt="{{ .alt }}" width="{{ .width | default 1122 }}" height="{{ .height | default 1402 }}" loading="lazy" decoding="async"></figure>
+      {{ partial "feature-media.html" (dict "row" . "tone" "gold" "cls" "feature-photo") }}
     </div>
     {{- end }}
     <div class="feature-pair">
       {{- with index $r 2 }}
       <div class="feature-card">
-        <figure class="photo"><img src="{{ .image | relURL }}"{{ if fileExists (printf "static/%s" (replace .image ".webp" "@2x.webp")) }} srcset="{{ .image | relURL }} 1x, {{ replace .image ".webp" "@2x.webp" | relURL }} 2x"{{ end }} alt="{{ .alt }}" width="{{ .width | default 1122 }}" height="{{ .height | default 1402 }}" loading="lazy" decoding="async"></figure>
+        {{ partial "feature-media.html" (dict "row" . "tone" "gold" "cls" "") }}
         <h3 class="h-feature-sm">{{ .title }}</h3>
         <p class="copy">{{ .text }}</p>
       </div>
       {{- end }}
       {{- with index $r 3 }}
-      {{- $src := .image -}}
-      {{- $src2 := replace $src ".webp" "@2x.webp" -}}
       <div class="feature-card">
-        <figure class="photo"><img src="{{ $src | relURL }}" srcset="{{ $src | relURL }} 1x, {{ $src2 | relURL }} 2x" alt="{{ .alt }}" width="{{ .width | default 740 }}" height="{{ .height | default 740 }}" loading="lazy" decoding="async"></figure>
+        {{ partial "feature-media.html" (dict "row" . "tone" "sage" "cls" "") }}
         <h3 class="h-feature-sm">{{ .title }}</h3>
         <p class="copy">{{ .text }}</p>
       </div>
