@@ -424,3 +424,17 @@ html:not(.js) .js-only{display:none!important}
 .footer-legal{margin-top:8px;font-size:12px;line-height:1.5;max-width:60em}
 .features-intro .clock,.pricing-head .clock{flex:1 0 100%;max-width:none}
 .h-display{font-size:clamp(44px,3vw + 36px,88px)}
+
+/* Icon als Vektor in Kopf und Fuß */
+.brand .app-icon{width:32px;height:32px;flex:none;display:block}
+
+/* Feature-Bilder: Gerät freigestellt vor einem Kreis aus dem App-Icon */
+.device{position:relative;display:grid;place-items:center;margin:0;padding:clamp(24px,4vw,48px) 0;min-width:0}
+.device::before{content:"";position:absolute;left:6%;top:50%;width:min(76%,440px);aspect-ratio:1;border-radius:50%;transform:translateY(-50%);background:var(--logo-sage)}
+.device-gold::before{background:var(--logo-gold)}
+.device img{position:relative;width:min(60%,290px);height:auto;filter:drop-shadow(0 26px 34px rgba(29,23,20,.26))}
+.device-wide::before{left:auto;right:4%;width:min(50%,360px)}
+.device-wide img{width:min(94%,680px)}
+.feature > .device{flex:1 1 520px}
+.feature-card .device{aspect-ratio:1/1}
+.feature-card .device img{width:min(52%,250px)}
