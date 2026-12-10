@@ -23,7 +23,7 @@
       {{- end }}
     </nav>
 
-    {{ partial "appstore-button.html" (dict "page" . "ct" "web-header") }}
+    {{- /* Kein Badge im Kopf: Apple empfiehlt ein Badge pro Layout, die Seiten haben eigene. */}}
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav lang-switch">
       <span class="nav-toggle-icon" aria-hidden="true"></span>
       <span class="visually-hidden">{{ i18n "nav_menu" }}</span>
