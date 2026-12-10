@@ -1,0 +1,7 @@
+{{- /* Die beiden Kreise aus dem App-Icon als Bildmotiv. Parameter: "light" oder "dark". Rein dekorativ. */ -}}
+{{- $dark := eq . "dark" -}}
+<svg class="circles" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false">
+  <circle cx="428" cy="432" r="336" fill="{{ cond $dark "#6b634c" "#5e8a6c" }}"/>
+  <circle cx="612" cy="600" r="320" fill="#c8a764"/>
+  <path d="M331.39 753.81A320 320 0 0 1 739.72 306.59A336 336 0 0 1 331.39 753.81Z" fill="{{ cond $dark "#f4e6be" "#5c4218" }}"/>
+</svg>

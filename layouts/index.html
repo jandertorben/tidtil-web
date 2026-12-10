@@ -31,12 +31,14 @@
       {{ partial "proof.html" $p.proof }}
     </div>
   </div>
-  <figure class="photo hero-photo">
-    {{- $hero := $p.hero_image | default "img/hero-familienalltag.webp" -}}
-    {{- $hero2 := replace $hero ".webp" "@2x.webp" -}}
-    <img src="{{ $hero | relURL }}"{{ if fileExists (printf "static/%s" $hero2) }} srcset="{{ $hero | relURL }} 1x, {{ $hero2 | relURL }} 2x"{{ end }} alt="{{ $p.hero_alt }}" width="{{ $p.hero_width | default 1024 }}" height="{{ $p.hero_height | default 1536 }}" loading="eager" fetchpriority="high">
+  {{- $phone := printf "img/2.7/phone-tag-%s.webp" $lang -}}
+  <figure class="hero-art">
+    {{ partial "circles.html" "light" }}
+    <img class="hero-phone" src="{{ $phone | relURL }}" srcset="{{ $phone | relURL }} 1x, {{ replace $phone ".webp" "@2x.webp" | relURL }} 2x" alt="{{ $p.hero_alt }}" width="248" height="520" loading="eager" fetchpriority="high">
   </figure>
 </section>
+
+<div class="wrap now-line" aria-hidden="true"><span class="now-dot"></span><span class="now-rule"></span><span class="now-tag">{{ $live.now }}</span></div>
 
 <section id="today" class="today" aria-labelledby="today-title">
   <div class="wrap today-inner">
@@ -69,6 +71,7 @@
 {{- $r := .rows }}
 <section id="features" class="wrap features">
   <div class="features-intro">
+    <p class="clock" aria-hidden="true">12:30</p>
     <h2 class="h-section">{{ .title }}</h2>
     <p class="copy">{{ .text }}</p>
   </div>
@@ -118,10 +121,12 @@
   <div class="feature">
     {{- $src := .image -}}
     {{- $src2 := replace $src ".webp" "@2x.webp" -}}
-    <figure class="photo feature-photo-phone">
-      <img src="{{ $src | relURL }}" srcset="{{ $src | relURL }} 1x, {{ $src2 | relURL }} 2x" alt="{{ .alt }}" width="{{ .width | default 740 }}" height="{{ .height | default 925 }}" loading="lazy" decoding="async">
+    {{- $zp := printf "img/2.7/phone-zeit-%s.webp" $lang }}
+    <figure class="zeit-art">
+      <img src="{{ $zp | relURL }}" srcset="{{ $zp | relURL }} 1x, {{ replace $zp ".webp" "@2x.webp" | relURL }} 2x" alt="{{ .alt }}" width="229" height="480" loading="lazy" decoding="async">
     </figure>
     <div class="feature-text">
+      <p class="clock" aria-hidden="true">17:00</p>
       <h2 id="zeit-title" class="h-section">{{ .title }}</h2>
       <p class="copy">{{ .text }}</p>
       <p class="zeit-note">{{ .note }}</p>
@@ -177,6 +182,7 @@
 <section id="pricing" class="pricing" aria-labelledby="pricing-title">
   <div class="wrap pricing-inner">
     <div class="pricing-head">
+      <p class="clock" aria-hidden="true">19:00</p>
       <h2 id="pricing-title" class="h-section">{{ $price.title }}</h2>
       <div class="bill-toggle js-only" role="group" aria-label="{{ $price.family_title }}">
         <button type="button" data-bill="m" aria-pressed="true">{{ $price.month }}</button>
@@ -210,10 +216,21 @@
   </div>
 </section>
 
+{{- with $p.faq }}
+<section id="faq" class="wrap faq">
+  <h2 class="h-section">{{ i18n "faq_title" }}</h2>
+  <div class="faq-list" data-faq>
+    {{- partial "faq.html" (dict "items" . "open" 0) }}
+    <p class="faq-end">{{ i18n "faq_end" }} <a href="mailto:{{ $.Site.Params.emailSupport }}">{{ $.Site.Params.emailSupport }}</a>.</p>
+  </div>
+</section>
+{{- end }}
+
 {{- with $p.privacy }}
 <section class="privacy-band">
   <div class="wrap privacy-inner">
     <div class="privacy-copy">
+      <p class="clock clock-dark" aria-hidden="true">21:00</p>
       <h2 class="h-section-lg">{{ .title }}</h2>
       <p>{{ .text }}</p>
       <a href="{{ ($.Site.GetPage "privacy").RelPermalink }}">{{ i18n "nav_privacy" }}</a>
@@ -227,25 +244,10 @@
 </section>
 {{- end }}
 
-{{- with $p.faq }}
-<section id="faq" class="wrap faq">
-  <h2 class="h-section">{{ i18n "faq_title" }}</h2>
-  <div class="faq-list" data-faq>
-    {{- partial "faq.html" (dict "items" . "open" 0) }}
-    <p class="faq-end">{{ i18n "faq_end" }} <a href="mailto:{{ $.Site.Params.emailSupport }}">{{ $.Site.Params.emailSupport }}</a>.</p>
-  </div>
-</section>
-{{- end }}
-
 <section class="closing">
-  <figure class="photo closing-photo">
-    {{- $close := $p.close.image | default "img/tidtil-header-clean.webp" -}}
-    {{- $close2 := replace $close ".webp" "@2x.webp" -}}
-    <img src="{{ $close | relURL }}"{{ if fileExists (printf "static/%s" $close2) }} srcset="{{ $close | relURL }} 1x, {{ $close2 | relURL }} 2x"{{ end }} alt="{{ $p.close.image_alt | default $p.hero_alt }}" width="{{ $p.close.image_width | default 1672 }}" height="{{ $p.close.image_height | default 941 }}" loading="lazy" decoding="async">
-  </figure>
   <div class="wrap closing-inner">
     <div class="closing-copy">
-      <img src="{{ "img/tidtil-icon-light.png" | relURL }}" alt="TidTil" width="88" height="88" loading="lazy">
+      {{ partial "circles.html" "dark" }}
       <h2 class="h-section-lg">{{ $p.close.title }}</h2>
     </div>
     <div class="closing-cta">
