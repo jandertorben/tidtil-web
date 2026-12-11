@@ -27,7 +27,7 @@ No data protection officer is currently designated because, based on the present
 - Event reminders and notifications about new family events are generated as **local iOS notifications**.
 - **TidTil Family** can be tried once free of charge for 14 days. The trial access ends automatically and does not convert into a paid subscription.
 - Purchases and subscriptions are handled through **Apple StoreKit/App Store**.
-- **Widgets** only show family events from a protected file on the device. **Siri** and the **app lock** (Face ID, Touch ID or device passcode) work through Apple's system features; TidTil never receives biometric data.
+- **Widgets** only show family events from a protected file on the device. **Siri** works through Apple's App Intents interface.
 - The website uses **no externally loaded web fonts, proprietary web analytics or advertising trackers**.
 
 ## 1. Privacy in the TidTil app
@@ -173,7 +173,6 @@ Some non-content settings are stored locally through Apple's `UserDefaults` / Sw
 - the “Work week” setting (early or late shift, reference week and individually changed weeks),
 - daily overview settings (on or off, time),
 - your choice regarding subscription statistics and technical timestamps that prevent an event from being sent more than once.
-- the app lock settings (on or off, waiting time before locking again).
 
 Holidays and work week are stored on this device only. They are neither shared with your family nor synchronised through iCloud/CloudKit.
 
@@ -254,7 +253,7 @@ TidTil offers Home Screen widgets (“Up Next” and “Family Today”). So tha
 
 **Private events and events from “Time for us” never appear in the widget.** Without a confirmed family share, the widget shows no events. The file is stored with the strictest iOS file protection (`complete`), so it can only be read while the device is unlocked, and it is not sent to us. The widget does not access iCloud itself. The event details are marked as private so that iOS can hide them on the Lock Screen.
 
-Please note: whatever a widget shows on the Home Screen is visible to anyone holding the unlocked device – even if the app lock (see 1.15) is turned on.
+Please note: whatever a widget shows on the Home Screen is visible to anyone holding the unlocked device.
 
 ### 1.13 Siri and Shortcuts
 
@@ -267,15 +266,6 @@ So that Siri can recognise family members by name, TidTil makes the **names of f
 Under “Good to know” there is a diagnostics view. It shows technical states of synchronisation and notifications, for example whether registering for notifications worked and when something was last received. This information is stored **only on your device**.
 
 The diagnostics contain no names and no event content, never the notification token in plain text, and at most the first six characters and the length of account identifiers. They only leave your device if you copy them to the clipboard yourself with “Copy all” and send them to us, for example by email.
-
-### 1.15 App lock (Face ID, Touch ID or device passcode)
-
-Under “Data & Sharing” you can protect TidTil with Face ID, Touch ID, Optic ID or your device passcode. The app lock is **off by default**.
-
-- The check is carried out by iOS through Apple's **LocalAuthentication** interface. TidTil only receives the result “successful” or “not successful”. **TidTil never receives face or fingerprint data**; it does not leave the device.
-- The check always falls back to the device passcode. Without a passcode the lock cannot be turned on; if the passcode is removed later, the lock turns itself off the next time you open the app.
-- Only your settings are stored (on or off, waiting time “Immediately”, “After 1 minute” or “After 15 minutes”), locally on the device. They are not synchronised.
-- The lock covers the app's interface, including the preview in the app switcher. It does not add any extra encryption; your data is protected by iOS file protection regardless (see 1.2). Synchronisation, reminders, notifications and widgets keep running and may still show event content.
 
 ## 2. Privacy on the TidTil website
 
@@ -321,7 +311,7 @@ Where the GDPR applies, we rely in particular on:
 - **Art. 6(1)(f) GDPR** where processing is necessary for secure and reliable website operation or handling general enquiries,
 - **Art. 6(1)(f) GDPR** where the start and status of the trial-access records are evaluated in aggregate to count how many trials were started and converted into a subscription.
 
-Where processing is triggered solely by an optional feature – such as selecting a profile photo, enabling a reminder, taking over events from Apple Calendar, inviting family members, adding a widget, adding an event with Siri or turning on the app lock – processing occurs only when you actively use that feature. If consent becomes legally required for a particular operation in the future, TidTil will request it separately.
+Where processing is triggered solely by an optional feature – such as selecting a profile photo, enabling a reminder, taking over events from Apple Calendar, inviting family members, adding a widget or adding an event with Siri – processing occurs only when you actively use that feature. If consent becomes legally required for a particular operation in the future, TidTil will request it separately.
 
 ## 5. Your rights
 

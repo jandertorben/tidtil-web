@@ -27,7 +27,7 @@ Ein Datenschutzbeauftragter ist derzeit nicht benannt, da nach der aktuellen Unt
 - Erinnerungen und Hinweise auf neue Familientermine werden als **lokale iOS-Mitteilungen** erzeugt.
 - **TidTil Familie** kann einmalig 14 Tage kostenlos getestet werden. Der Testzugang endet automatisch und wird nicht kostenpflichtig verlängert.
 - Käufe und Abonnements werden über **Apple StoreKit/App Store** abgewickelt.
-- **Widgets** zeigen nur Familientermine aus einer geschützten Datei auf dem Gerät. **Siri** und die **App-Sperre** (Face ID, Touch ID oder Gerätecode) arbeiten über Apples Systemfunktionen; TidTil erhält dabei keine biometrischen Daten.
+- **Widgets** zeigen nur Familientermine aus einer geschützten Datei auf dem Gerät. **Siri** arbeitet über Apples App-Intents-Schnittstelle.
 - Die Website verwendet **keine extern geladenen Webfonts, keine Webanalyse und keine Werbetracker**.
 
 ## 1. Datenschutz in der TidTil-App
@@ -173,7 +173,6 @@ Einige nicht-inhaltliche Einstellungen werden lokal über Apples `UserDefaults` 
 - die Einstellung „Arbeitswoche“ (Früh- oder Spätschicht, Bezugswoche und einzeln geänderte Wochen),
 - die Einstellungen für den Tagesüberblick (ein oder aus, Uhrzeit),
 - deine Entscheidung zur Abo-Statistik und technische Zeitstempel, damit ein Ereignis nicht mehrfach übermittelt wird.
-- die Einstellungen der App-Sperre (ein oder aus, Wartezeit bis zur erneuten Sperre).
 
 Feiertage und Arbeitswoche werden nur auf diesem Gerät gespeichert. Sie werden weder mit deiner Familie geteilt noch über iCloud/CloudKit synchronisiert.
 
@@ -254,7 +253,7 @@ TidTil bietet Widgets für den Home-Bildschirm („Als Nächstes“ und „Heute
 
 **Private Termine und Termine aus „Zeit für uns“ landen nie im Widget.** Ohne bestätigte Familienfreigabe zeigt das Widget keine Termine. Die Datei wird mit dem strengsten iOS-Dateischutz (`complete`) gespeichert, ist also nur bei entsperrtem Gerät lesbar, und wird nicht an uns übermittelt. Das Widget greift nicht selbst auf iCloud zu. Die Termindetails sind als privat gekennzeichnet, sodass iOS sie auf dem gesperrten Bildschirm ausblenden kann.
 
-Bitte beachte: Was ein Widget anzeigt, ist auf dem Home-Bildschirm für jeden sichtbar, der das entsperrte Gerät in der Hand hat – auch wenn die App-Sperre (siehe 1.15) eingeschaltet ist.
+Bitte beachte: Was ein Widget anzeigt, ist auf dem Home-Bildschirm für jeden sichtbar, der das entsperrte Gerät in der Hand hat.
 
 ### 1.13 Siri und Kurzbefehle
 
@@ -267,15 +266,6 @@ Damit Siri Familienmitglieder beim Namen erkennt, stellt TidTil Siri die **Namen
 Unter „Gut zu wissen“ gibt es eine Diagnose-Ansicht. Sie zeigt technische Zustände der Synchronisierung und der Mitteilungen, zum Beispiel ob die Anmeldung für Mitteilungen geklappt hat und wann zuletzt etwas empfangen wurde. Diese Angaben werden **nur auf deinem Gerät** gespeichert.
 
 Die Diagnose enthält keine Namen und keine Termininhalte, das Mitteilungs-Token nie im Klartext und von Konto-Kennungen höchstens die ersten sechs Zeichen und die Länge. Sie verlässt dein Gerät nur, wenn du sie selbst mit „Alles kopieren“ in die Zwischenablage legst und zum Beispiel per E-Mail an uns schickst.
-
-### 1.15 App-Sperre (Face ID, Touch ID oder Gerätecode)
-
-Unter „Daten & Freigabe“ kannst du TidTil mit Face ID, Touch ID, Optic ID oder dem Gerätecode schützen. Die App-Sperre ist **standardmäßig aus**.
-
-- Die Prüfung übernimmt iOS über Apples Schnittstelle **LocalAuthentication**. TidTil erhält nur das Ergebnis „erfolgreich“ oder „nicht erfolgreich“. **Gesichts- oder Fingerabdruckdaten erhält TidTil nie**; sie verlassen das Gerät nicht.
-- Es wird immer mit Rückfall auf den Gerätecode geprüft. Ohne Gerätecode lässt sich die Sperre nicht einschalten; wird der Code später entfernt, schaltet sie sich beim nächsten Öffnen aus.
-- Gespeichert werden nur deine Einstellungen (ein oder aus, Wartezeit „Sofort“, „Nach 1 Minute“ oder „Nach 15 Minuten“), lokal auf dem Gerät. Sie werden nicht synchronisiert.
-- Die Sperre verdeckt die Oberfläche der App, auch die Vorschau im App-Umschalter. Sie verschlüsselt nichts zusätzlich; deine Daten sind unabhängig davon durch den iOS-Dateischutz geschützt (siehe 1.2). Synchronisierung, Erinnerungen, Mitteilungen und Widgets laufen weiter und können Termininhalte weiterhin anzeigen.
 
 ## 2. Datenschutz auf der TidTil-Website
 
@@ -321,7 +311,7 @@ Soweit die DSGVO anwendbar ist, stützen wir die Verarbeitung insbesondere auf:
 - **Art. 6 Abs. 1 lit. f DSGVO**, soweit die Verarbeitung zur sicheren und zuverlässigen Bereitstellung der Website oder zur Bearbeitung allgemeiner Anfragen erforderlich ist,
 - **Art. 6 Abs. 1 lit. f DSGVO**, soweit Beginn und Status der Datensätze zum Testzugang in der Summe ausgewertet werden, um zu zählen, wie viele Tests gestartet und in ein Abo umgewandelt wurden.
 
-Soweit eine Verarbeitung ausschließlich durch eine freiwillige Funktion ausgelöst wird – etwa das Auswählen eines Profilfotos, das Aktivieren einer Erinnerung, das Übernehmen von Terminen aus Apple Kalender, das Einladen von Familienmitgliedern, das Hinzufügen eines Widgets, das Eintragen per Siri oder das Einschalten der App-Sperre – erfolgt die Verarbeitung nur, wenn du diese Funktion aktiv nutzt. Soweit für einzelne Vorgänge künftig eine Einwilligung erforderlich sein sollte, wird TidTil diese gesondert einholen.
+Soweit eine Verarbeitung ausschließlich durch eine freiwillige Funktion ausgelöst wird – etwa das Auswählen eines Profilfotos, das Aktivieren einer Erinnerung, das Übernehmen von Terminen aus Apple Kalender, das Einladen von Familienmitgliedern, das Hinzufügen eines Widgets oder das Eintragen per Siri – erfolgt die Verarbeitung nur, wenn du diese Funktion aktiv nutzt. Soweit für einzelne Vorgänge künftig eine Einwilligung erforderlich sein sollte, wird TidTil diese gesondert einholen.
 
 ## 5. Deine Rechte
 
