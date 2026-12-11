@@ -279,13 +279,15 @@ Yderligere oplysninger findes i GitHubs privatlivsinformation.
 
 ### 2.2 Lokalt hostede webfonts
 
-Skrifttyperne **EB Garamond** og **Jost**, der bruges på denne hjemmeside, leveres sammen med hjemmesiden via GitHub Pages. Visningen af skrifttyperne medfører derfor **ingen forbindelse til Google Fonts eller andre eksterne fonttjenester**.
+Skrifttyperne **Cormorant Garamond** og **Jost**, der bruges på denne hjemmeside, leveres sammen med hjemmesiden via GitHub Pages. Visningen af skrifttyperne medfører derfor **ingen forbindelse til Google Fonts eller andre eksterne fonttjenester**.
 
 Skriftfilerne anvendes under den respektive **SIL Open Font License (OFL)**. Licensteksterne leveres sammen med skriftfilerne.
 
 ### 2.3 Ingen egen webanalyse eller reklametrackere
 
 Vi bruger på nuværende tidspunkt **ingen egen webanalyse, Google Analytics, reklamecookies eller reklametrackere** på hjemmesiden.
+
+Hvis du i bunden af siden under „Udseende“ udtrykkeligt vælger „Lyst“ eller „Mørkt“, gemmer din browser dette valg lokalt på din enhed (localStorage, posten `tt-theme`), så siden ser ens ud ved dit næste besøg. Posten sendes hverken til os eller til tredjeparter og forsvinder, når du vælger „Automatisk“ eller sletter hjemmesidens data i din browser. Retsgrundlaget er § 25, stk. 2, nr. 2, i den tyske TDDDG, da lagringen er strengt nødvendig for den funktion, du udtrykkeligt har bedt om.
 
 ### 2.4 Kontakt via e-mail
 

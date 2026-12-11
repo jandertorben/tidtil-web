@@ -24,6 +24,44 @@
     });
   });
 
+  // ---------- Darstellung: Automatisch / Hell / Dunkel ----------
+  // Ohne Wahl folgt die Seite dem System (prefers-color-scheme). Eine Wahl
+  // setzt html[data-theme] und bleibt in localStorage; das kleine Skript im
+  // <head> setzt sie vor dem ersten Zeichnen, damit nichts aufblitzt.
+  var themeButtons = $$("[data-theme-set]");
+  if (themeButtons.length) {
+    var root = document.documentElement;
+    var metas = $$('meta[name="theme-color"]');
+    var barColor = { light: "#f5f1ea", dark: "#211f1b" };
+    var applyTheme = function (choice) {
+      if (choice === "light" || choice === "dark") {
+        root.setAttribute("data-theme", choice);
+        metas.forEach(function (m) { m.setAttribute("content", barColor[choice]); });
+      } else {
+        root.removeAttribute("data-theme");
+        metas.forEach(function (m) {
+          m.setAttribute("content", /dark/.test(m.getAttribute("media") || "") ? barColor.dark : barColor.light);
+        });
+      }
+      themeButtons.forEach(function (b) {
+        b.setAttribute("aria-pressed", b.getAttribute("data-theme-set") === (choice || "auto") ? "true" : "false");
+      });
+    };
+    var stored = null;
+    try { stored = localStorage.getItem("tt-theme"); } catch (e) {}
+    applyTheme(stored);
+    themeButtons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var choice = b.getAttribute("data-theme-set");
+        try {
+          if (choice === "auto") localStorage.removeItem("tt-theme");
+          else localStorage.setItem("tt-theme", choice);
+        } catch (e) {}
+        applyTheme(choice);
+      });
+    });
+  }
+
   // ---------- Schmale Navigation: Logo, App Store, Menü ----------
   // Ohne dieses Skript bleibt die Leiste aufgeklappt (html.no-js), die Links
   // sind also erreichbar. Mit Skript klappt ein Button sie auf.

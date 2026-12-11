@@ -37,7 +37,15 @@
       <a href="mailto:{{ .Site.Params.email }}">{{ i18n "nav_contact" }}</a>
     </nav>
   </div>
-  <div class="wrap footer-copy">© {{ now.Year }} TidTil
+  <div class="wrap footer-copy">
+    {{- /* Hell/Dunkel folgt dem System. Wer will, legt es hier fest (bleibt im Browser gespeichert). */}}
+    <div class="theme-switch js-only" role="group" aria-label="{{ i18n "theme_label" }}">
+      <span class="theme-switch-label" aria-hidden="true">{{ i18n "theme_label" }}</span>
+      <button type="button" data-theme-set="auto" aria-pressed="true">{{ i18n "theme_auto" }}</button>
+      <button type="button" data-theme-set="light" aria-pressed="false">{{ i18n "theme_light" }}</button>
+      <button type="button" data-theme-set="dark" aria-pressed="false">{{ i18n "theme_dark" }}</button>
+    </div>
+    © {{ now.Year }} TidTil
     {{- /* Pflicht-Hinweis laut Apple-Marketing-Richtlinien. Bleibt englisch: Übersetzungen bräuchten Apples Freigabe. */}}
     <p class="footer-legal" lang="en">Apple, the Apple logo, iPhone, iPad, iCloud and Siri are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc., registered in the U.S. and other countries.</p>
   </div>

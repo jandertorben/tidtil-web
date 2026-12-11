@@ -4,7 +4,8 @@
 {{- $live := $p.live -}}
 {{- $demo := $p.demo -}}
 {{- $price := $p.price -}}
-{{- $colors := slice "#84a383" "#6b645c" "#c4a466" "#b07a52" "#1d1714" -}}
+{{- /* Personenfarben als CSS-Variablen, damit sie im dunklen Modus mitgehen. */ -}}
+{{- $colors := slice "var(--sage)" "var(--dim)" "var(--person-gold)" "var(--clay)" "var(--ink)" -}}
 {{- $fmtTime := "%02d:%02d" -}}
 
 {{- /* Startzustand ohne JavaScript: der Tag vor dem ersten Termin, Monatspreis, 4 Personen. */ -}}

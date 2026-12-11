@@ -279,13 +279,15 @@ Weitere Informationen findest du in den Datenschutzinformationen von GitHub.
 
 ### 2.2 Lokale Webfonts
 
-Die auf dieser Website verwendeten Schriftarten **EB Garamond** und **Jost** werden zusammen mit der Website über GitHub Pages ausgeliefert. Beim Anzeigen der Schriften wird daher **keine Verbindung zu Google Fonts oder anderen externen Font-Diensten** hergestellt.
+Die auf dieser Website verwendeten Schriftarten **Cormorant Garamond** und **Jost** werden zusammen mit der Website über GitHub Pages ausgeliefert. Beim Anzeigen der Schriften wird daher **keine Verbindung zu Google Fonts oder anderen externen Font-Diensten** hergestellt.
 
 Die Schriftdateien werden unter der jeweiligen **SIL Open Font License (OFL)** verwendet. Die Lizenztexte werden zusammen mit den Schriftdateien bereitgestellt.
 
 ### 2.3 Keine eigene Webanalyse und keine Werbetracker
 
 Nach dem derzeitigen Stand der Website verwenden wir **keine eigene Webanalyse, kein Google Analytics, keine Werbe-Cookies und keine Werbetracker**.
+
+Wählst du in der Fußzeile unter „Darstellung“ ausdrücklich „Hell“ oder „Dunkel“, speichert dein Browser diese Wahl lokal auf deinem Gerät (localStorage, Eintrag `tt-theme`), damit die Seite beim nächsten Besuch gleich aussieht. Der Eintrag wird nicht an uns oder Dritte übertragen und verschwindet, wenn du „Automatisch“ wählst oder die Website-Daten in deinem Browser löschst. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG, weil die Speicherung für die von dir ausdrücklich gewünschte Funktion unbedingt erforderlich ist.
 
 ### 2.4 Kontaktaufnahme per E-Mail
 
