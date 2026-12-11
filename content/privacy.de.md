@@ -1,7 +1,7 @@
 ---
 title: "Datenschutz"
 slug: "datenschutz"
-updated: "6. Dezember 2026"
+updated: "11. Dezember 2026"
 description: "Datenschutz bei TidTil: lokale Speicherung, iCloud/CloudKit, TidTil Familie, Käufe, Feedback und Website transparent erklärt."
 ---
 
@@ -27,6 +27,7 @@ Ein Datenschutzbeauftragter ist derzeit nicht benannt, da nach der aktuellen Unt
 - Erinnerungen und Hinweise auf neue Familientermine werden als **lokale iOS-Mitteilungen** erzeugt.
 - **TidTil Familie** kann einmalig 14 Tage kostenlos getestet werden. Der Testzugang endet automatisch und wird nicht kostenpflichtig verlängert.
 - Käufe und Abonnements werden über **Apple StoreKit/App Store** abgewickelt.
+- **Widgets** zeigen nur Familientermine aus einer geschützten Datei auf dem Gerät. **Siri** arbeitet über Apples App-Intents-Schnittstelle.
 - Die Website verwendet **keine extern geladenen Webfonts, keine Webanalyse und keine Werbetracker**.
 
 ## 1. Datenschutz in der TidTil-App
@@ -155,7 +156,9 @@ Diese Mitteilungen werden auf dem Gerät über `UNUserNotificationCenter` erstel
 
 CloudKit kann die App über System- bzw. Hintergrundbenachrichtigungen über Änderungen informieren. TidTil betreibt dafür keinen eigenen Push-Server.
 
-Für die Date-Einladung („Zeit für uns“) legt TidTil einen Datensatz in der öffentlichen Datenbank unseres iCloud-Containers an. Darin stehen ein Hash der Empfänger-Kennung, die Art (Einladung oder Antwort) und ein Zeitstempel. Der Hash lässt sich nicht zurückrechnen. Die Einladung wird als CloudKit-Benachrichtigung zugestellt.
+Für die Date-Einladung („Zeit für uns“) legt TidTil eine **eigene CloudKit-Freigabe nur für zwei Personen** an. Einladung, Antwort und der daraus entstehende Termin liegen in einem eigenen Bereich, auf den ausschließlich du und die eingeladene Person Zugriff haben. Andere Familienmitglieder sehen ihn nicht, weil CloudKit ihnen diese Daten gar nicht ausliefert. Gespeichert werden der vorgeschlagene Zeitraum, gegebenenfalls ein Gegenvorschlag, eine optionale Nachricht, der Status (offen, Gegenvorschlag, Zusage, Absage), Zeitstempel und die technischen Teilnehmerkennungen der beiden Personen. Über neue Einladungen und Antworten informiert dich TidTil mit einer **lokalen iOS-Mitteilung**. Offene Einladungen, deren Zeitpunkt vorbei ist, löscht die App automatisch; abgeschlossene Einladungen nach 30 Tagen.
+
+Versionen vor 2.7 haben für Date-Einladungen zusätzlich einen kurzen Datensatz (Hash der Empfänger-Kennung, Art, Zeitstempel) in der öffentlichen Datenbank unseres iCloud-Containers angelegt. Die aktuelle Version legt solche Datensätze nicht mehr an und meldet beim Start die dafür früher eingerichteten CloudKit-Abos ab.
 
 Die Berechtigung für Mitteilungen wird über den iOS-Systemdialog erteilt. Hinweise auf neue Familientermine können zusätzlich in den TidTil-Einstellungen deaktiviert werden.
 
@@ -240,6 +243,30 @@ TidTil fügt deinen Namen, dein Profilfoto, deine Termine und Angaben zu Familie
 
 Wir speichern die Meldungen nur so lange, wie es zur Bearbeitung erforderlich ist. Auf Wunsch löschen wir deine Meldung – schreib uns dazu einfach an die unten genannte Adresse.
 
+### 1.12 Widgets auf dem Home-Bildschirm
+
+TidTil bietet Widgets für den Home-Bildschirm („Als Nächstes“ und „Heute bei uns“). Damit ein Widget etwas anzeigen kann, legt die App eine kleine Datei in einem nur für TidTil und seine Widgets zugänglichen Bereich auf dem Gerät ab (App Group). Darin stehen ausschließlich:
+
+- Titel, Beginn und Ende von **Familienterminen** der nächsten sieben Tage,
+- gegebenenfalls der Name der zugeordneten Person,
+- die gewählte Akzentfarbe und ein Ablaufzeitpunkt.
+
+**Private Termine und Termine aus „Zeit für uns“ landen nie im Widget.** Ohne bestätigte Familienfreigabe zeigt das Widget keine Termine. Die Datei wird mit dem strengsten iOS-Dateischutz (`complete`) gespeichert, ist also nur bei entsperrtem Gerät lesbar, und wird nicht an uns übermittelt. Das Widget greift nicht selbst auf iCloud zu. Die Termindetails sind als privat gekennzeichnet, sodass iOS sie auf dem gesperrten Bildschirm ausblenden kann.
+
+Bitte beachte: Was ein Widget anzeigt, ist auf dem Home-Bildschirm für jeden sichtbar, der das entsperrte Gerät in der Hand hat.
+
+### 1.13 Siri und Kurzbefehle
+
+Du kannst Termine per Siri oder über die Kurzbefehle-App eintragen. Dafür nutzt TidTil Apples **App-Intents**-Schnittstelle. Die Spracherkennung übernimmt Apple; dafür gelten die Datenschutzbestimmungen von Apple. TidTil selbst erhält nur das Ergebnis: Titel, Beginn, gegebenenfalls Ende, „Privat oder Familie“ und gegebenenfalls ein Familienmitglied.
+
+Damit Siri Familienmitglieder beim Namen erkennt, stellt TidTil Siri die **Namen der Familienmitglieder** zur Verfügung. Gespeichert wird ein Termin erst, nachdem du die Zusammenfassung bestätigt hast, und nur bei **entsperrtem Gerät**. Der Termin wird wie ein in der App angelegter Termin gespeichert (siehe 1.2 und 1.3).
+
+### 1.14 Diagnose
+
+Unter „Gut zu wissen“ gibt es eine Diagnose-Ansicht. Sie zeigt technische Zustände der Synchronisierung und der Mitteilungen, zum Beispiel ob die Anmeldung für Mitteilungen geklappt hat und wann zuletzt etwas empfangen wurde. Diese Angaben werden **nur auf deinem Gerät** gespeichert.
+
+Die Diagnose enthält keine Namen und keine Termininhalte, das Mitteilungs-Token nie im Klartext und von Konto-Kennungen höchstens die ersten sechs Zeichen und die Länge. Sie verlässt dein Gerät nur, wenn du sie selbst mit „Alles kopieren“ in die Zwischenablage legst und zum Beispiel per E-Mail an uns schickst.
+
 ## 2. Datenschutz auf der TidTil-Website
 
 ### 2.1 Hosting über GitHub Pages
@@ -270,7 +297,7 @@ Soweit die Anfrage auf einen Vertrag oder vorvertragliche Maßnahmen gerichtet i
 
 Technisch erforderliche Daten können – abhängig von der genutzten Funktion – insbesondere von folgenden Empfängern verarbeitet werden:
 
-- **Apple** für iCloud, CloudKit, CloudKit Sharing, Push-/Systembenachrichtigungen und StoreKit/App Store,
+- **Apple** für iCloud, CloudKit, CloudKit Sharing, Push-/Systembenachrichtigungen, Siri/Kurzbefehle und StoreKit/App Store,
 - **von dir eingeladene Familienmitglieder** für gemeinsam freigegebene Kalenderdaten,
 - **GitHub** für das Hosting dieser Website.
 
@@ -284,7 +311,7 @@ Soweit die DSGVO anwendbar ist, stützen wir die Verarbeitung insbesondere auf:
 - **Art. 6 Abs. 1 lit. f DSGVO**, soweit die Verarbeitung zur sicheren und zuverlässigen Bereitstellung der Website oder zur Bearbeitung allgemeiner Anfragen erforderlich ist,
 - **Art. 6 Abs. 1 lit. f DSGVO**, soweit Beginn und Status der Datensätze zum Testzugang in der Summe ausgewertet werden, um zu zählen, wie viele Tests gestartet und in ein Abo umgewandelt wurden.
 
-Soweit eine Verarbeitung ausschließlich durch eine freiwillige Funktion ausgelöst wird – etwa das Auswählen eines Profilfotos, das Aktivieren einer Erinnerung, das Übernehmen von Terminen aus Apple Kalender oder das Einladen von Familienmitgliedern – erfolgt die Verarbeitung nur, wenn du diese Funktion aktiv nutzt. Soweit für einzelne Vorgänge künftig eine Einwilligung erforderlich sein sollte, wird TidTil diese gesondert einholen.
+Soweit eine Verarbeitung ausschließlich durch eine freiwillige Funktion ausgelöst wird – etwa das Auswählen eines Profilfotos, das Aktivieren einer Erinnerung, das Übernehmen von Terminen aus Apple Kalender, das Einladen von Familienmitgliedern, das Hinzufügen eines Widgets oder das Eintragen per Siri – erfolgt die Verarbeitung nur, wenn du diese Funktion aktiv nutzt. Soweit für einzelne Vorgänge künftig eine Einwilligung erforderlich sein sollte, wird TidTil diese gesondert einholen.
 
 ## 5. Deine Rechte
 

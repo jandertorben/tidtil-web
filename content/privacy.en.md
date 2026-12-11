@@ -1,7 +1,7 @@
 ---
 title: "Privacy"
 slug: "privacy"
-updated: "6 December 2026"
+updated: "11 December 2026"
 description: "Privacy at TidTil – transparent information about the app and website."
 ---
 
@@ -27,6 +27,7 @@ No data protection officer is currently designated because, based on the present
 - Event reminders and notifications about new family events are generated as **local iOS notifications**.
 - **TidTil Family** can be tried once free of charge for 14 days. The trial access ends automatically and does not convert into a paid subscription.
 - Purchases and subscriptions are handled through **Apple StoreKit/App Store**.
+- **Widgets** only show family events from a protected file on the device. **Siri** works through Apple's App Intents interface.
 - The website uses **no externally loaded web fonts, proprietary web analytics or advertising trackers**.
 
 ## 1. Privacy in the TidTil app
@@ -155,7 +156,9 @@ These notifications are generated on the device using `UNUserNotificationCenter`
 
 CloudKit may wake the app through system/background notifications when changes occur. TidTil does not operate its own push-notification server for this purpose.
 
-For the date invitation (“Time for us”), TidTil stores a record in the public database of our iCloud container. It contains a hash of the recipient identifier, the kind (invitation or response) and a timestamp. The hash cannot be reversed. The invitation is delivered as a CloudKit notification.
+For the date invitation (“Time for us”), TidTil creates a **separate CloudKit share for just two people**. The invitation, the response and the resulting event are kept in their own area that only you and the invited person can access. Other family members cannot see it, because CloudKit does not deliver this data to them at all. Stored are the proposed time, a counter-proposal if any, an optional message, the status (open, counter-proposal, accepted, declined), timestamps and the technical participant identifiers of the two people. TidTil tells you about new invitations and responses with a **local iOS notification**. The app automatically deletes open invitations whose time has passed, and completed invitations after 30 days.
+
+Versions before 2.7 additionally created a short record for date invitations (hash of the recipient identifier, kind, timestamp) in the public database of our iCloud container. The current version no longer creates such records and, on launch, removes the CloudKit subscriptions that were previously set up for them.
 
 Notification permission is controlled through the iOS system dialog. Notifications about new family events can also be disabled in TidTil's settings.
 
@@ -240,6 +243,30 @@ TidTil does not automatically include your name, profile photo, events or family
 
 We keep reports only as long as needed to process them. On request we will delete your report — simply write to the address given below.
 
+### 1.12 Home Screen widgets
+
+TidTil offers Home Screen widgets (“Up Next” and “Family Today”). So that a widget can show something, the app stores a small file in an area on the device that only TidTil and its widgets can access (App Group). It contains only:
+
+- title, start and end of **family events** in the next seven days,
+- the name of the assigned person, if any,
+- the chosen accent colour and an expiry time.
+
+**Private events and events from “Time for us” never appear in the widget.** Without a confirmed family share, the widget shows no events. The file is stored with the strictest iOS file protection (`complete`), so it can only be read while the device is unlocked, and it is not sent to us. The widget does not access iCloud itself. The event details are marked as private so that iOS can hide them on the Lock Screen.
+
+Please note: whatever a widget shows on the Home Screen is visible to anyone holding the unlocked device.
+
+### 1.13 Siri and Shortcuts
+
+You can add events with Siri or the Shortcuts app. TidTil uses Apple's **App Intents** interface for this. Speech recognition is handled by Apple, under Apple's privacy policy. TidTil itself only receives the result: title, start, end if given, “private or family” and a family member if named.
+
+So that Siri can recognise family members by name, TidTil makes the **names of family members** available to Siri. An event is only saved after you confirm the summary, and only while the **device is unlocked**. It is saved like an event created in the app (see 1.2 and 1.3).
+
+### 1.14 Diagnostics
+
+Under “Good to know” there is a diagnostics view. It shows technical states of synchronisation and notifications, for example whether registering for notifications worked and when something was last received. This information is stored **only on your device**.
+
+The diagnostics contain no names and no event content, never the notification token in plain text, and at most the first six characters and the length of account identifiers. They only leave your device if you copy them to the clipboard yourself with “Copy all” and send them to us, for example by email.
+
 ## 2. Privacy on the TidTil website
 
 ### 2.1 Hosting through GitHub Pages
@@ -270,7 +297,7 @@ Where the enquiry relates to a contract or pre-contractual steps, processing is 
 
 Depending on the function used, technically necessary data may in particular be processed by:
 
-- **Apple** for iCloud, CloudKit, CloudKit Sharing, push/system notifications and StoreKit/App Store,
+- **Apple** for iCloud, CloudKit, CloudKit Sharing, push/system notifications, Siri/Shortcuts and StoreKit/App Store,
 - **family members you invite** for jointly shared calendar data,
 - **GitHub** for hosting this website.
 
@@ -284,7 +311,7 @@ Where the GDPR applies, we rely in particular on:
 - **Art. 6(1)(f) GDPR** where processing is necessary for secure and reliable website operation or handling general enquiries,
 - **Art. 6(1)(f) GDPR** where the start and status of the trial-access records are evaluated in aggregate to count how many trials were started and converted into a subscription.
 
-Where processing is triggered solely by an optional feature – such as selecting a profile photo, enabling a reminder, taking over events from Apple Calendar or inviting family members – processing occurs only when you actively use that feature. If consent becomes legally required for a particular operation in the future, TidTil will request it separately.
+Where processing is triggered solely by an optional feature – such as selecting a profile photo, enabling a reminder, taking over events from Apple Calendar, inviting family members, adding a widget or adding an event with Siri – processing occurs only when you actively use that feature. If consent becomes legally required for a particular operation in the future, TidTil will request it separately.
 
 ## 5. Your rights
 

@@ -1,7 +1,7 @@
 ---
 title: "Privatliv"
 slug: "privatliv"
-updated: "6. december 2026"
+updated: "11. december 2026"
 description: "Privatliv hos TidTil – transparent information om appen og hjemmesiden."
 ---
 
@@ -27,6 +27,7 @@ Der er på nuværende tidspunkt ikke udpeget en databeskyttelsesrådgiver, da vi
 - Påmindelser og beskeder om nye familieaftaler oprettes som **lokale iOS-notifikationer**.
 - **TidTil Familie** kan prøves gratis én gang i 14 dage. Prøveadgangen slutter automatisk og bliver ikke til et betalt abonnement.
 - Køb og abonnementer håndteres via **Apple StoreKit/App Store**.
+- **Widgets** viser kun familieaftaler fra en beskyttet fil på enheden. **Siri** fungerer via Apples App Intents-grænseflade.
 - Hjemmesiden bruger **ingen eksternt indlæste webfonts, egen webanalyse eller reklametrackere**.
 
 ## 1. Privatliv i TidTil-appen
@@ -155,7 +156,9 @@ Disse notifikationer oprettes på enheden via `UNUserNotificationCenter`. Indhol
 
 CloudKit kan vække appen via system-/baggrundsnotifikationer, når der sker ændringer. TidTil driver ikke en egen push-server til dette formål.
 
-Til date-invitationen gemmer TidTil en post i den offentlige database i vores iCloud-container. Den indeholder et hash af modtagerens identifikator, arten (invitation eller svar) og et tidsstempel. Hashet kan ikke regnes tilbage. Invitationen leveres som en CloudKit-notifikation.
+Til date-invitationen („Tid til os“) opretter TidTil en **separat CloudKit-deling kun for to personer**. Invitation, svar og den aftale, der opstår deraf, ligger i et eget område, som kun du og den inviterede person har adgang til. Andre familiemedlemmer kan ikke se det, fordi CloudKit slet ikke leverer disse data til dem. Der gemmes det foreslåede tidsrum, eventuelt et modforslag, en valgfri besked, status (åben, modforslag, accepteret, afslået), tidsstempler og de to personers tekniske deltager-id'er. TidTil giver dig besked om nye invitationer og svar med en **lokal iOS-notifikation**. Appen sletter automatisk åbne invitationer, hvis tidspunkt er passeret, og afsluttede invitationer efter 30 dage.
+
+Versioner før 2.7 oprettede derudover en kort post for date-invitationer (hash af modtagerens identifikator, art, tidsstempel) i den offentlige database i vores iCloud-container. Den aktuelle version opretter ikke længere sådanne poster og afmelder ved start de CloudKit-abonnementer, der tidligere blev oprettet til dem.
 
 Tilladelse til notifikationer gives via iOS' systemdialog. Beskeder om nye familieaftaler kan desuden deaktiveres i TidTils indstillinger.
 
@@ -240,6 +243,30 @@ TidTil tilføjer ikke automatisk dit navn, dit profilbillede, dine aftaler eller
 
 Vi opbevarer kun meldinger, så længe det er nødvendigt for at behandle dem. På anmodning sletter vi din melding — skriv blot til adressen nedenfor.
 
+### 1.12 Widgets på hjemmeskærmen
+
+TidTil tilbyder widgets til hjemmeskærmen („Næste aftale“ og „Hos os i dag“). For at en widget kan vise noget, gemmer appen en lille fil i et område på enheden, som kun TidTil og dens widgets har adgang til (App Group). Den indeholder udelukkende:
+
+- titel, start og slut for **familieaftaler** de næste syv dage,
+- eventuelt navnet på den tilknyttede person,
+- den valgte accentfarve og et udløbstidspunkt.
+
+**Private aftaler og aftaler fra „Tid til os“ kommer aldrig i widgetten.** Uden en bekræftet familiedeling viser widgetten ingen aftaler. Filen gemmes med den strengeste iOS-filbeskyttelse (`complete`), så den kun kan læses, når enheden er låst op, og den sendes ikke til os. Widgetten tilgår ikke selv iCloud. Aftaledetaljerne er markeret som private, så iOS kan skjule dem på den låste skærm.
+
+Bemærk: Det, en widget viser på hjemmeskærmen, kan ses af alle, der har den oplåste enhed i hånden.
+
+### 1.13 Siri og Genveje
+
+Du kan oprette aftaler med Siri eller via appen Genveje. TidTil bruger Apples **App Intents**-grænseflade til det. Talegenkendelsen håndteres af Apple; her gælder Apples privatlivsbestemmelser. TidTil modtager kun resultatet: titel, start, eventuelt slut, „privat eller familie“ og eventuelt et familiemedlem.
+
+For at Siri kan genkende familiemedlemmer ved navn, stiller TidTil **familiemedlemmernes navne** til rådighed for Siri. En aftale gemmes først, når du har bekræftet opsummeringen, og kun når **enheden er låst op**. Den gemmes som en aftale oprettet i appen (se 1.2 og 1.3).
+
+### 1.14 Diagnose
+
+Under „Godt at vide“ findes en diagnosevisning. Den viser tekniske tilstande for synkronisering og notifikationer, fx om tilmeldingen til notifikationer lykkedes, og hvornår der sidst blev modtaget noget. Oplysningerne gemmes **kun på din enhed**.
+
+Diagnosen indeholder ingen navne og intet aftaleindhold, aldrig notifikations-tokenet i klartekst og af konto-id'er højst de første seks tegn og længden. Den forlader kun din enhed, hvis du selv kopierer den til udklipsholderen med „Kopiér alt“ og fx sender den til os pr. e-mail.
+
 ## 2. Privatliv på TidTil-hjemmesiden
 
 ### 2.1 Hosting via GitHub Pages
@@ -270,7 +297,7 @@ Hvis henvendelsen vedrører en aftale eller foranstaltninger forud for en aftale
 
 Afhængigt af den anvendte funktion kan teknisk nødvendige data især blive behandlet af:
 
-- **Apple** til iCloud, CloudKit, CloudKit Sharing, push-/systemnotifikationer og StoreKit/App Store,
+- **Apple** til iCloud, CloudKit, CloudKit Sharing, push-/systemnotifikationer, Siri/Genveje og StoreKit/App Store,
 - **familiemedlemmer, du inviterer**, for fælles delte kalenderdata,
 - **GitHub** til hosting af denne hjemmeside.
 
@@ -284,7 +311,7 @@ Når GDPR finder anvendelse, baserer vi især behandlingen på:
 - **GDPR artikel 6, stk. 1, litra f**, når behandlingen er nødvendig for sikker og pålidelig drift af hjemmesiden eller behandling af generelle henvendelser,
 - **GDPR artikel 6, stk. 1, litra f**, når start og status for prøveadgangens poster opgøres samlet for at tælle, hvor mange prøver der er startet, og hvor mange der er blevet til et abonnement.
 
-Når behandling alene udløses af en valgfri funktion – f.eks. valg af profilbillede, aktivering af en påmindelse, overførsel af aftaler fra Apple Kalender eller invitation af familiemedlemmer – sker behandlingen kun, når du aktivt bruger funktionen. Hvis samtykke fremover bliver juridisk nødvendigt for en bestemt behandling, vil TidTil indhente det særskilt.
+Når behandling alene udløses af en valgfri funktion – f.eks. valg af profilbillede, aktivering af en påmindelse, overførsel af aftaler fra Apple Kalender, invitation af familiemedlemmer, tilføjelse af en widget eller oprettelse af en aftale med Siri – sker behandlingen kun, når du aktivt bruger funktionen. Hvis samtykke fremover bliver juridisk nødvendigt for en bestemt behandling, vil TidTil indhente det særskilt.
 
 ## 5. Dine rettigheder
 
