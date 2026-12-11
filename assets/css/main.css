@@ -1,38 +1,59 @@
 /* TidTil – Website v2
    Ruhig, warm, ohne Radien, Schatten oder Verläufe.
-   EB Garamond (H1/H2) und Jost (Text) lokal als variable woff2,
-   Latin inkl. æøå äöüß. Keine externen Webfonts. */
+   Schriften wie in der App: Cormorant Garamond SemiBold (H1/H2) und Jost
+   (Text), lokal als woff2, Latin inkl. æøå äöüß. Keine externen Webfonts. */
 
 /* ---------- Fonts ---------- */
-@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 800;font-display:swap;src:url("../fonts/eb-garamond-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/cormorant-garamond-semibold-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2212}
 @font-face{font-family:"Jost";font-style:normal;font-weight:400 700;font-display:swap;src:url("../fonts/jost-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2212}
 /* Metric-matched fallbacks so the swap from local faces barely moves text.
    size-adjust matches average advance width; ascent/descent match the web font
    after that scale. Tuned against Arial and Times New Roman. */
 @font-face{font-family:"Jost Fallback";src:local("Arial");size-adjust:95.2%;ascent-override:112.4%;descent-override:39.4%;line-gap-override:0%}
-@font-face{font-family:"EB Garamond Fallback";src:local("Times New Roman");size-adjust:99.9%;ascent-override:100.8%;descent-override:29.8%;line-gap-override:0%}
+@font-face{font-family:"Cormorant Garamond Fallback";src:local("Times New Roman");size-adjust:99.3%;ascent-override:93.1%;descent-override:28.9%;line-gap-override:0%}
 
-/* ---------- Tokens ---------- */
+/* ---------- Tokens ----------
+   Farben 1:1 aus der App (ThemeTokens.light / .dark im App-Repo), so wie sie
+   nach der Kontrast-Absicherung der App tatsächlich auf dem Bildschirm stehen
+   (securingContrast: jeder Text mind. 4,5 : 1 gegen alle Flächen).
+   Hell/Dunkel folgt dem System; html[data-theme] überschreibt das, wenn im
+   Fuß „Hell“ oder „Dunkel“ gewählt ist. */
 :root{
-  --bg:#f6f2ea;
-  --paper:#fbf9f5;
-  --ink:#1d1714;
-  --ink-2:#3a322c;
-  --prose:#2a231e;
-  --muted:#5a544e;
-  --dim:#6b645c;
-  --rule:#ddd4c4;
-  --img-bg:#ece5d8;
-  --sand:#c4a466;
-  --sand-text:#8a6d3b;
-  --sand-strong:#70562e;
-  --sand-tint:#efe6d3;
-  --sage:#84a383;
-  --sage-text:#56704f;
-  --sage-tint:#e4e9df;
-  --clay:#b07a52;
-  --dark-rule:#4a423b;
-  --dark-text:#cfc6b8;
+  /* App: bg[0], pillBg, ink, dayText, menuItem, inkSoft, label, line, surface */
+  --bg:#f5f1ea;
+  --paper:#faf7f1;
+  --ink:#2c2b28;
+  --ink-2:#3f3932;
+  --prose:#3a352e;
+  --muted:#4e463a;
+  --dim:#635c52;
+  --rule:#e4dbce;
+  --img-bg:#ece6dc;
+  /* Akzent: accent / crown (abgesichert), Fläche ein Hauch accent auf bg */
+  --sand-text:#6d5a46;
+  --sand-strong:#765646;
+  --sand-tint:#e7dfd5;
+  /* Salbei-Farbtupfer der App (5b8266), als Text abgesichert */
+  --sage:#5b8266;
+  --sage-text:#4b6b54;
+  --sage-tint:#dfe1d8;
+  --clay:#b0553a;
+  --person-gold:#b8966f;
+  /* Knöpfe wie „Speichern“ in der App: accentStrong + accentInk */
+  --btn-bg:#6d5a46;
+  --btn-ink:#f6f1e8;
+  --btn-hover:#5a4a3a;
+  --now:#5c4218;
+  --header-bg:rgba(245,241,234,.94);
+  --selection:#e6d6b0;
+  --shadow:rgba(29,23,20,.28);
+
+  /* Nacht-Abschnitte („am Ende wird es Abend“) = der dunkle Modus der App */
+  --night-bg:#211f1b;
+  --night-ink:#f1ece3;
+  --night-text:#d8cfc0;
+  --night-rule:#3a382f;
+  --night-accent:#c5a983;
 
   --max:1360px;
   --gutter:clamp(20px,4vw,48px);
@@ -40,8 +61,32 @@
   --gap-cols:clamp(40px,6vw,96px);
 
   --font:"Jost","Jost Fallback",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
-  --serif:"EB Garamond","EB Garamond Fallback","Iowan Old Style",Palatino,"Palatino Linotype","Times New Roman",serif;
+  --serif:"Cormorant Garamond","Cormorant Garamond Fallback","Iowan Old Style",Palatino,"Palatino Linotype","Times New Roman",serif;
   color-scheme:light;
+}
+/* Dunkel: ThemeTokens.dark (bg[0], cardBg, ink, dayText, menuItem, inkSoft,
+   label, line, surface, accent, crown, accentStrong + accentInk). Zweimal
+   aufgeschrieben, weil CSS eine Media-Query nicht mit einem Selektor
+   „oder“-verknüpfen kann; light-dark() können ältere iPhones noch nicht. */
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#211f1b;--paper:#2a2823;--ink:#f1ece3;--ink-2:#d8cfc0;--prose:#e8e1d4;--muted:#b0a594;--dim:#9e9485;--rule:#3a382f;--img-bg:#322e28;
+    --sand-text:#c5a983;--sand-strong:#cdb290;--sand-tint:#393228;
+    --sage:#7f9e88;--sage-text:#7f9e88;--sage-tint:#2b3128;--clay:#e0896b;--person-gold:#c5a983;
+    --btn-bg:#b8966f;--btn-ink:#1f1c18;--btn-hover:#c5a983;--now:#cdb290;
+    --header-bg:rgba(33,31,27,.94);--selection:#4a3f30;--shadow:rgba(0,0,0,.5);
+    --night-bg:#181712;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#211f1b;--paper:#2a2823;--ink:#f1ece3;--ink-2:#d8cfc0;--prose:#e8e1d4;--muted:#b0a594;--dim:#9e9485;--rule:#3a382f;--img-bg:#322e28;
+  --sand-text:#c5a983;--sand-strong:#cdb290;--sand-tint:#393228;
+  --sage:#7f9e88;--sage-text:#7f9e88;--sage-tint:#2b3128;--clay:#e0896b;--person-gold:#c5a983;
+  --btn-bg:#b8966f;--btn-ink:#1f1c18;--btn-hover:#c5a983;--now:#cdb290;
+  --header-bg:rgba(33,31,27,.94);--selection:#4a3f30;--shadow:rgba(0,0,0,.5);
+  --night-bg:#181712;
+  color-scheme:dark;
 }
 
 /* ---------- Base ---------- */
@@ -56,7 +101,7 @@ h1,h2{font-family:var(--serif);font-weight:560}
 p{margin:0}
 a{color:var(--ink)}
 a:hover{color:var(--sand-text)}
-::selection{background:#e6d6b0}
+::selection{background:var(--selection)}
 :focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .tnum{font-feature-settings:"tnum" 1}
 .visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -81,8 +126,8 @@ html:not(.js) .js-only{display:none!important}
 .copy{color:var(--ink-2)}
 
 /* Buttons */
-.btn{display:inline-block;background:var(--ink);color:var(--bg);padding:16px 24px;font-size:16px;font-weight:600;line-height:1.3;text-decoration:none;border:0;border-radius:0;font-family:inherit;cursor:pointer}
-.btn:hover{background:var(--ink-2);color:var(--bg)}
+.btn{display:inline-block;background:var(--btn-bg);color:var(--btn-ink);padding:16px 24px;font-size:16px;font-weight:600;line-height:1.3;text-decoration:none;border:0;border-radius:0;font-family:inherit;cursor:pointer}
+.btn:hover{background:var(--btn-hover);color:var(--btn-ink)}
 .btn-sm{padding:9px 16px;font-size:14px;white-space:nowrap}
 /* Offizielles Badge, nicht umfärben. Höhe 40px (Apple-Minimum).
    Freiraum sonst 1/4 der Höhe; die Kopfzeile ist knapp, dort gilt 1/10. */
@@ -91,12 +136,12 @@ html:not(.js) .js-only{display:none!important}
 .store-badge img{display:block;height:40px;width:119.664px;max-width:none;aspect-ratio:119.66407/40}
 .site-header .store-badge{padding:4px;flex:none}
 .pricing-cta{margin-top:12px}
-.proof{font-size:15px;font-weight:450;color:#4a443e;text-wrap:balance}
+.proof{font-size:15px;font-weight:450;color:var(--muted);text-wrap:balance}
 .proof-item{white-space:nowrap}
 .cta-row{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
 
 /* ---------- Header ---------- */
-.site-header{position:sticky;top:0;z-index:20;background:rgba(246,242,234,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.site-header{position:sticky;top:0;z-index:20;background:var(--header-bg);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
 .header-inner{padding-top:14px;padding-bottom:14px;display:flex;align-items:center;flex-wrap:wrap;gap:16px 36px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:19px;letter-spacing:-.02em}
 .brand:hover{color:var(--ink)}
@@ -136,7 +181,7 @@ html:not(.js) .js-only{display:none!important}
 /* ---------- Home: Hero ---------- */
 .hero{padding-top:clamp(40px,6vw,88px);padding-bottom:clamp(56px,7vw,104px);display:flex;flex-wrap:wrap;align-items:flex-end;gap:48px var(--gap-cols)}
 .hero-copy{flex:1 1 560px;min-width:0;display:flex;flex-direction:column;gap:32px}
-.dateline{font-size:15px;font-weight:450;color:#4a443e;font-feature-settings:"tnum" 1;min-height:1.55em}
+.dateline{font-size:15px;font-weight:450;color:var(--muted);font-feature-settings:"tnum" 1;min-height:1.55em}
 .hero-lead{display:flex;flex-direction:column;gap:16px}
 .hero-kicker{max-width:24em;font-size:clamp(18px,1.5vw,22px);font-weight:500;line-height:1.3;letter-spacing:-.02em;color:var(--ink)}
 .hero-sub{font-size:clamp(19px,1.6vw,23px);font-weight:450;line-height:1.45;max-width:30em;color:var(--ink-2)}
@@ -241,20 +286,20 @@ html:not(.js) .js-only{display:none!important}
 .stepper button{width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--ink);border-radius:0;background:transparent;color:var(--ink);font:inherit;font-size:18px;line-height:1;cursor:pointer;padding:0}
 .stepper button:hover{background:var(--img-bg)}
 .stepper button:disabled{opacity:.35;cursor:default;background:transparent}
-.price-fine{margin-top:24px;font-size:15px;font-weight:450;color:#4a443e;max-width:52em}
+.price-fine{margin-top:24px;font-size:15px;font-weight:450;color:var(--muted);max-width:52em}
 
 /* ---------- Home: Privacy (dunkel) ---------- */
-.privacy-band{background:var(--ink);color:var(--bg)}
+.privacy-band{background:var(--night-bg);color:var(--night-ink)}
 .privacy-inner{padding-top:clamp(80px,10vw,144px);padding-bottom:clamp(80px,10vw,144px);display:flex;flex-wrap:wrap;gap:48px var(--gap-cols)}
 .privacy-copy{flex:1 1 480px;display:flex;flex-direction:column;gap:24px}
-.privacy-copy h2{color:var(--bg)}
-.privacy-copy p{color:var(--dark-text);max-width:28em;font-size:19px}
-.privacy-copy a{color:var(--bg);font-size:16px;text-underline-offset:4px;align-self:flex-start}
-.privacy-copy a:hover{color:var(--sand)}
+.privacy-copy h2{color:var(--night-ink)}
+.privacy-copy p{color:var(--night-text);max-width:28em;font-size:19px}
+.privacy-copy a{color:var(--night-ink);font-size:16px;text-underline-offset:4px;align-self:flex-start}
+.privacy-copy a:hover{color:var(--night-accent)}
 .privacy-facts{flex:1 1 380px;display:flex;flex-direction:column}
-.privacy-fact{border-top:1px solid var(--dark-rule);padding:22px 0 26px;display:flex;flex-direction:column;gap:6px}
-.privacy-fact h3{font-size:22px;color:var(--bg)}
-.privacy-fact p{color:var(--dark-text);font-size:16px}
+.privacy-fact{border-top:1px solid var(--night-rule);padding:22px 0 26px;display:flex;flex-direction:column;gap:6px}
+.privacy-fact h3{font-size:22px;color:var(--night-ink)}
+.privacy-fact p{color:var(--night-text);font-size:16px}
 
 /* ---------- FAQ (Startseite & Unterseiten) ---------- */
 .faq{padding-top:clamp(80px,10vw,144px);padding-bottom:clamp(80px,10vw,144px);display:flex;flex-wrap:wrap;gap:40px var(--gap-cols)}
@@ -385,13 +430,13 @@ html:not(.js) .js-only{display:none!important}
 /* Uhrzeit über einem Abschnitt */
 .clock{flex:none;font-family:var(--serif);font-size:clamp(24px,2.2vw,32px);font-weight:400;line-height:1;color:var(--dim);font-feature-settings:"tnum" 1,"lnum" 1;display:flex;align-items:center;gap:16px}
 .clock::after{content:"";flex:0 0 48px;height:1px;background:currentColor;opacity:.6}
-.clock-dark{color:var(--sand)}
+.clock-dark{color:var(--night-accent)}
 
 /* Hero: Kreise + echtes iPhone */
 .hero{align-items:center}
 .hero-art{flex:1 1 420px;max-width:600px;position:relative;aspect-ratio:1/1.05;display:grid;place-items:center}
 .hero-art .circles{position:absolute;inset:4% 2%;width:96%;height:auto}
-.hero-phone{position:relative;width:clamp(190px,42%,260px);height:auto;filter:drop-shadow(0 28px 36px rgba(29,23,20,.28))}
+.hero-phone{position:relative;width:clamp(190px,42%,260px);height:auto;filter:drop-shadow(0 28px 36px var(--shadow))}
 @media (prefers-reduced-motion:no-preference){
   .hero-art .circles circle,.hero-art .circles path{transform-box:fill-box;transform-origin:center;animation:tt-rise 1.2s cubic-bezier(.2,.7,.2,1) both}
   .hero-art .circles circle:nth-child(2){animation-delay:.12s}
@@ -401,26 +446,32 @@ html:not(.js) .js-only{display:none!important}
 
 /* Jetzt-Linie, wie in der Tagesansicht */
 .now-line{display:flex;align-items:center;gap:12px;padding-bottom:clamp(40px,5vw,72px)}
-.now-dot{width:10px;height:10px;border-radius:50%;background:var(--logo-bronze);flex:none}
-.now-rule{flex:1;height:1px;background:var(--logo-bronze)}
-.now-tag{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--logo-bronze);background:var(--sand-tint);padding:4px 10px}
+.now-dot{width:10px;height:10px;border-radius:50%;background:var(--now);flex:none}
+.now-rule{flex:1;height:1px;background:var(--now)}
+.now-tag{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--now);background:var(--sand-tint);padding:4px 10px}
 
 /* Zeit für uns: goldener Kreis hinter dem iPhone */
 .zeit-art{flex:0 1 460px;width:min(100%,460px);aspect-ratio:1/1.05;position:relative;display:grid;place-items:center}
 .zeit-art::before{content:"";position:absolute;width:82%;aspect-ratio:1;left:2%;top:6%;border-radius:50%;background:var(--logo-gold)}
-.zeit-art img{position:relative;width:clamp(180px,50%,240px);height:auto;filter:drop-shadow(0 28px 36px rgba(29,23,20,.28))}
+.zeit-art img{position:relative;width:clamp(180px,50%,240px);height:auto;filter:drop-shadow(0 28px 36px var(--shadow))}
 
 /* Am Ende wird es Abend: FAQ hell, dann Nacht in einem Stück */
-.privacy-band{border-bottom:1px solid var(--dark-rule)}
-.closing{background:var(--ink);color:var(--bg)}
+.privacy-band{border-bottom:1px solid var(--night-rule)}
+.closing{background:var(--night-bg);color:var(--night-ink)}
 .closing-inner{padding-top:clamp(72px,9vw,128px);padding-bottom:clamp(72px,9vw,128px)}
 .closing-copy .circles{width:88px;height:88px}
-.closing-copy h2{color:var(--bg)}
-.closing .proof{color:var(--dark-text)}
-.site-footer.is-night{background:var(--ink);border-top:1px solid var(--dark-rule)}
-.site-footer.is-night,.site-footer.is-night a,.site-footer.is-night .brand{color:var(--bg)}
-.site-footer.is-night .footer-made,.site-footer.is-night .footer-copy{color:var(--dark-text)}
-.site-footer.is-night a:hover{color:var(--sand)}
+.closing-copy h2{color:var(--night-ink)}
+.closing .proof{color:var(--night-text)}
+.site-footer.is-night{background:var(--night-bg);border-top:1px solid var(--night-rule)}
+.site-footer.is-night,.site-footer.is-night a,.site-footer.is-night .brand{color:var(--night-ink)}
+.site-footer.is-night .footer-made,.site-footer.is-night .footer-copy{color:var(--night-text)}
+.site-footer.is-night a:hover{color:var(--night-accent)}
+/* Darstellung: Automatisch · Hell · Dunkel (nur mit JavaScript) */
+.theme-switch{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:0 0 14px;font-size:13px}
+.theme-switch-label{color:inherit}
+.theme-switch button{font:inherit;font-weight:600;letter-spacing:.02em;color:inherit;background:transparent;border:0;border-bottom:1px solid transparent;border-radius:0;padding:10px 2px 3px;cursor:pointer;opacity:.8}
+.theme-switch button:hover{opacity:1}
+.theme-switch button[aria-pressed="true"]{opacity:1;border-bottom-color:currentColor}
 .footer-legal{margin-top:8px;font-size:12px;line-height:1.5;max-width:60em}
 .features-intro .clock,.pricing-head .clock{flex:1 0 100%;max-width:none}
 .h-display{font-size:clamp(44px,3vw + 36px,88px)}
@@ -432,7 +483,7 @@ html:not(.js) .js-only{display:none!important}
 .device{position:relative;display:grid;place-items:center;margin:0;padding:clamp(24px,4vw,48px) 0;min-width:0}
 .device::before{content:"";position:absolute;left:6%;top:50%;width:min(76%,440px);aspect-ratio:1;border-radius:50%;transform:translateY(-50%);background:var(--logo-sage)}
 .device-gold::before{background:var(--logo-gold)}
-.device img{position:relative;width:min(60%,290px);height:auto;filter:drop-shadow(0 26px 34px rgba(29,23,20,.26))}
+.device img{position:relative;width:min(60%,290px);height:auto;filter:drop-shadow(0 26px 34px var(--shadow))}
 .device-wide::before{left:auto;right:4%;width:min(50%,360px)}
 .device-wide img{width:min(94%,680px)}
 .feature > .device{flex:1 1 520px}

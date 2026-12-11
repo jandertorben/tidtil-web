@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="{{ .Site.Language.Lang }}" class="no-js">
   <head>
-    <script>document.documentElement.className="js"</script>
+    <script>(function(d){d.className="js";try{var t=localStorage.getItem("tt-theme");if(t==="light"||t==="dark")d.setAttribute("data-theme",t)}catch(e){}})(document.documentElement)</script>
     {{ partial "head.html" . }}
   </head>
   <body>

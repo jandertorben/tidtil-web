@@ -279,13 +279,15 @@ Further information is available in GitHub's privacy information.
 
 ### 2.2 Locally hosted web fonts
 
-The **EB Garamond** and **Jost** fonts used on this website are delivered together with the website through GitHub Pages. Displaying these fonts therefore establishes **no connection to Google Fonts or another external font service**.
+The **Cormorant Garamond** and **Jost** fonts used on this website are delivered together with the website through GitHub Pages. Displaying these fonts therefore establishes **no connection to Google Fonts or another external font service**.
 
 The font files are used under their respective **SIL Open Font License (OFL)**. The licence texts are delivered together with the font files.
 
 ### 2.3 No proprietary web analytics or advertising trackers
 
 At present, we use **no proprietary web analytics, Google Analytics, advertising cookies or advertising trackers** on the website.
+
+If you explicitly choose “Light” or “Dark” under “Appearance” in the footer, your browser stores this choice locally on your device (localStorage, entry `tt-theme`) so the site looks the same on your next visit. The entry is not transmitted to us or to third parties and is removed when you choose “Automatic” or clear the website data in your browser. The legal basis is Section 25(2) No. 2 TDDDG, as storing it is strictly necessary for the function you explicitly requested.
 
 ### 2.4 Contact by email
 
