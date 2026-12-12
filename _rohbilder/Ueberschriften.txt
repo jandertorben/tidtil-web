@@ -1,0 +1,172 @@
+TidTil 2.7.3 – Überschriften der gestalteten App-Store-Bilder
+
+== iphone-6.9 (1320x2868) ==
+01 01-tag
+  DE: Der Familienkalender für euren Alltag
+  EN: The family calendar for everyday life
+  DA: Familiekalenderen til jeres hverdag
+02 02-termin-ansicht
+  DE: Wer hat was geändert? Siehst du sofort.
+  EN: See who changed what, right away
+  DA: Se med det samme, hvem der har ændret hvad
+03 03-termin-formular
+  DE: Neuer Termin in Sekunden
+  EN: A new event in seconds
+  DA: En ny aftale på få sekunder
+04 04-monat
+  DE: Den ganzen Monat im Blick
+  EN: The whole month at a glance
+  DA: Hele måneden med ét blik
+05 05-familie
+  DE: Termine teilen mit der ganzen Familie
+  EN: Share events with the whole family
+  DA: Del aftaler med hele familien
+06 widgets
+  DE: Der Tag schon auf dem Home-Bildschirm
+  EN: Your day right on the Home Screen
+  DA: Dagen direkte på hjemmeskærmen
+07 07-face-id
+  DE: Mit Face ID geschützt
+  EN: Protected with Face ID
+  DA: Beskyttet med Face ID
+08 06-arbeitswoche
+  DE: Wochenplan für Früh- und Spätschicht
+  EN: Your work week: early or late shift
+  DA: Din arbejdsuge: tidlig eller sen vagt
+
+== iphone-6.3 (1206x2622) ==
+01 01-tag
+  DE: Der Familienkalender für euren Alltag
+  EN: The family calendar for everyday life
+  DA: Familiekalenderen til jeres hverdag
+02 02-termin-ansicht
+  DE: Wer hat was geändert? Siehst du sofort.
+  EN: See who changed what, right away
+  DA: Se med det samme, hvem der har ændret hvad
+03 03-termin-formular
+  DE: Neuer Termin in Sekunden
+  EN: A new event in seconds
+  DA: En ny aftale på få sekunder
+04 04-monat
+  DE: Den ganzen Monat im Blick
+  EN: The whole month at a glance
+  DA: Hele måneden med ét blik
+05 05-familie
+  DE: Termine teilen mit der ganzen Familie
+  EN: Share events with the whole family
+  DA: Del aftaler med hele familien
+06 widgets
+  DE: Der Tag schon auf dem Home-Bildschirm
+  EN: Your day right on the Home Screen
+  DA: Dagen direkte på hjemmeskærmen
+07 07-face-id
+  DE: Mit Face ID geschützt
+  EN: Protected with Face ID
+  DA: Beskyttet med Face ID
+08 06-arbeitswoche
+  DE: Wochenplan für Früh- und Spätschicht
+  EN: Your work week: early or late shift
+  DA: Din arbejdsuge: tidlig eller sen vagt
+
+== duo-aussen (1398x2034) ==
+01 01-tag
+  DE: Der Familienkalender für euren Alltag
+  EN: The family calendar for everyday life
+  DA: Familiekalenderen til jeres hverdag
+02 02-termin-ansicht
+  DE: Wer hat was geändert? Siehst du sofort.
+  EN: See who changed what, right away
+  DA: Se med det samme, hvem der har ændret hvad
+03 03-termin-formular
+  DE: Neuer Termin in Sekunden
+  EN: A new event in seconds
+  DA: En ny aftale på få sekunder
+04 04-monat
+  DE: Den ganzen Monat im Blick
+  EN: The whole month at a glance
+  DA: Hele måneden med ét blik
+05 05-familie
+  DE: Termine teilen mit der ganzen Familie
+  EN: Share events with the whole family
+  DA: Del aftaler med hele familien
+06 widgets
+  DE: Der Tag schon auf dem Home-Bildschirm
+  EN: Your day right on the Home Screen
+  DA: Dagen direkte på hjemmeskærmen
+07 07-face-id
+  DE: Mit Face ID geschützt
+  EN: Protected with Face ID
+  DA: Beskyttet med Face ID
+08 06-arbeitswoche
+  DE: Wochenplan für Früh- und Spätschicht
+  EN: Your work week: early or late shift
+  DA: Din arbejdsuge: tidlig eller sen vagt
+
+== duo-innen (2007x2853) ==
+01 01-tag
+  DE: Der Familienkalender für euren Alltag
+  EN: The family calendar for everyday life
+  DA: Familiekalenderen til jeres hverdag
+02 02-termin-ansicht
+  DE: Wer hat was geändert? Siehst du sofort.
+  EN: See who changed what, right away
+  DA: Se med det samme, hvem der har ændret hvad
+03 03-termin-formular
+  DE: Neuer Termin in Sekunden
+  EN: A new event in seconds
+  DA: En ny aftale på få sekunder
+04 04-monat
+  DE: Den ganzen Monat im Blick
+  EN: The whole month at a glance
+  DA: Hele måneden med ét blik
+05 05-familie
+  DE: Termine teilen mit der ganzen Familie
+  EN: Share events with the whole family
+  DA: Del aftaler med hele familien
+06 widgets
+  DE: Der Tag schon auf dem Home-Bildschirm
+  EN: Your day right on the Home Screen
+  DA: Dagen direkte på hjemmeskærmen
+07 07-face-id
+  DE: Mit Face ID geschützt
+  EN: Protected with Face ID
+  DA: Beskyttet med Face ID
+08 06-arbeitswoche
+  DE: Wochenplan für Früh- und Spätschicht
+  EN: Your work week: early or late shift
+  DA: Din arbejdsuge: tidlig eller sen vagt
+
+== ipad-13 (2064x2752) ==
+01 01-tag
+  DE: Der Familienkalender für euren Alltag
+  EN: The family calendar for everyday life
+  DA: Familiekalenderen til jeres hverdag
+02 02-termin-ansicht
+  DE: Wer hat was geändert? Siehst du sofort.
+  EN: See who changed what, right away
+  DA: Se med det samme, hvem der har ændret hvad
+03 03-termin-formular
+  DE: Neuer Termin in Sekunden
+  EN: A new event in seconds
+  DA: En ny aftale på få sekunder
+04 widgets
+  DE: Der Tag schon auf dem Home-Bildschirm
+  EN: Your day right on the Home Screen
+  DA: Dagen direkte på hjemmeskærmen
+05 x-zeit-fuer-uns
+  DE: Zeit für uns: Dates zu zweit
+  EN: Time for us: dates for two
+  DA: Tid til os: dates for jer to
+06 x-kontextmenue
+  DE: Lange drücken: bearbeiten oder neu verwenden
+  EN: Long-press to edit or reuse an event
+  DA: Tryk længe for at redigere eller genbruge
+07 x-tag-dunkel
+  DE: Hell oder dunkel, ganz wie du magst
+  EN: Light or dark, just as you like
+  DA: Lyst eller mørkt, helt som du vil
+08 07-face-id
+  DE: Mit Face ID geschützt
+  EN: Protected with Face ID
+  DA: Beskyttet med Face ID
+

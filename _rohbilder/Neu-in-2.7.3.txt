@@ -1,0 +1,13 @@
+Neu in TidTil 2.7.3 – „Neu in dieser Version“ (geprüft gegen main seit 2.7 (87))
+
+DEUTSCH
+Termine sehen jetzt ruhiger und klarer aus: eine neue Termin-Ansicht und ein übersichtliches Formular mit Zeitleiste. Ihr seht, wer einen Termin zuletzt geändert hat. Auf Wunsch schützt Face ID eure Familiendaten. Dazu ein neues App-Icon, mehr Kontrast, große Schrift ohne Abschneiden und besseres VoiceOver. Auf dem iPad plant ihr mit Tastatur und Kurzbefehlen schneller. „Gut zu wissen“ erklärt mehr. Und der Abgleich in der Familie läuft zuverlässiger.
+
+ENGLISH
+Events now look calmer and clearer, with a new event view and a tidy form with a timeline. You can see who last changed an event. If you like, Face ID protects your family's data. There is also a new app icon, more contrast, large text without clipping and better VoiceOver support. On iPad, plan faster with a keyboard and shortcuts. "Good to know" explains more. And syncing within your family is more reliable.
+
+DANSK
+Aftaler ser nu roligere og klarere ud, med en ny aftalevisning og en overskuelig formular med tidslinje. I kan se, hvem der sidst har ændret en aftale. Hvis I vil, beskytter Face ID jeres familiedata. Derudover et nyt app-ikon, mere kontrast, stor tekst uden afskæring og bedre VoiceOver. På iPad planlægger I hurtigere med tastatur og genveje. „Godt at vide“ forklarer mere. Og synkroniseringen i familien er mere pålidelig.
+
+Belege (main seit PR #16 = 2.7 (87)): Termin-Ansicht #45, Formular #21, „Zuletzt geändert“ #44, App-Sperre Face ID #36, App-Icon/Kontrast #23, Große Schrift #25, VoiceOver #26, iPad-Tastatur #39, Gut zu wissen #22/#40, Abgleich #20/#43 sowie Export- und Familienzugang-Korrekturen.
+Bewusst weggelassen: „Bereit für das iPhone Duo“ – Duo-Layout gibt es schon seit 2.6; der kleine Duo-Fix steckt erst in PR #46 (noch nicht gemergt).
