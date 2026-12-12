@@ -77,6 +77,7 @@ for_us:
 soon:
   title: "Neu in TidTil 2.7.3."
   version: "Jetzt in 2.7.3"
+  image_alt: "TidTil Termin-Ansicht „Mittag mit Oma“ als Karte, mit „Zuletzt geändert von Ben“."
   items:
     - title: "Termine als ruhige Karten"
       text: "Ein Tipp öffnet den Termin als übersichtliche Karte: Zeit, Personen und Erinnerung auf einen Blick, Bearbeiten und Löschen gleich darunter. Das Formular zum Anlegen kommt im selben Stil, oben in der Farbe der Person."
@@ -84,14 +85,14 @@ soon:
       text: "Bei jedem Familientermin steht, wer ihn angelegt und wer ihn zuletzt geändert hat. Ändern dürfen weiterhin alle."
     - title: "Face ID für TidTil"
       text: "Auf Wunsch schützen Face ID, Touch ID oder der Gerätecode die App vor neugierigen Blicken. Die Sperre ist zuerst aus, und TidTil sieht dabei nie biometrische Daten."
-    - title: "Widgets für den Home-Bildschirm"
-      text: "„Als Nächstes“ und „Heute bei uns“ zeigen eure Familientermine, ohne die App zu öffnen. Private Termine bleiben draußen."
+    - title: "Lange drücken, schneller planen"
+      text: "Halte einen Termin gedrückt, um ihn direkt zu bearbeiten, als neuen Termin zu verwenden oder zu löschen."
     - title: "Für alle gut lesbar"
       text: "VoiceOver, große Schrift, „Kontrast erhöhen“ und „Bewegung reduzieren“ werden jetzt durchgehend unterstützt. Auch bei sehr großer Schrift bleibt nichts abgeschnitten."
-    - title: "iPad mit Tastatur, iPhone Duo"
-      text: "Mit ⌘N legst du einen Termin an, mit ⌘T springst du zu heute, mit ⌘ und den Pfeiltasten durch die Tage. Auf dem aufgeklappten iPhone Duo stehen Monat und Tag nebeneinander."
-    - title: "Von privat in die Familie"
-      text: "Einen privaten Termin holst du mit einem Tipp in den Familienkalender. Danach sieht ihn die ganze Familie."
+    - title: "iPad mit Tastatur"
+      text: "Mit ⌘N legst du einen Termin an, mit ⌘T springst du zu heute, mit ⌘ und den Pfeiltasten durch die Tage. Alle Befehle stehen auch in der Menüleiste."
+    - title: "Zuverlässig in der ganzen Familie"
+      text: "Der Abgleich in der Familie läuft stabiler, auch wenn du einen privaten Termin in den Familienkalender holst."
     - title: "Neues Icon, mehr Hilfe"
       text: "Zwei Kreise in Grün und Gold, passend für hellen, dunklen und getönten Home-Bildschirm. Unter „Gut zu wissen“ im Profil gibt es neue Themen und eine Suche."
 

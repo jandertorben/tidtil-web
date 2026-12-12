@@ -76,6 +76,7 @@ for_us:
 soon:
   title: "New in TidTil 2.7.3."
   version: "New in 2.7.3"
+  image_alt: "TidTil event view “Lunch with Grandma” as a card, showing who changed it last."
   items:
     - title: "Events as calm cards"
       text: "One tap opens an event as a clear card: time, people and reminder at a glance, with edit and delete right below. The form for adding an event comes in the same style, topped with the person’s colour."
@@ -83,14 +84,14 @@ soon:
       text: "Every family event shows who added it and who changed it last. Everyone can still make changes."
     - title: "Face ID for TidTil"
       text: "If you like, Face ID, Touch ID or your device passcode keep the app private. The lock is off at first, and TidTil never sees any biometric data."
-    - title: "Widgets for your Home Screen"
-      text: "“Up Next” and “Family Today” show your family events without opening the app. Private events stay out."
+    - title: "Press and hold, plan faster"
+      text: "Press and hold an event to edit it right away, use it as a new event or delete it."
     - title: "Easy to read for everyone"
       text: "VoiceOver, larger text, “Increase Contrast” and “Reduce Motion” are now supported throughout. Even with very large text, nothing gets cut off."
-    - title: "iPad with keyboard, iPhone Duo"
-      text: "Press ⌘N to add an event, ⌘T to jump to today, and ⌘ with the arrow keys to move through the days. On an unfolded iPhone Duo, month and day sit side by side."
-    - title: "From private to family"
-      text: "Move a private event into the family calendar with one tap. From then on, the whole family sees it."
+    - title: "iPad with keyboard"
+      text: "Press ⌘N to add an event, ⌘T to jump to today, and ⌘ with the arrow keys to move through the days. Every command is in the menu bar too."
+    - title: "Reliable across the family"
+      text: "Syncing within your family is more dependable, including when you move a private event into the family calendar."
     - title: "New icon, more help"
       text: "Two circles in green and gold, made for light, dark and tinted Home Screens. “Good to know” in your profile has new topics and a search."
 

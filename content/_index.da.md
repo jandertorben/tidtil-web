@@ -76,6 +76,7 @@ for_us:
 soon:
   title: "Nyt i TidTil 2.7.3."
   version: "Nyt i 2.7.3"
+  image_alt: "TidTil aftalevisning »Frokost med mormor« som kort, med hvem der sidst har ændret aftalen."
   items:
     - title: "Aftaler som rolige kort"
       text: "Ét tryk åbner aftalen som et overskueligt kort: tid, personer og påmindelse med ét blik, redigér og slet lige nedenunder. Formularen til nye aftaler har samme stil, øverst i personens farve."
@@ -83,14 +84,14 @@ soon:
       text: "Ved hver familieaftale står der, hvem der oprettede den, og hvem der sidst ændrede den. Alle kan stadig ændre."
     - title: "Face ID til TidTil"
       text: "Hvis du vil, beskytter Face ID, Touch ID eller enhedens kode appen mod nysgerrige blikke. Låsen er slået fra fra start, og TidTil ser aldrig biometriske data."
-    - title: "Widgets til hjemmeskærmen"
-      text: "»Næste aftale« og »Hos os i dag« viser jeres familieaftaler uden at åbne appen. Private aftaler bliver udenfor."
+    - title: "Hold nede, planlæg hurtigere"
+      text: "Hold en aftale nede for at redigere den med det samme, bruge den som ny aftale eller slette den."
     - title: "Let at læse for alle"
       text: "VoiceOver, større tekst, »Øg kontrast« og »Reducer bevægelse« understøttes nu hele vejen igennem. Selv med meget stor tekst bliver intet skåret af."
-    - title: "iPad med tastatur, iPhone Duo"
-      text: "Med ⌘N opretter du en aftale, med ⌘T hopper du til i dag, og med ⌘ og piletasterne bladrer du gennem dagene. På en udfoldet iPhone Duo står måned og dag side om side."
-    - title: "Fra privat til familien"
-      text: "Flyt en privat aftale over i familiekalenderen med ét tryk. Derefter ser hele familien den."
+    - title: "iPad med tastatur"
+      text: "Med ⌘N opretter du en aftale, med ⌘T hopper du til i dag, og med ⌘ og piletasterne bladrer du gennem dagene. Alle kommandoer findes også i menulinjen."
+    - title: "Pålidelig i hele familien"
+      text: "Synkroniseringen i familien er mere stabil, også når du flytter en privat aftale over i familiekalenderen."
     - title: "Nyt ikon, mere hjælp"
       text: "To cirkler i grønt og guld, lavet til lys, mørk og tonet hjemmeskærm. Under »Godt at vide« i profilen er der nye emner og en søgning."
 

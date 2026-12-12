@@ -1,0 +1,14 @@
+{{- /* App-Screenshot mit 1x/2x. Gibt es daneben eine Fassung „…-dark.webp“, steht sie als zweites Bild
+   im Code und wird per CSS (.shot-light/.shot-dark) passend zum Hell-/Dunkel-Modus der Seite gezeigt.
+   Ein ausgeblendetes Bild mit loading="lazy" lädt der Browser nicht.
+   Dict: src (Pfad unter static), alt, cls (Klasse fürs Bild), eager (bool). */ -}}
+{{- $src := .src -}}
+{{- $cfg := imageConfig (printf "static/%s" $src) -}}
+{{- $dark := replace $src ".webp" "-dark.webp" -}}
+{{- $hasDark := fileExists (printf "static/%s" $dark) -}}
+{{- $cls := .cls | default "" -}}
+{{- $load := cond (.eager | default false) "eager" "lazy" -}}
+<img class="{{ $cls }}{{ if $hasDark }} shot-light{{ end }}" src="{{ $src | relURL }}" srcset="{{ $src | relURL }} 1x, {{ replace $src ".webp" "@2x.webp" | relURL }} 2x" alt="{{ .alt }}" width="{{ $cfg.Width }}" height="{{ $cfg.Height }}" loading="{{ $load }}"{{ if .eager }} fetchpriority="high"{{ else }} decoding="async"{{ end }}>
+{{- if $hasDark }}
+<img class="{{ $cls }} shot-dark" src="{{ $dark | relURL }}" srcset="{{ $dark | relURL }} 1x, {{ replace $dark ".webp" "@2x.webp" | relURL }} 2x" alt="{{ .alt }}" width="{{ $cfg.Width }}" height="{{ $cfg.Height }}" loading="lazy" decoding="async">
+{{- end }}

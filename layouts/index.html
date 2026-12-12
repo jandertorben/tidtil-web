@@ -32,10 +32,10 @@
       {{ partial "proof.html" $p.proof }}
     </div>
   </div>
-  {{- $phone := printf "img/2.7/phone-tag-%s.webp" $lang -}}
+  {{- $phone := printf "img/2.7.3/phone-tag-%s.webp" $lang -}}
   <figure class="hero-art">
     {{ partial "circles.html" "light" }}
-    <img class="hero-phone" src="{{ $phone | relURL }}" srcset="{{ $phone | relURL }} 1x, {{ replace $phone ".webp" "@2x.webp" | relURL }} 2x" alt="{{ $p.hero_alt }}" width="248" height="520" loading="eager" fetchpriority="high">
+    {{ partial "shot.html" (dict "src" $phone "alt" $p.hero_alt "cls" "hero-phone" "eager" true) }}
   </figure>
 </section>
 
@@ -120,9 +120,9 @@
   <div class="feature">
     {{- $src := .image -}}
     {{- $src2 := replace $src ".webp" "@2x.webp" -}}
-    {{- $zp := printf "img/2.7/phone-zeit-%s.webp" $lang }}
+    {{- $zp := printf "img/2.7.3/phone-zeit-%s.webp" $lang }}
     <figure class="zeit-art">
-      <img src="{{ $zp | relURL }}" srcset="{{ $zp | relURL }} 1x, {{ replace $zp ".webp" "@2x.webp" | relURL }} 2x" alt="{{ .alt }}" width="229" height="480" loading="lazy" decoding="async">
+      {{ partial "shot.html" (dict "src" $zp "alt" .alt) }}
     </figure>
     <div class="feature-text">
       <p class="clock" aria-hidden="true">17:00</p>
@@ -140,14 +140,22 @@
     <h2 id="soon-title" class="h-section">{{ .title }}</h2>
     {{ with .version }}<p class="soon-version">{{ . }}</p>{{ end }}
   </div>
-  <ul class="soon-list">
-    {{- range .items }}
-    <li>
-      <h3 class="h-feature-sm">{{ .title }}</h3>
-      <p class="copy">{{ .text }}</p>
-    </li>
+  {{- $sp := printf "img/2.7.3/phone-ansicht-%s.webp" $lang }}
+  <div class="soon-body{{ if and .image_alt (fileExists (printf "static/%s" $sp)) }} soon-has-art{{ end }}">
+    <ul class="soon-list">
+      {{- range .items }}
+      <li>
+        <h3 class="h-feature-sm">{{ .title }}</h3>
+        <p class="copy">{{ .text }}</p>
+      </li>
+      {{- end }}
+    </ul>
+    {{- if and .image_alt (fileExists (printf "static/%s" $sp)) }}
+    <figure class="soon-art">
+      {{ partial "shot.html" (dict "src" $sp "alt" .image_alt) }}
+    </figure>
     {{- end }}
-  </ul>
+  </div>
 </section>
 {{- end }}
 
