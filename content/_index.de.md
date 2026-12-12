@@ -36,6 +36,14 @@ live:
     - { start: 1110, end: 1200, who: 4, family: true, what: "Abendessen bei Oma" }
     - { start: 1200, end: 1260, who: 0, family: true, what: "Elternabend" }
 
+# Vorstellungsvideo (nur DE, Text im Video ist deutsch). Selbst gehostet, kein YouTube.
+video:
+  title: "TidTil in 30 Sekunden."
+  text: "Was heute ansteht, wer den Termin sieht und wann ihr wieder Zeit für euch habt – einmal kurz durch die App."
+  src: "video/tidtil-vorstellung-de.mp4"
+  poster: "video/tidtil-vorstellung-de.webp"
+  label: "Vorstellungsvideo von TidTil, 30 Sekunden"
+
 features:
   title: "Bewusst einfach."
   text: "Kein Kalender für alles – ein Planer für eure Familie. Viele Familienplaner wollen alles abdecken. TidTil bleibt bei einer Frage: Was steht heute bei uns an?"
@@ -75,25 +83,26 @@ for_us:
   height: 600
 
 soon:
-  title: "Neu in TidTil 2.7."
-  version: "Jetzt in 2.7"
+  title: "Neu in TidTil 2.7.3."
+  version: "Jetzt in 2.7.3"
+  image_alt: "TidTil Termin-Ansicht „Mittag mit Oma“ als Karte, mit „Zuletzt geändert von Ben“."
   items:
-    - title: "Jetzt auch auf dem iPad"
-      text: "Auf dem iPad steht der Monat neben deinem Tagesplan und den Details zum Termin. Feiertage stehen mit Namen im Monat. Beim Anlegen wählst du direkt „Privat“ oder „Familie“."
-    - title: "Erst fragen, dann beitreten"
-      text: "Bevor du einem Familienkalender beitrittst, fragt TidTil nach und zeigt dir, wer deine neuen Familientermine sieht. Private Termine bleiben privat."
-    - title: "Nach dem Import direkt einladen"
-      text: "Sind deine Termine aus dem Apple Kalender übernommen, lädst du deine Familie gleich im Anschluss ein."
-    - title: "Ein Symbol, das zum Termin passt"
-      text: "Auf Geräten mit Apple Intelligence zeigt ein Termin ein passendes Symbol, etwa eine Note fürs Konzert. Erkannt wird auf dem Gerät, der Titel verlässt es nicht."
-    - title: "Mehr Platz bei großer Schrift"
-      text: "Wer größere Schrift eingestellt hat, sieht die Termine in der Tagesansicht jetzt mit mehr Platz."
-    - title: "Alles im Profil"
-      text: "Familie und Einladungen, der Kalender mit Arbeitswoche, Feiertagen und Import sowie die Einstellungen liegen jetzt gesammelt im Profil. Dort schaltest du auch den Tagesüberblick am Morgen ein oder aus."
-    - title: "Siri versteht mehr"
-      text: "Siri erkennt mehr Formulierungen, um einen Termin anzulegen, zum Beispiel „Mit TidTil einen Termin anlegen“."
-    - title: "Weiter dabei aus 2.6"
-      text: "Kalenderimport aus dem Apple Kalender, Früh- oder Spätschicht am Profilkreis, Feiertage für dein Bundesland, die Woche im Querformat und das iPhone Duo quer aufgeklappt."
+    - title: "Termine als ruhige Karten"
+      text: "Ein Tipp öffnet den Termin als übersichtliche Karte: Zeit, Personen und Erinnerung auf einen Blick, Bearbeiten und Löschen gleich darunter. Das Formular zum Anlegen kommt im selben Stil, oben in der Farbe der Person."
+    - title: "Wer hat zuletzt geändert?"
+      text: "Bei jedem Familientermin steht, wer ihn angelegt und wer ihn zuletzt geändert hat. Ändern dürfen weiterhin alle."
+    - title: "Face ID für TidTil"
+      text: "Auf Wunsch schützen Face ID, Touch ID oder der Gerätecode die App vor neugierigen Blicken. Die Sperre ist zuerst aus, und TidTil sieht dabei nie biometrische Daten."
+    - title: "Lange drücken, schneller planen"
+      text: "Halte einen Termin gedrückt, um ihn direkt zu bearbeiten, als neuen Termin zu verwenden oder zu löschen."
+    - title: "Für alle gut lesbar"
+      text: "VoiceOver, große Schrift, „Kontrast erhöhen“ und „Bewegung reduzieren“ werden jetzt durchgehend unterstützt. Auch bei sehr großer Schrift bleibt nichts abgeschnitten."
+    - title: "iPad mit Tastatur"
+      text: "Mit ⌘N legst du einen Termin an, mit ⌘T springst du zu heute, mit ⌘ und den Pfeiltasten durch die Tage. Alle Befehle stehen auch in der Menüleiste."
+    - title: "Zuverlässig in der ganzen Familie"
+      text: "Der Abgleich in der Familie läuft stabiler, auch wenn du einen privaten Termin in den Familienkalender holst."
+    - title: "Neues Icon, mehr Hilfe"
+      text: "Zwei Kreise in Grün und Gold, passend für hellen, dunklen und getönten Home-Bildschirm. Unter „Gut zu wissen“ im Profil gibt es neue Themen und eine Suche."
 
 demo:
   title: "Tragt es gleich hier ein."
@@ -177,6 +186,10 @@ faq:
     a: "Private Termine erkennst du am kleinen Schloss. Sie sind nur für dich sichtbar und werden getrennt von den Familienterminen gespeichert. Mit TidTil Familie kannst du einen privaten Termin jederzeit für die Familie freigeben."
   - q: "Gibt es Erinnerungen?"
     a: "Ja, für jeden Termin einzeln. Optional zeigt der Tagesüberblick morgens kompakt, was ansteht."
+  - q: "Kann ich TidTil mit Face ID schützen?"
+    a: "Ja. Unter „Daten & Freigabe“ schaltest du die App-Sperre ein, mit Face ID, Touch ID oder dem Gerätecode. Du wählst, ob sie sofort, nach einer Minute oder nach 15 Minuten greift. Die Prüfung übernimmt iOS, TidTil erhält keine Gesichts- oder Fingerabdruckdaten."
+  - q: "Gibt es Widgets?"
+    a: "Ja, zwei: „Als Nächstes“ und „Heute bei uns“. Sie zeigen nur Familientermine, private Termine und „Zeit für uns“ nie."
 
 close:
   title: "Wissen, was ansteht. Dann das Handy weglegen."

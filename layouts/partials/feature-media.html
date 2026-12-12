@@ -1,12 +1,13 @@
-{{- /* Feature-Bild. Gibt es eine freigestellte Fassung (img/2.7/cut-…), steht das Gerät
+{{- /* Feature-Bild. Gibt es eine freigestellte Fassung (img/2.7.3/cut-… oder img/2.7/cut-…), steht das Gerät
    ohne Kasten vor einem Kreis aus dem App-Icon. Sonst das bisherige Foto.
    Dict: row (Zeile aus features.rows), tone ("sage" oder "gold"), cls (Klasse fürs Foto). */ -}}
 {{- $r := .row -}}
-{{- $cut := printf "img/2.7/cut-%s" (path.Base $r.image) -}}
+{{- $cut := printf "img/2.7.3/cut-%s" (path.Base $r.image) -}}
+{{- if not (fileExists (printf "static/%s" $cut)) }}{{ $cut = printf "img/2.7/cut-%s" (path.Base $r.image) }}{{ end -}}
 {{- if fileExists (printf "static/%s" $cut) -}}
 {{- $cfg := imageConfig (printf "static/%s" $cut) -}}
 <figure class="device device-{{ .tone }}{{ if gt $cfg.Width $cfg.Height }} device-wide{{ end }}">
-  <img src="{{ $cut | relURL }}" srcset="{{ $cut | relURL }} 1x, {{ replace $cut ".webp" "@2x.webp" | relURL }} 2x" alt="{{ $r.alt }}" width="{{ $cfg.Width }}" height="{{ $cfg.Height }}" loading="lazy" decoding="async">
+  {{ partial "shot.html" (dict "src" $cut "alt" $r.alt) }}
 </figure>
 {{- else -}}
 {{- $src2 := replace $r.image ".webp" "@2x.webp" -}}

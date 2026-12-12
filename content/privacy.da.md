@@ -1,7 +1,7 @@
 ---
 title: "Privatliv"
 slug: "privatliv"
-updated: "11. december 2026"
+updated: "12. december 2026"
 description: "Privatliv hos TidTil – transparent information om appen og hjemmesiden."
 ---
 
@@ -27,6 +27,7 @@ Der er på nuværende tidspunkt ikke udpeget en databeskyttelsesrådgiver, da vi
 - Påmindelser og beskeder om nye familieaftaler oprettes som **lokale iOS-notifikationer**.
 - **TidTil Familie** kan prøves gratis én gang i 14 dage. Prøveadgangen slutter automatisk og bliver ikke til et betalt abonnement.
 - Køb og abonnementer håndteres via **Apple StoreKit/App Store**.
+- **App-låsen** med Face ID, Touch ID eller enhedens kode er slået fra som standard. Kontrollen udføres af iOS; TidTil modtager ingen biometriske data.
 - **Widgets** viser kun familieaftaler fra en beskyttet fil på enheden. **Siri** fungerer via Apples App Intents-grænseflade.
 - Hjemmesiden bruger **ingen eksternt indlæste webfonts, egen webanalyse eller reklametrackere**.
 
@@ -49,7 +50,8 @@ En aftale kan blandt andet indeholde:
 - navn på en person ved fødselsdage eller årsdage,
 - tilknytning til familiemedlemmer eller lokalt oprettede personer,
 - tekniske identifikatorer for tilknyttede CloudKit-deltagere,
-- en teknisk identifikator for det familiemedlem, der oprettede aftalen.
+- en teknisk identifikator for det familiemedlem, der oprettede aftalen,
+- en teknisk identifikator for det familiemedlem, der sidst ændrede aftalen, og tidspunktet for ændringen (fra version 2.7.3). Aftalevisningen viser navnet på dette familiemedlem.
 
 ### Familiemedlemmer og lokalt oprettede personer
 
@@ -172,6 +174,7 @@ Nogle ikke-indholdsmæssige indstillinger gemmes lokalt via Apples `UserDefaults
 - indstillingen for helligdage (slået fra, hele landet eller en delstat, evt. med lokale helligdage som Mariæ Himmelfart, fredsfesten i Augsburg eller Kristi Legemsfest i dele af Sachsen og Thüringen),
 - indstillingen „Arbejdsuge“ (tidlig eller sen vagt, referenceuge og enkeltvis ændrede uger),
 - indstillingerne for dagsoverblikket (til eller fra, tidspunkt),
+- indstillingerne for app-låsen (til eller fra, ventetid, se 1.15),
 - dit valg om abonnementsstatistik og tekniske tidsstempler, så en hændelse ikke sendes flere gange.
 
 Helligdage og arbejdsuge gemmes kun på denne enhed. De deles hverken med din familie eller synkroniseres via iCloud/CloudKit.
@@ -267,6 +270,15 @@ Under „Godt at vide“ findes en diagnosevisning. Den viser tekniske tilstande
 
 Diagnosen indeholder ingen navne og intet aftaleindhold, aldrig notifikations-tokenet i klartekst og af konto-id'er højst de første seks tegn og længden. Den forlader kun din enhed, hvis du selv kopierer den til udklipsholderen med „Kopiér alt“ og fx sender den til os pr. e-mail.
 
+### 1.15 App-lås (Face ID, Touch ID eller enhedens kode)
+
+Under „Data & deling“ kan du beskytte TidTil med Face ID, Touch ID, Optic ID eller enhedens kode. App-låsen er **slået fra som standard**.
+
+- Kontrollen udføres af iOS via Apples grænseflade **LocalAuthentication**. TidTil modtager kun resultatet „lykkedes“ eller „lykkedes ikke“. **TidTil modtager aldrig ansigts- eller fingeraftryksdata**; de forlader ikke enheden.
+- Der kontrolleres altid med enhedens kode som reserve. Uden kode kan låsen ikke slås til; fjernes koden senere, slår låsen sig selv fra, næste gang appen åbnes.
+- Der gemmes kun dine indstillinger (til eller fra, ventetid „Med det samme“, „Efter 1 minut“ eller „Efter 15 minutter“), lokalt på enheden. De synkroniseres ikke.
+- Låsen dækker appens brugerflade, også forhåndsvisningen i appvælgeren. Den tilføjer ingen ekstra kryptering; dine data er under alle omstændigheder beskyttet af iOS-filbeskyttelsen (se 1.2). Synkronisering, påmindelser, notifikationer og widgets kører videre og kan fortsat vise aftaleindhold.
+
 ## 2. Privatliv på TidTil-hjemmesiden
 
 ### 2.1 Hosting via GitHub Pages
@@ -313,7 +325,7 @@ Når GDPR finder anvendelse, baserer vi især behandlingen på:
 - **GDPR artikel 6, stk. 1, litra f**, når behandlingen er nødvendig for sikker og pålidelig drift af hjemmesiden eller behandling af generelle henvendelser,
 - **GDPR artikel 6, stk. 1, litra f**, når start og status for prøveadgangens poster opgøres samlet for at tælle, hvor mange prøver der er startet, og hvor mange der er blevet til et abonnement.
 
-Når behandling alene udløses af en valgfri funktion – f.eks. valg af profilbillede, aktivering af en påmindelse, overførsel af aftaler fra Apple Kalender, invitation af familiemedlemmer, tilføjelse af en widget eller oprettelse af en aftale med Siri – sker behandlingen kun, når du aktivt bruger funktionen. Hvis samtykke fremover bliver juridisk nødvendigt for en bestemt behandling, vil TidTil indhente det særskilt.
+Når behandling alene udløses af en valgfri funktion – f.eks. valg af profilbillede, aktivering af en påmindelse, overførsel af aftaler fra Apple Kalender, invitation af familiemedlemmer, tilføjelse af en widget, oprettelse af en aftale med Siri eller aktivering af app-låsen – sker behandlingen kun, når du aktivt bruger funktionen. Hvis samtykke fremover bliver juridisk nødvendigt for en bestemt behandling, vil TidTil indhente det særskilt.
 
 ## 5. Dine rettigheder
 

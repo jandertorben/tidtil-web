@@ -240,6 +240,27 @@ html:not(.js) .js-only{display:none!important}
 .soon-list li{border-top:1px solid var(--ink);padding:26px 0 30px;display:flex;flex-direction:column;gap:10px;max-width:40em}
 .soon-list h3{font-family:var(--font)}
 .soon-list p{max-width:38em}
+.soon-body.soon-has-art{display:grid;grid-template-columns:minmax(0,40em) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.soon-art{position:sticky;top:clamp(72px,10vh,120px);margin:0;display:grid;place-items:center;padding:clamp(24px,4vw,48px) 0}
+.soon-art::before{content:"";position:absolute;width:min(92%,420px);aspect-ratio:1;border-radius:50%;background:var(--logo-sage);top:50%;left:50%;transform:translate(-50%,-50%)}
+.soon-art img{position:relative;width:clamp(200px,70%,260px);height:auto;filter:drop-shadow(0 26px 34px var(--shadow))}
+@media (max-width:860px){
+  .soon-body.soon-has-art{grid-template-columns:minmax(0,1fr)}
+  .soon-art{position:relative;top:auto;order:-1}
+}
+.video{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(32px,6vw,96px);padding-top:clamp(72px,9vw,128px)}
+.video-text{flex:1 1 320px;max-width:32em;display:flex;flex-direction:column;gap:16px}
+.video-art{flex:0 1 360px;margin:0 auto;position:relative;display:grid;place-items:center;padding:clamp(16px,3vw,40px) 0}
+.video-art::before{content:"";position:absolute;width:min(110%,440px);aspect-ratio:1;border-radius:50%;background:var(--logo-gold);top:50%;left:50%;transform:translate(-50%,-50%)}
+.video-player{position:relative;display:block;width:clamp(220px,70vw,320px);height:auto;aspect-ratio:9/16;border-radius:28px;background:var(--bg);filter:drop-shadow(0 26px 34px var(--shadow))}
+/* App-Screenshots in Hell und Dunkel: passend zur Seite (System oder eigene Wahl im Fuß). */
+.shot-dark{display:none}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .shot-light{display:none}
+  :root:not([data-theme="light"]) .shot-dark{display:block}
+}
+:root[data-theme="dark"] .shot-light{display:none}
+:root[data-theme="dark"] .shot-dark{display:block}
 
 /* ---------- Home: Demo ---------- */
 .demo-wrap{padding-top:clamp(88px,10vw,152px);padding-bottom:clamp(88px,10vw,152px)}
