@@ -36,6 +36,14 @@ live:
     - { start: 1110, end: 1200, who: 4, family: true, what: "Abendessen bei Oma" }
     - { start: 1200, end: 1260, who: 0, family: true, what: "Elternabend" }
 
+# Vorstellungsvideo (nur DE, Text im Video ist deutsch). Selbst gehostet, kein YouTube.
+video:
+  title: "TidTil in 30 Sekunden."
+  text: "Was heute ansteht, wer den Termin sieht und wann ihr wieder Zeit für euch habt – einmal kurz durch die App."
+  src: "video/tidtil-vorstellung-de.mp4"
+  poster: "video/tidtil-vorstellung-de.webp"
+  label: "Vorstellungsvideo von TidTil, 30 Sekunden"
+
 features:
   title: "Bewusst einfach."
   text: "Kein Kalender für alles – ein Planer für eure Familie. Viele Familienplaner wollen alles abdecken. TidTil bleibt bei einer Frage: Was steht heute bei uns an?"

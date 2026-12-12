@@ -68,6 +68,20 @@
   </div>
 </section>
 
+{{- with $p.video }}
+<section id="video" class="wrap video" aria-labelledby="video-title">
+  <div class="video-text">
+    <h2 id="video-title" class="h-section">{{ .title }}</h2>
+    <p class="copy">{{ .text }}</p>
+  </div>
+  <figure class="video-art">
+    <video class="video-player" controls playsinline preload="none" poster="{{ .poster | relURL }}" width="720" height="1280" aria-label="{{ .label }}">
+      <source src="{{ .src | relURL }}" type="video/mp4">
+    </video>
+  </figure>
+</section>
+{{- end }}
+
 {{- with $p.features }}
 {{- $r := .rows }}
 <section id="features" class="wrap features">

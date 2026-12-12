@@ -248,6 +248,11 @@ html:not(.js) .js-only{display:none!important}
   .soon-body.soon-has-art{grid-template-columns:minmax(0,1fr)}
   .soon-art{position:relative;top:auto;order:-1}
 }
+.video{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(32px,6vw,96px);padding-top:clamp(72px,9vw,128px)}
+.video-text{flex:1 1 320px;max-width:32em;display:flex;flex-direction:column;gap:16px}
+.video-art{flex:0 1 360px;margin:0 auto;position:relative;display:grid;place-items:center;padding:clamp(16px,3vw,40px) 0}
+.video-art::before{content:"";position:absolute;width:min(110%,440px);aspect-ratio:1;border-radius:50%;background:var(--logo-gold);top:50%;left:50%;transform:translate(-50%,-50%)}
+.video-player{position:relative;display:block;width:clamp(220px,70vw,320px);height:auto;aspect-ratio:9/16;border-radius:28px;background:var(--bg);filter:drop-shadow(0 26px 34px var(--shadow))}
 /* App-Screenshots in Hell und Dunkel: passend zur Seite (System oder eigene Wahl im Fuß). */
 .shot-dark{display:none}
 @media (prefers-color-scheme:dark){
