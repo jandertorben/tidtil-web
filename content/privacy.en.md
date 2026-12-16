@@ -1,7 +1,7 @@
 ---
 title: "Privacy"
 slug: "privacy"
-updated: "12 December 2026"
+updated: "16 December 2026"
 description: "Privacy at TidTil – transparent information about the app and website."
 ---
 
@@ -23,7 +23,7 @@ No data protection officer is currently designated because, based on the present
 - TidTil operates **no proprietary backend server for calendar content**.
 - No ads, no ad tracking. Subscription statistics only with your consent.
 - There are **no third-party SDKs**.
-- For the **calendar import**, TidTil reads Apple Calendar on your device only with your permission. Only the **title, start and end** of the events you select are taken over. None of this is sent to us.
+- For the **calendar import**, TidTil reads Apple Calendar on your device only with your permission. Only the **title, start and end** of the events you select are taken over, from version 2.8 also the **location and notes**. None of this is sent to us.
 - Event reminders and notifications about new family events are generated as **local iOS notifications**.
 - **TidTil Family** can be tried once free of charge for 14 days. The trial access ends automatically and does not convert into a paid subscription.
 - Purchases and subscriptions are handled through **Apple StoreKit/App Store**.
@@ -44,7 +44,8 @@ An event may contain, among other things:
 - event title,
 - start and end date and time,
 - multi-day status,
-- repeat rule,
+- repeat rule, from version 2.8 also the interval, end date and skipped days of a series,
+- location and notes, if you enter them (from version 2.8),
 - selected reminder,
 - event type, such as regular event, birthday or anniversary,
 - a person's name for birthdays or anniversaries,
@@ -52,6 +53,8 @@ An event may contain, among other things:
 - technical identifiers of assigned CloudKit participants,
 - a technical identifier of the family member who created the event,
 - a technical identifier of the family member who last changed the event, and the time of that change (from version 2.7.3). The event view shows the name of that family member.
+
+Location and notes are stored and synced like the rest of the event. For a family event, the invited family members can see them too. The location is text you type yourself; TidTil does not request your device location. If you tap the location in the event view, Apple Maps opens and searches for that text. Apple’s privacy policy applies to this.
 
 ### Family members and locally created people
 
@@ -142,7 +145,7 @@ The calendar import lets you take over events from Apple's Calendar app into Tid
 
 - **Read only:** TidTil reads the calendar only while you use the calendar import, and does not change, delete or add anything in Apple Calendar.
 - **On the device only:** The import shows the calendars set up in Apple Calendar on your device (including those from other accounts, if any) and their events within the period you choose, starting today. Reading, displaying and selecting happen on your device only. Calendar data from Apple Calendar is not sent to us.
-- **Only title, start and end:** For the events you select, TidTil takes over only the title, start and end. Location, notes, attendees, alerts, colours and other details are not taken over.
+- **Only these details:** For the events you select, TidTil takes over the title, start and end, from version 2.8 also the location and notes. Very long locations and notes are shortened. Attendees, alerts, colours and other details are not taken over.
 - **Private first:** Imported events are stored like private events you create yourself, i.e. locally and in your private iCloud/CloudKit scope (see 1.2). Your family sees an event only once you share it yourself.
 - **One-off:** There is no ongoing sync. Later changes in Apple Calendar are not taken over automatically.
 

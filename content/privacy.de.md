@@ -1,7 +1,7 @@
 ---
 title: "Datenschutz"
 slug: "datenschutz"
-updated: "12. Dezember 2026"
+updated: "16. Dezember 2026"
 description: "Datenschutz bei TidTil: lokale Speicherung, iCloud/CloudKit, TidTil Familie, Käufe, Feedback und Website transparent erklärt."
 ---
 
@@ -23,7 +23,7 @@ Ein Datenschutzbeauftragter ist derzeit nicht benannt, da nach der aktuellen Unt
 - TidTil betreibt **keinen eigenen Backend-Server für Kalenderinhalte**.
 - Keine Werbung, kein Werbe-Tracking. Abo-Statistik nur mit deiner Zustimmung.
 - Es gibt **keine Drittanbieter-SDKs**.
-- Für den **Kalenderimport** liest TidTil nur mit deiner Erlaubnis den Apple Kalender auf deinem Gerät. Übernommen werden nur **Titel, Beginn und Ende** der Termine, die du auswählst. Nichts davon wird an uns übermittelt.
+- Für den **Kalenderimport** liest TidTil nur mit deiner Erlaubnis den Apple Kalender auf deinem Gerät. Übernommen werden nur **Titel, Beginn und Ende** der Termine, die du auswählst, ab Version 2.8 auch **Ort und Notizen**. Nichts davon wird an uns übermittelt.
 - Erinnerungen und Hinweise auf neue Familientermine werden als **lokale iOS-Mitteilungen** erzeugt.
 - **TidTil Familie** kann einmalig 14 Tage kostenlos getestet werden. Der Testzugang endet automatisch und wird nicht kostenpflichtig verlängert.
 - Käufe und Abonnements werden über **Apple StoreKit/App Store** abgewickelt.
@@ -44,7 +44,8 @@ Bei einem Termin können unter anderem gespeichert werden:
 - Titel des Termins,
 - Start- und Enddatum sowie Start- und Endzeit,
 - Kennzeichnung als mehrtägiger Termin,
-- Wiederholungsregel,
+- Wiederholungsregel, ab Version 2.8 auch Abstand, Enddatum und ausgelassene Tage einer Serie,
+- Ort und Notiz, wenn du sie einträgst (ab Version 2.8),
 - gewählte Erinnerung,
 - Terminart, z. B. normaler Termin, Geburtstag oder Jahrestag,
 - Name einer Person bei Geburtstagen oder Jahrestagen,
@@ -52,6 +53,8 @@ Bei einem Termin können unter anderem gespeichert werden:
 - technische Kennungen der zugeordneten CloudKit-Teilnehmer,
 - technische Kennung des Familienmitglieds, das einen Termin angelegt hat,
 - technische Kennung des Familienmitglieds, das einen Termin zuletzt geändert hat, und der Zeitpunkt dieser Änderung (ab Version 2.7.3). Die Termin-Ansicht zeigt dazu den Namen dieses Familienmitglieds.
+
+Ort und Notiz werden wie der übrige Termin gespeichert und synchronisiert. Bei einem Familientermin sehen sie auch die eingeladenen Familienmitglieder. Der Ort ist ein Text, den du selbst eingibst; TidTil fragt deinen Standort nicht ab. Tippst du in der Termin-Ansicht auf den Ort, öffnet sich Apple Karten mit diesem Text als Suche. Dafür gelten die Datenschutzbestimmungen von Apple.
 
 ### Familienmitglieder und lokal angelegte Personen
 
@@ -142,7 +145,7 @@ Mit dem Kalenderimport kannst du Termine aus Apples Kalender-App in TidTil über
 
 - **Nur lesen:** TidTil liest den Kalender ausschließlich, während du den Kalenderimport verwendest, und ändert, löscht oder ergänzt in Apple Kalender nichts.
 - **Nur auf dem Gerät:** Angezeigt werden die Kalender, die auf deinem Gerät in Apple Kalender eingebunden sind (gegebenenfalls auch von anderen Konten), und deren Termine im gewählten Zeitraum ab heute. Das Lesen, Anzeigen und Auswählen geschieht ausschließlich auf deinem Gerät. Kalenderdaten aus Apple Kalender werden nicht an uns übermittelt.
-- **Nur Titel, Beginn und Ende:** Von den Terminen, die du auswählst, übernimmt TidTil nur Titel, Beginn und Ende. Ort, Notizen, Teilnehmer, Erinnerungen, Farben und sonstige Angaben werden nicht übernommen.
+- **Nur diese Angaben:** Von den Terminen, die du auswählst, übernimmt TidTil Titel, Beginn und Ende, ab Version 2.8 auch Ort und Notizen. Sehr lange Orte und Notizen werden gekürzt. Teilnehmer, Erinnerungen, Farben und sonstige Angaben werden nicht übernommen.
 - **Zuerst privat:** Übernommene Termine werden wie selbst angelegte private Termine gespeichert, also lokal und in deinem privaten iCloud/CloudKit-Bereich (siehe 1.2). Für deine Familie werden sie erst sichtbar, wenn du einen Termin selbst freigibst.
 - **Einmalig:** Es gibt keinen laufenden Abgleich. Spätere Änderungen in Apple Kalender werden nicht automatisch übernommen.
 
