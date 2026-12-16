@@ -1,7 +1,7 @@
 ---
 title: "Privatliv"
 slug: "privatliv"
-updated: "12. december 2026"
+updated: "16. december 2026"
 description: "Privatliv hos TidTil – transparent information om appen og hjemmesiden."
 ---
 
@@ -23,7 +23,7 @@ Der er på nuværende tidspunkt ikke udpeget en databeskyttelsesrådgiver, da vi
 - TidTil driver **ingen egen backendserver til kalenderindhold**.
 - Ingen reklamer, ingen reklamesporing. Abonnementsstatistik kun med dit samtykke.
 - Der er **ingen tredjeparts-SDK'er**.
-- Til **kalenderimporten** læser TidTil kun Apple Kalender på din enhed med din tilladelse. Kun **titel, start og slut** for de aftaler, du vælger, overføres. Intet af det sendes til os.
+- Til **kalenderimporten** læser TidTil kun Apple Kalender på din enhed med din tilladelse. Kun **titel, start og slut** for de aftaler, du vælger, overføres, fra version 2.8 også **sted og noter**. Intet af det sendes til os.
 - Påmindelser og beskeder om nye familieaftaler oprettes som **lokale iOS-notifikationer**.
 - **TidTil Familie** kan prøves gratis én gang i 14 dage. Prøveadgangen slutter automatisk og bliver ikke til et betalt abonnement.
 - Køb og abonnementer håndteres via **Apple StoreKit/App Store**.
@@ -44,7 +44,8 @@ En aftale kan blandt andet indeholde:
 - aftalens titel,
 - start- og slutdato samt start- og sluttidspunkt,
 - markering som flerdagesaftale,
-- gentagelsesregel,
+- gentagelsesregel, fra version 2.8 også interval, slutdato og udeladte dage i en serie,
+- sted og note, hvis du angiver dem (fra version 2.8),
 - valgt påmindelse,
 - aftaletype, f.eks. almindelig aftale, fødselsdag eller årsdag,
 - navn på en person ved fødselsdage eller årsdage,
@@ -52,6 +53,8 @@ En aftale kan blandt andet indeholde:
 - tekniske identifikatorer for tilknyttede CloudKit-deltagere,
 - en teknisk identifikator for det familiemedlem, der oprettede aftalen,
 - en teknisk identifikator for det familiemedlem, der sidst ændrede aftalen, og tidspunktet for ændringen (fra version 2.7.3). Aftalevisningen viser navnet på dette familiemedlem.
+
+Sted og note gemmes og synkroniseres som resten af aftalen. Ved en familieaftale kan de inviterede familiemedlemmer også se dem. Stedet er en tekst, du selv skriver; TidTil beder ikke om din placering. Trykker du på stedet i aftalevisningen, åbner Apple Kort og søger efter teksten. Her gælder Apples privatlivspolitik.
 
 ### Familiemedlemmer og lokalt oprettede personer
 
@@ -142,7 +145,7 @@ Med kalenderimporten kan du overføre aftaler fra Apples Kalender-app til TidTil
 
 - **Kun læsning:** TidTil læser kun kalenderen, mens du bruger kalenderimporten, og ændrer, sletter eller tilføjer intet i Apple Kalender.
 - **Kun på enheden:** Importen viser de kalendere, der er sat op i Apple Kalender på din enhed (evt. også fra andre konti), og deres aftaler i det valgte tidsrum fra i dag. Læsning, visning og valg sker udelukkende på din enhed. Kalenderdata fra Apple Kalender sendes ikke til os.
-- **Kun titel, start og slut:** For de aftaler, du vælger, overfører TidTil kun titel, start og slut. Sted, noter, deltagere, påmindelser, farver og andre oplysninger overføres ikke.
+- **Kun disse oplysninger:** For de aftaler, du vælger, overfører TidTil titel, start og slut, fra version 2.8 også sted og noter. Meget lange steder og noter forkortes. Deltagere, påmindelser, farver og andre oplysninger overføres ikke.
 - **Først privat:** Overførte aftaler gemmes som private aftaler, du selv har oprettet, dvs. lokalt og i dit private iCloud/CloudKit-område (se 1.2). Din familie ser først en aftale, når du selv deler den.
 - **Én gang:** Der er ingen løbende synkronisering. Senere ændringer i Apple Kalender overføres ikke automatisk.
 
