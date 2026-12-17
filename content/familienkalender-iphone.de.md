@@ -53,7 +53,7 @@ TidTil verfolgt bewusst einen anderen Ansatz: **Termine organisieren, den Tag ü
 
 TidTil ist kein Ersatz für einen vollständigen Kalender, sondern bewusst schlanker. Diese Übersicht zeigt, worin sich TidTil von Apple Kalender, Google Kalender und FamCal unterscheidet.
 
-<div class="compare-table-wrap">
+<div class="compare-table-wrap" tabindex="0" role="region" aria-label="Vergleichstabelle: Familienkalender fürs iPhone">
 <table class="compare-table">
 <thead>
 <tr><th scope="col">Merkmal</th><th scope="col">TidTil</th><th scope="col">Apple Kalender</th><th scope="col">Google Kalender</th><th scope="col">FamCal</th></tr>
