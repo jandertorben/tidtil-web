@@ -36,7 +36,7 @@ The app shows **no ads and no pop-ups**, and it does not analyse your personal d
 
 FamilyWall combines a family calendar with shopping lists and tasks. TidTil lets you plan shared and private events. You’ll need another tool for groceries or household tasks.
 
-<div class="compare-table-wrap">
+<div class="compare-table-wrap" tabindex="0" role="region" aria-label="Comparison table: TidTil and FamilyWall">
 <table class="compare-table">
 <thead>
 <tr><th scope="col">Feature</th><th scope="col">TidTil</th><th scope="col">FamilyWall</th></tr>

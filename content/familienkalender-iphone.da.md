@@ -53,7 +53,7 @@ TidTil vælger bevidst en anden tilgang: **Organisér aftaler, få overblik over
 
 TidTil skal ikke erstatte en fuld kalender-app – det er bevidst enklere. Denne oversigt viser, hvordan TidTil adskiller sig fra Apple Kalender, Google Kalender og FamCal.
 
-<div class="compare-table-wrap">
+<div class="compare-table-wrap" tabindex="0" role="region" aria-label="Sammenligningstabel: familiekalendere til iPhone">
 <table class="compare-table">
 <thead>
 <tr><th scope="col">Funktion</th><th scope="col">TidTil</th><th scope="col">Apple Kalender</th><th scope="col">Google Kalender</th><th scope="col">FamCal</th></tr>

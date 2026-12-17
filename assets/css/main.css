@@ -413,7 +413,8 @@ html:not(.js) .js-only{display:none!important}
 .prose .legal-block a{margin-top:8px;align-self:flex-start}
 
 /* Vergleichstabelle */
-.compare-table-wrap{overflow-x:auto;margin:20px 0 12px;border-top:2px solid var(--ink)}
+.compare-table-wrap{overflow-x:auto;margin:20px 0 12px;border-top:2px solid var(--ink);scroll-margin-top:5rem}
+.compare-table-wrap:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .compare-table{border-collapse:collapse;min-width:760px;width:100%}
 .compare-table th,.compare-table td{padding:14px 12px;border-bottom:1px solid var(--rule);font-size:14px;line-height:1.45;text-align:left;vertical-align:top;color:var(--ink)}
 .compare-table th,.compare-table td:first-child{font-weight:700}

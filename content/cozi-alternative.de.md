@@ -36,7 +36,7 @@ Die App zeigt **keine Werbung und keine Pop-ups** und wertet eure persönlichen 
 
 Cozi verbindet den Familienkalender mit Einkaufslisten und Aufgaben. In TidTil plant ihr gemeinsame und private Termine. Für die Einkaufsliste oder die Verteilung von Aufgaben braucht ihr eine andere Lösung.
 
-<div class="compare-table-wrap">
+<div class="compare-table-wrap" tabindex="0" role="region" aria-label="Vergleichstabelle: TidTil und Cozi">
 <table class="compare-table">
 <thead>
 <tr><th scope="col">Funktion</th><th scope="col">TidTil</th><th scope="col">Cozi</th></tr>
