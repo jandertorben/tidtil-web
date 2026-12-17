@@ -36,6 +36,7 @@ ui:
   invite: Opret jeres familiekalender, og send et invitationslink. Så snart de andre er med, kan I planlægge sammen.
   link1: Invitér familien
   link2: Tilføj en aftale
+  reminders_new: Ved familieaftaler får kun de personer, aftalen vedrører, som standard en påmindelse.
   link3: Indstil påmindelser
   one: Ét abonnement
   family: til hele familien.
@@ -63,7 +64,6 @@ ui:
   view: Se visningen i appen
   phone: TidTil på iPhone
   pad: TidTil på iPad
-  preview: Smugkig på TidTil 2.8
   sample: Eksempel på tysk
 stories:
 - src: /start/bilder/schwimmen.webp

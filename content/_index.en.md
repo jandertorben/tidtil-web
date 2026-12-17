@@ -37,6 +37,7 @@ ui:
     together.
   link1: Invite your family
   link2: Add an event
+  reminders_new: For shared family events, TidTil now reminds only the people involved by default.
   link3: Set reminders
   one: One subscription
   family: for the family.
@@ -64,7 +65,6 @@ ui:
   view: See the app screen
   phone: TidTil on iPhone
   pad: TidTil on iPad
-  preview: TidTil 2.8 preview
   sample: Sample screen in German
 stories:
 - src: /start/bilder/schwimmen.webp
