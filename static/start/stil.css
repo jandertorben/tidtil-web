@@ -407,6 +407,9 @@ h2 {
   letter-spacing: -0.04em;
   line-height: 1.1;
   max-width: 72%;
+  padding: 0.18em 0.34em 0.22em;
+  border-radius: 0.35em;
+  background: #172f28ed;
 }
 .plus,
 .zoom {
