@@ -58,7 +58,6 @@ ui:
   email: Send us an email.
   moreprivacy: Read our privacy policy
   help: Help
-  channel: WhatsApp channel
   close: Close
   back: Previous
   next: Next

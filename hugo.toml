@@ -41,7 +41,6 @@ disableKinds = ["taxonomy", "term"]
   tiktokURL = "https://www.tiktok.com/@tidtil.app"
   threadsURL = "https://www.threads.com/@tidtil.app"
   pinterestURL = "https://www.pinterest.com/tidtilapp/"
-  whatsappChannelURL = "https://whatsapp.com/channel/0029VbEJzTg0rGiRntZh5F2n"
   # Pinterest-Domain-Verifizierung. Wird als <meta name="p:domain_verify"> im Head ausgegeben.
   pinterestDomainVerify = "e0b989d59270936063a4d7c8dffefad0"
 

@@ -318,7 +318,7 @@ Det er frivilligt at skrive til os. Vi har brug for din e-mailadresse og dit sp�
 
 ### 2.5 Links til App Store og sociale medier
 
-Links til Apple, Instagram, Threads, TikTok, Pinterest og WhatsApp åbner eksterne tjenester. Vi indlejrer ingen sociale plugins. Følger du et link, modtager udbyderen bl.a. din IP-adresse for at vise siden. Hvis du er logget ind, kan besøget blive knyttet til din konto.
+Links til Apple, Instagram, Threads, TikTok og Pinterest åbner eksterne tjenester. Vi indlejrer ingen sociale plugins. Følger du et link, modtager udbyderen bl.a. din IP-adresse for at vise siden. Hvis du er logget ind, kan besøget blive knyttet til din konto.
 
 Links til App Store indeholder faste koder for udbyderen og linkets placering, f.eks. øverst på forsiden. Koderne er ens for alle, der bruger samme link. Apple kan registrere, hvilket link der førte til en download, og vise os samlet [kampagnestatistik](https://developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links/). Vores legitime interesse er at se, hvilke links der hjælper folk med at finde TidTil (GDPR artikel 6, stk. 1, litra f).
 

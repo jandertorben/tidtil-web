@@ -318,7 +318,7 @@ Contact by email is voluntary. We need your address and enquiry to reply. Retent
 
 ### 2.5 App Store and social links
 
-Links to Apple, Instagram, Threads, TikTok, Pinterest and WhatsApp lead to external services. We embed no social plug-ins. When you follow a link, the provider receives your IP address to serve the page and may associate your visit with your account if you are signed in.
+Links to Apple, Instagram, Threads, TikTok and Pinterest lead to external services. We embed no social plug-ins. When you follow a link, the provider receives your IP address to serve the page and may associate your visit with your account if you are signed in.
 
 App Store links contain fixed identifiers for the provider and link placement, such as the top of the homepage. They are the same for everyone using that link. Apple may attribute downloads and provide aggregated [campaign statistics](https://developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links/). Our legitimate interest is understanding which links help people find TidTil (Article 6(1)(f) GDPR).
 

@@ -318,7 +318,7 @@ Eine E-Mail ist freiwillig. Für eine Antwort brauchen wir deine Kontaktadresse 
 
 ### 2.5 Links zum App Store und zu sozialen Netzwerken
 
-Die Links zu Apple, Instagram, Threads, TikTok, Pinterest und WhatsApp öffnen externe Angebote. Wir binden keine Social-Media-Plugins ein. Wenn du einem Link folgst, erhält der jeweilige Anbieter für den Aufruf unter anderem deine IP-Adresse. Bist du dort angemeldet, kann er den Besuch deinem Konto zuordnen.
+Die Links zu Apple, Instagram, Threads, TikTok und Pinterest öffnen externe Angebote. Wir binden keine Social-Media-Plugins ein. Wenn du einem Link folgst, erhält der jeweilige Anbieter für den Aufruf unter anderem deine IP-Adresse. Bist du dort angemeldet, kann er den Besuch deinem Konto zuordnen.
 
 Die App-Store-Links enthalten feste Kennungen für den Anbieter und die Platzierung des Links, etwa oben auf der Startseite. Sie sind für alle Besucher an derselben Stelle gleich. Apple kann darüber Downloads zuordnen und uns zusammengefasste [Kampagnenstatistiken](https://developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links/) anzeigen. Unser berechtigtes Interesse liegt darin, zu erkennen, über welche Links Menschen TidTil finden (Art. 6 Abs. 1 lit. f DSGVO).
 

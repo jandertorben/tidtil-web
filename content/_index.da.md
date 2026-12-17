@@ -57,7 +57,6 @@ ui:
   email: Skriv til os.
   moreprivacy: Læs om privatliv
   help: Hjælp
-  channel: WhatsApp-kanal
   close: Luk
   back: Tilbage
   next: Næste

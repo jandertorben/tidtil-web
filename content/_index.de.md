@@ -59,7 +59,6 @@ ui:
   email: Schreib uns eine E-Mail.
   moreprivacy: Mehr zum Datenschutz
   help: Hilfe
-  channel: WhatsApp-Kanal
   close: Schließen
   back: Zurück
   next: Weiter
