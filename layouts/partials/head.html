@@ -129,7 +129,7 @@
 
 {{ if .IsHome }}
 <link rel="stylesheet" href="/start/stil.css">
-<script src="/start/seite.js" defer></script>
+<script src="/start/seite.js?v=2f463e0" defer></script>
 {{ else }}
 {{ $css := resources.Get "css/main.css" | resources.Minify | resources.Fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
