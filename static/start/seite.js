@@ -95,20 +95,46 @@ viewer.ontouchend = (e) => {
   if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.5)
     show(index - Math.sign(dx));
 };
-function menu(open) {
-  $("#menu").classList.toggle("show", open);
+const nav = $("#menu");
+const mobileNav = matchMedia("(max-width: 880px)");
+const menuIsOpen = () => burger.getAttribute("aria-expanded") === "true";
+function menu(open, restoreFocus = false) {
+  nav.classList.toggle("show", open);
   burger.setAttribute("aria-expanded", String(open));
   burger.setAttribute("aria-label", open ? ui.closemenu : ui.openmenu);
+  if (open) nav.querySelector("a[href]")?.focus();
+  if (restoreFocus) burger.focus();
 }
-burger.onclick = () => menu(burger.getAttribute("aria-expanded") !== "true");
-document.addEventListener("click", (e) => {
-  if (!e.target.closest("#burger")) menu(false);
+burger.onclick = () => menu(!menuIsOpen());
+document.addEventListener("focusin", (event) => {
+  if (menuIsOpen() && event.target !== burger && !nav.contains(event.target)) menu(false);
 });
-document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && $("#menu").classList.contains("show")) {
-    menu(false);
-    burger.focus();
+document.addEventListener("click", (event) => {
+  if (menuIsOpen() && !event.target.closest("#burger, #menu")) {
+    menu(false, nav.contains(document.activeElement));
   }
+});
+nav.addEventListener("click", (event) => {
+  const link = event.target.closest('a[href^="#"]');
+  if (!menuIsOpen() || !link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  const target = document.getElementById(link.hash.slice(1));
+  if (!target) return;
+  menu(false);
+  const heading = target.querySelector("h1, h2") || target;
+  if (!heading.hasAttribute("tabindex")) heading.setAttribute("tabindex", "-1");
+  requestAnimationFrame(() => heading.focus({ preventScroll: true }));
+});
+document.addEventListener("keydown", (event) => {
+  if (!menuIsOpen()) return;
+  const reverseFromFirstLink = event.key === "Tab" && event.shiftKey &&
+    document.activeElement === nav.querySelector("a[href]");
+  if (event.key === "Escape" || reverseFromFirstLink) {
+    event.preventDefault();
+    menu(false, true);
+  }
+});
+mobileNav.addEventListener("change", (event) => {
+  if (!event.matches && menuIsOpen()) menu(false);
 });
 $$("[data-plan]").forEach(
   (b) =>
