@@ -38,6 +38,7 @@ ui:
     ihr zusammen planen.
   link1: Familie einladen
   link2: Termin eintragen
+  reminders_new: Bei Familienterminen erinnert TidTil jetzt standardmäßig nur die Personen, die der Termin betrifft.
   link3: Erinnerungen festlegen
   one: Ein Abo für die
   family: ganze Familie.
@@ -65,7 +66,6 @@ ui:
   view: In der App ansehen
   phone: TidTil auf dem iPhone
   pad: TidTil auf dem iPad
-  preview: Vorschau auf TidTil 2.8
   sample: Beispielansicht
 stories:
 - src: /start/bilder/schwimmen.webp
