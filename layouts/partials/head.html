@@ -10,7 +10,13 @@
 {{ end }}
 {{ $description := cond (ne .Description "") .Description (i18n "meta_description") }}
 {{ $pageTitle := cond .IsHome (printf "%s – %s" .Site.Title (i18n "tagline")) (printf "%s · %s" (cond (eq .Kind "404") (i18n "error_404_title") .Title) .Site.Title) }}
-{{ $ogImage := printf "img/og-%s.jpg" .Site.Language.Lang | absURL }}
+{{ $shareTitle := $pageTitle }}
+{{ $shareDescription := $description }}
+{{ if .IsHome }}
+  {{ $shareTitle = printf "%s – %s" .Site.Title .Params.ui.label }}
+  {{ $shareDescription = .Params.ui.lead }}
+{{ end }}
+{{ $ogImage := printf "img/og-familie-%s.jpg" .Site.Language.Lang | absURL }}
 {{ $localeMap := dict "de" "de_DE" "en" "en_GB" "da" "da_DK" }}
 {{ $ogLocale := index $localeMap .Site.Language.Lang | default .Site.Language.Lang }}
 
@@ -22,8 +28,8 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TidTil">
-<meta property="og:title" content="{{ $pageTitle }}">
-<meta property="og:description" content="{{ $description }}">
+<meta property="og:title" content="{{ $shareTitle }}">
+<meta property="og:description" content="{{ $shareDescription }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:image" content="{{ $ogImage }}">
 <meta property="og:image:url" content="{{ $ogImage }}">
@@ -35,8 +41,8 @@
 <meta property="og:locale" content="{{ $ogLocale }}">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{{ $pageTitle }}">
-<meta name="twitter:description" content="{{ $description }}">
+<meta name="twitter:title" content="{{ $shareTitle }}">
+<meta name="twitter:description" content="{{ $shareDescription }}">
 <meta name="twitter:image" content="{{ $ogImage }}">
 <meta name="twitter:image:alt" content="{{ i18n "og_image_alt" }}">
 
