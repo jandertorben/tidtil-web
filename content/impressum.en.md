@@ -11,6 +11,8 @@ description: "Provider identification for TidTil under § 5 DDG (German law)."
 
 {{< legal >}}
 
+For questions about the app, contact {{< email-support >}}. You can also use the feedback form in TidTil to report a problem or suggest an idea.
+
 ## Responsible for the content pursuant to § 18 (2) MStV
 
 The person named above.
@@ -25,6 +27,10 @@ cannot guarantee that the contents are accurate, complete or up to date.
 This site occasionally contains links to external third-party websites over
 whose content we have no influence. The respective provider is always
 responsible for such external content.
+
+## Images and video {#media}
+
+The family scenes on the homepage and the images in the background video were created with artificial intelligence. The families are fictional. The app views are actual TidTil screenshots with sample data. Some images place these screenshots in AI-generated settings. The interface may vary by app version, device and language.
 
 ## Copyright
 

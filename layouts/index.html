@@ -6,6 +6,7 @@
 {{ $p := .Params }}
 {{ $ui := $p.ui }}
 {{ $lang := .Site.Language.Lang }}
+{{ $media := printf "%s#media" (.Site.GetPage "impressum").RelPermalink }}
 {{ $price := $p.price }}
 {{ $month := partial "money.html" (dict "amount" $price.amount_month "lang" $lang "currency" $price.currency) }}
 {{ $year := partial "money.html" (dict "amount" $price.amount_year "lang" $lang "currency" $price.currency) }}
@@ -48,6 +49,7 @@
 </div>
 <button class="phone" data-tour="0" aria-label="{{ $ui.zoom }}"><img src="{{ (index $p.screens 0).src }}" width="800" height="1738" fetchpriority="high" alt="{{ $ui.dayalt }}"></button>
 </div>
+<a class="source-note film-note" href="{{ $media }}"><span>{{ i18n "ai_film" }}</span><span>{{ i18n "ai_compact" }}</span></a>
 <button id="filmTaste" hidden aria-label="{{ $ui.play }}" aria-controls="film">
 <svg viewBox="0 0 44 44" aria-hidden="true">
 <circle cx="22" cy="22" r="20" opacity=".32"/>
@@ -58,7 +60,7 @@
 </button>
 </section>
 <section class="wrap everyday" id="today">
-<div class="line"><h2>{{ $ui.day }}</h2>
+<div class="line"><div><h2>{{ $ui.day }}</h2><a class="gallery-note" href="{{ $media }}">{{ i18n "ai_gallery" }}</a></div>
 <div class="arrows">
 <button class="circle prev" id="back" aria-label="{{ $ui.earlier }}"><svg><use href="#next"/></svg></button>
 <button class="circle" id="forward" aria-label="{{ $ui.later }}"><svg><use href="#next"/></svg></button>
@@ -76,7 +78,10 @@
 </section>
 <section class="features" id="features">
 <div class="wrap columns">
+<div class="photo-with-note">
 <button class="tablet" data-tour="5" aria-label="{{ $ui.ipadzoom }}"><img loading="lazy" src="/start/bilder/tisch.webp" width="1122" height="1064" alt="{{ $ui.ipadalt }}"><span class="zoom"><svg viewBox="0 0 24 24"><path d="M15 4h5v5M9 20H4v-5M20 4l-6 6M4 20l6-6"/></svg></span></button>
+<a class="source-note detail-note" href="{{ $media }}">{{ i18n "ai_tablet" }}</a>
+</div>
 <div><p class="label">{{ $ui.how }}</p><h2>{{ $ui.share }}<br>{{ $ui.private }}</h2>
 <p>{{ $ui.invite }}</p>
 <div class="links">
@@ -96,7 +101,10 @@
 <a class="download" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-closing") }}"><svg><use href="#apple"/></svg>{{ $ui.download }}</a>
 <p class="fine">{{ $ui.fine }}</p>
 </div>
+<div class="photo-with-note">
 <img loading="lazy" src="/start/bilder/spielen.webp" alt="{{ $ui.train }}" width="830" height="1037">
+<a class="source-note detail-note" href="{{ $media }}">{{ i18n "ai_scene" }}</a>
+</div>
 </section>
 <section id="faq" class="wrap faq">
 <div><h2>{{ $ui.questions }}</h2><p>{{ $ui.ask }}<br>
@@ -147,7 +155,7 @@
 <dialog id="viewer" aria-labelledby="viewerTitle">
 <button class="close circle" aria-label="{{ $ui.close }}"><svg><use href="#more"/></svg></button>
 <div class="inside">
-<div class="picture"><img id="shot" alt=""></div>
+<div class="picture"><img id="shot" alt=""><span class="scene-note">{{ i18n "ai_scene" }}</span></div>
 <div class="caption">
 <div aria-live="polite"><p class="label" id="topic"></p><h2 id="viewerTitle"></h2><p id="explain"></p></div>
 <div class="navrow">

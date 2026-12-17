@@ -3,6 +3,7 @@
   <strong>{{ $p.legalName }}</strong>
   <span>{{ $p.legalAddr1 }}</span>
   <span>{{ $p.legalAddr2 }}</span>
+  <span>{{ i18n "legal_country" }}</span>
   <a href="mailto:{{ $p.email }}">{{ $p.email }}</a>
 </div>
 {{- with $p.legalVatId }}

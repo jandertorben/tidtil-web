@@ -1,7 +1,7 @@
 ---
 title: "Privacy"
 slug: "privacy"
-updated: "16 December 2026"
+updated: "17 December 2026"
 description: "Privacy at TidTil – transparent information about the app and website."
 ---
 
@@ -20,7 +20,7 @@ No data protection officer is currently designated because, based on the present
 - TidTil requires **no separate TidTil account** and no additional TidTil password.
 - Calendar and profile data are processed locally on the device and through **Apple iCloud/CloudKit**.
 - Family sharing uses **CloudKit Sharing**. Shared content is accessible to the people you invite.
-- TidTil operates **no proprietary backend server for calendar content**.
+- No ads or ad tracking. Optional subscription statistics are off by default. Separately, we use trial records to count trials and conversions in aggregate (section 1.1).
 - No ads, no ad tracking. Subscription statistics only with your consent.
 - There are **no third-party SDKs**.
 - For the **calendar import**, TidTil reads Apple Calendar on your device only with your permission. Only the **title, start and end** of the events you select are taken over, from version 2.8 also the **location and notes**. None of this is sent to us.
@@ -124,6 +124,8 @@ Under "Data & Sharing" the app has a switch called **"Share subscription statist
 Each entry includes the time, app version, build number, iOS version and device model. The entry itself contains no identifier. CloudKit does, however, automatically record an identifier of the creator that is valid only for our app; this links the entry pseudonymously to your iCloud account. It does not tell us your name, Apple ID or email address. Events, names, family members or other calendar content are **never** included. Other users cannot read these entries.
 
 We use subscription statistics only to understand whether TidTil Family is convincing – not for advertising, tracking or profiling. You can turn the switch off at any time; nothing is sent after that. If you want entries already sent to be deleted, write to us – the address is below.
+
+We rely on your consent under Article 6(1)(a) GDPR for these optional statistics. You can withdraw it at any time using the switch. This does not affect the lawfulness of processing before withdrawal.
 
 ### 1.3 Family sharing and synchronisation
 
@@ -286,15 +288,15 @@ Under “Data & Sharing” you can protect TidTil with Face ID, Touch ID, Optic 
 
 ### 2.1 Hosting through GitHub Pages
 
-This website is hosted using **GitHub Pages**. When a GitHub Pages site is accessed, GitHub may log a visitor's IP address and retain it for security purposes. Other technically necessary connection and request information may also be processed.
+When you open tidtil.app, your browser requests the page and its files from **GitHub Pages**. The server needs your IP address to deliver them. GitHub logs visitor IP addresses for security. The time of access, file requested and technical browser details may also be processed.
 
 This processing serves the secure, stable and reliable provision of the website and is based on our legitimate interests under Art. 6(1)(f) GDPR.
 
-Further information is available in GitHub's privacy information.
+GitHub determines retention based on the purpose and legal obligations. GitHub does not specify a fixed number of days for Pages security logs. See the [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) and [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-### 2.2 Locally hosted web fonts
+### 2.2 Fonts, images and video
 
-The **Cormorant Garamond** and **Jost** fonts used on this website are delivered together with the website through GitHub Pages. Displaying these fonts therefore establishes **no connection to Google Fonts or another external font service**.
+The homepage uses **Fraunces and DM Sans**. Other pages use **Cormorant Garamond and Jost**. All fonts, images and the silent background video load directly from tidtil.app. The video may play automatically and can be paused. We do not embed external font services or third-party video players.
 
 The font files are used under their respective **SIL Open Font License (OFL)**. The licence texts are delivered together with the font files.
 
@@ -302,7 +304,7 @@ The font files are used under their respective **SIL Open Font License (OFL)**. 
 
 At present, we use **no proprietary web analytics, Google Analytics, advertising cookies or advertising trackers** on the website.
 
-If you explicitly choose “Light” or “Dark” under “Appearance” in the footer, your browser stores this choice locally on your device (localStorage, entry `tt-theme`) so the site looks the same on your next visit. The entry is not transmitted to us or to third parties and is removed when you choose “Automatic” or clear the website data in your browser. The legal basis is Section 25(2) No. 2 TDDDG, as storing it is strictly necessary for the function you explicitly requested.
+On pages with the “Appearance” setting your browser stores your explicit choice of “Light” or “Dark” locally (`localStorage`, key `tt-theme`). These pages read the preference on later visits. It is not sent to anyone. Selecting “Automatic” or clearing site data removes it. The homepage does not access it. Storage and access are necessary for the setting you request (section 25(2) no. 2 of the German TDDDG).
 
 ### 2.4 Contact by email
 
@@ -310,25 +312,37 @@ If you contact us by email, we process the information you provide, in particula
 
 Where the enquiry relates to a contract or pre-contractual steps, processing is based on Art. 6(1)(b) GDPR. In other cases it is based on our legitimate interest in responding to enquiries under Art. 6(1)(f) GDPR.
 
+Contact by email is voluntary. We need your address and enquiry to reply. Retention depends on how long we need to handle the enquiry and follow-up questions. Legal record-keeping duties or specific legal claims may require longer retention.
+
+### 2.5 App Store and social links
+
+Links to Apple, Instagram, Threads, TikTok, Pinterest and WhatsApp lead to external services. We embed no social plug-ins. When you follow a link, the provider receives your IP address to serve the page and may associate your visit with your account if you are signed in.
+
+App Store links contain fixed identifiers for the provider and link placement, such as the top of the homepage. They are the same for everyone using that link. Apple may attribute downloads and provide aggregated [campaign statistics](https://developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links/). Our legitimate interest is understanding which links help people find TidTil (Article 6(1)(f) GDPR).
+
 ## 3. Recipients and international processing
 
 Depending on the function used, technically necessary data may in particular be processed by:
 
 - **Apple** for iCloud, CloudKit, CloudKit Sharing, push/system notifications, Siri/Shortcuts and StoreKit/App Store,
 - **family members you invite** for jointly shared calendar data,
-- **GitHub** for hosting this website.
+- **GitHub** for hosting this website,
+- **our email provider** for sending and receiving messages.
 
-International providers may process data outside the European Union or European Economic Area. Such transfers are subject to the safeguards used by the relevant provider and its applicable privacy terms.
+**Transfers outside the EEA.** GitHub and Apple may process data in the US and elsewhere. The [European Commission’s adequacy decision](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en) applies to covered transfers to participating US companies under the EU-US Data Privacy Framework (Article 45 GDPR). GitHub states that it is [certified](https://www.dataprivacyframework.gov/list) under this framework. For transfers to countries without adequate protection, GitHub generally relies on [EU standard contractual clauses](https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj) (Article 46 GDPR). See [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) for details and contact options.
+
+For people in the EEA, [Apple](https://www.apple.com/legal/privacy/en-ww/) identifies Apple Distribution International Limited in Ireland as the controller for the processing it describes. Apple refers to standard contractual clauses for international transfers. You can [request a copy from Apple](https://www.apple.com/privacy/contact/) or contact us about the safeguards.
 
 ## 4. Legal bases
 
 Where the GDPR applies, we rely in particular on:
 
+- **Article 6(1)(a) GDPR** for optional subscription statistics,
 - **Art. 6(1)(b) GDPR** where processing is necessary to provide app functionality, synchronisation, trial access, purchases and subscriptions or to handle contract-related enquiries,
 - **Art. 6(1)(f) GDPR** where processing is necessary for secure and reliable website operation or handling general enquiries,
 - **Art. 6(1)(f) GDPR** where the start and status of the trial-access records are evaluated in aggregate to count how many trials were started and converted into a subscription.
 
-Where processing is triggered solely by an optional feature – such as selecting a profile photo, enabling a reminder, taking over events from Apple Calendar, inviting family members, adding a widget, adding an event with Siri or turning on the app lock – processing occurs only when you actively use that feature. If consent becomes legally required for a particular operation in the future, TidTil will request it separately.
+Where processing is triggered solely by an optional feature – such as selecting a profile photo, enabling a reminder, taking over events from Apple Calendar, inviting family members, adding a widget, adding an event with Siri or turning on the app lock – processing occurs only when you actively use that feature.
 
 ## 5. Your rights
 
@@ -342,6 +356,10 @@ Where the legal requirements are met, you have rights including:
 - objection to processing based on legitimate interests,
 - withdrawal of consent with effect for the future,
 - the right to lodge a complaint with a competent data protection supervisory authority.
+
+**Your right to object.** Where we rely on legitimate interests, you can object at any time on grounds relating to your particular situation. Email {{< email >}}. We will stop that processing unless we can demonstrate compelling legitimate grounds overriding your interests, rights and freedoms or need the data for legal claims.
+
+You can, for example, [file a complaint with the Bremen data protection authority](https://www.datenschutz.bremen.de/wir-ueber-uns/online-meldungen/beschwerdeformular-15253).
 
 A substantial part of private app data resides exclusively within your Apple/iCloud environment. Because TidTil does not operate a proprietary backend server for this calendar content, we cannot centrally retrieve that content for you in the way a conventional cloud provider could. Many data items can be managed directly through the app and Apple's iCloud functions.
 

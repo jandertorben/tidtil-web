@@ -1,7 +1,7 @@
 ---
 title: "Datenschutz"
 slug: "datenschutz"
-updated: "16. Dezember 2026"
+updated: "17. Dezember 2026"
 description: "Datenschutz bei TidTil: lokale Speicherung, iCloud/CloudKit, TidTil Familie, Käufe, Feedback und Website transparent erklärt."
 ---
 
@@ -20,7 +20,7 @@ Ein Datenschutzbeauftragter ist derzeit nicht benannt, da nach der aktuellen Unt
 - TidTil benötigt **kein eigenes Benutzerkonto** und kein zusätzliches TidTil-Passwort.
 - Kalender- und Profildaten werden lokal auf dem Gerät und über **Apple iCloud/CloudKit** verarbeitet.
 - Für die Familienfreigabe verwendet TidTil **CloudKit Sharing**. Freigegebene Inhalte sind für die von dir eingeladenen Mitglieder zugänglich.
-- TidTil betreibt **keinen eigenen Backend-Server für Kalenderinhalte**.
+- Keine Werbung und kein Werbe-Tracking. Die freiwillige Abo-Statistik ist standardmäßig aus. Unabhängig davon zählen wir anhand der Testzugangsdaten, wie viele Tests beginnen und zu einem Abo führen (Abschnitt 1.1).
 - Keine Werbung, kein Werbe-Tracking. Abo-Statistik nur mit deiner Zustimmung.
 - Es gibt **keine Drittanbieter-SDKs**.
 - Für den **Kalenderimport** liest TidTil nur mit deiner Erlaubnis den Apple Kalender auf deinem Gerät. Übernommen werden nur **Titel, Beginn und Ende** der Termine, die du auswählst, ab Version 2.8 auch **Ort und Notizen**. Nichts davon wird an uns übermittelt.
@@ -124,6 +124,8 @@ In der App gibt es unter „Daten & Freigabe“ den Schalter **„Abo-Statistik 
 Zu jedem Eintrag gehören Zeitpunkt, App-Version, Build-Nummer, iOS-Version und Gerätemodell. Der Eintrag selbst enthält keine Kennung. CloudKit vermerkt aber automatisch eine Kennung des Erstellers, die nur für unsere App gilt; dadurch ist der Eintrag pseudonym mit deinem iCloud-Konto verknüpft. Deinen Namen, deine Apple-ID oder E-Mail-Adresse erfahren wir dadurch nicht. **Nie dabei** sind Termine, Namen, Familienmitglieder oder andere Kalenderinhalte. Andere Nutzer können die Einträge nicht lesen.
 
 Wir nutzen die Abo-Statistik nur, um zu verstehen, ob TidTil Familie überzeugt – nicht für Werbung, Tracking oder Profile. Du kannst den Schalter jederzeit wieder ausschalten; danach wird nichts mehr übermittelt. Möchtest du bereits übermittelte Einträge gelöscht haben, schreib uns – die Adresse steht unten.
+
+Rechtsgrundlage für diese freiwillige Abo-Statistik ist deine Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO. Du kannst sie jederzeit mit dem Schalter widerrufen. Der Widerruf ändert nichts an der Rechtmäßigkeit der vorherigen Verarbeitung.
 
 ### 1.3 Familienfreigabe und Synchronisierung
 
@@ -286,15 +288,15 @@ Unter „Daten & Freigabe“ kannst du TidTil mit Face ID, Touch ID, Optic ID od
 
 ### 2.1 Hosting über GitHub Pages
 
-Diese Website wird über **GitHub Pages** bereitgestellt. Beim Aufruf einer GitHub-Pages-Website kann GitHub insbesondere die IP-Adresse des Besuchers protokollieren und für Sicherheitszwecke speichern. Darüber hinaus können technisch erforderliche Verbindungs- und Request-Daten verarbeitet werden.
+Wenn du tidtil.app öffnest, ruft dein Browser die Seite und die zugehörigen Dateien bei **GitHub Pages** ab. Dafür benötigt der Server deine IP-Adresse. Ohne diese Verbindung kann er die Seite nicht ausliefern. GitHub protokolliert die IP-Adresse für Sicherheitszwecke. Auch Zeitpunkt, angeforderte Datei sowie technische Angaben zum Browser können verarbeitet werden.
 
 Die Verarbeitung erfolgt zur sicheren, stabilen und technisch zuverlässigen Bereitstellung der Website auf Grundlage unseres berechtigten Interesses gemäß Art. 6 Abs. 1 lit. f DSGVO.
 
-Weitere Informationen findest du in den Datenschutzinformationen von GitHub.
+GitHub legt die Speicherdauer nach dem jeweiligen Zweck und gesetzlichen Pflichten fest. Für die Sicherheitsprotokolle von Pages nennt GitHub keine feste Zahl von Tagen. Einzelheiten stehen in der [Dokumentation zu GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) und in der [Datenschutzerklärung von GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-### 2.2 Lokale Webfonts
+### 2.2 Schriftarten, Bilder und Video
 
-Die auf dieser Website verwendeten Schriftarten **Cormorant Garamond** und **Jost** werden zusammen mit der Website über GitHub Pages ausgeliefert. Beim Anzeigen der Schriften wird daher **keine Verbindung zu Google Fonts oder anderen externen Font-Diensten** hergestellt.
+Die Startseite lädt **Fraunces und DM Sans**, die Unterseiten **Cormorant Garamond und Jost**. Alle Schriften, Bilder und das stumme Hintergrundvideo kommen direkt von tidtil.app. Das Video kann automatisch starten und lässt sich pausieren. Wir binden weder externe Schriftdienste noch Videoplayer anderer Anbieter ein.
 
 Die Schriftdateien werden unter der jeweiligen **SIL Open Font License (OFL)** verwendet. Die Lizenztexte werden zusammen mit den Schriftdateien bereitgestellt.
 
@@ -302,7 +304,7 @@ Die Schriftdateien werden unter der jeweiligen **SIL Open Font License (OFL)** v
 
 Nach dem derzeitigen Stand der Website verwenden wir **keine eigene Webanalyse, kein Google Analytics, keine Werbe-Cookies und keine Werbetracker**.
 
-Wählst du in der Fußzeile unter „Darstellung“ ausdrücklich „Hell“ oder „Dunkel“, speichert dein Browser diese Wahl lokal auf deinem Gerät (localStorage, Eintrag `tt-theme`), damit die Seite beim nächsten Besuch gleich aussieht. Der Eintrag wird nicht an uns oder Dritte übertragen und verschwindet, wenn du „Automatisch“ wählst oder die Website-Daten in deinem Browser löschst. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG, weil die Speicherung für die von dir ausdrücklich gewünschte Funktion unbedingt erforderlich ist.
+Auf Unterseiten mit der Auswahl „Darstellung“ speichert dein Browser deine ausdrückliche Wahl „Hell“ oder „Dunkel“ im lokalen Speicher (`localStorage`, Schlüssel `tt-theme`). Die Unterseiten lesen diese Einstellung bei weiteren Besuchen. Sie wird nicht übermittelt. „Automatisch“ oder das Löschen der Websitedaten entfernt den Eintrag. Die Startseite greift darauf nicht zu. Die Speicherung und der Zugriff sind für die gewünschte Funktion erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).
 
 ### 2.4 Kontaktaufnahme per E-Mail
 
@@ -310,25 +312,37 @@ Wenn du uns per E-Mail kontaktierst, verarbeiten wir die von dir übermittelten 
 
 Soweit die Anfrage auf einen Vertrag oder vorvertragliche Maßnahmen gerichtet ist, erfolgt die Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO. In anderen Fällen erfolgt sie auf Grundlage unseres berechtigten Interesses an der Bearbeitung von Anfragen gemäß Art. 6 Abs. 1 lit. f DSGVO.
 
+Eine E-Mail ist freiwillig. Für eine Antwort brauchen wir deine Kontaktadresse und dein Anliegen. Maßgeblich für die Aufbewahrung sind die Bearbeitung deiner Anfrage und mögliche Rückfragen. Darüber hinaus können gesetzliche Aufbewahrungspflichten oder die Klärung konkreter Rechtsansprüche eine längere Speicherung erfordern.
+
+### 2.5 Links zum App Store und zu sozialen Netzwerken
+
+Die Links zu Apple, Instagram, Threads, TikTok, Pinterest und WhatsApp öffnen externe Angebote. Wir binden keine Social-Media-Plugins ein. Wenn du einem Link folgst, erhält der jeweilige Anbieter für den Aufruf unter anderem deine IP-Adresse. Bist du dort angemeldet, kann er den Besuch deinem Konto zuordnen.
+
+Die App-Store-Links enthalten feste Kennungen für den Anbieter und die Platzierung des Links, etwa oben auf der Startseite. Sie sind für alle Besucher an derselben Stelle gleich. Apple kann darüber Downloads zuordnen und uns zusammengefasste [Kampagnenstatistiken](https://developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links/) anzeigen. Unser berechtigtes Interesse liegt darin, zu erkennen, über welche Links Menschen TidTil finden (Art. 6 Abs. 1 lit. f DSGVO).
+
 ## 3. Empfänger und Drittlandverarbeitung
 
 Technisch erforderliche Daten können – abhängig von der genutzten Funktion – insbesondere von folgenden Empfängern verarbeitet werden:
 
 - **Apple** für iCloud, CloudKit, CloudKit Sharing, Push-/Systembenachrichtigungen, Siri/Kurzbefehle und StoreKit/App Store,
 - **von dir eingeladene Familienmitglieder** für gemeinsam freigegebene Kalenderdaten,
-- **GitHub** für das Hosting dieser Website.
+- **GitHub** für das Hosting dieser Website,
+- **unser E-Mail-Anbieter** für den Versand und Empfang von Nachrichten.
 
-Bei internationalen Anbietern kann eine Verarbeitung auch außerhalb der Europäischen Union bzw. des Europäischen Wirtschaftsraums stattfinden. Für solche Übermittlungen gelten die vom jeweiligen Anbieter eingesetzten datenschutzrechtlichen Garantien und die jeweiligen Datenschutzbestimmungen.
+**Übermittlungen außerhalb des EWR.** GitHub und Apple können Daten unter anderem in den USA verarbeiten. Für Übermittlungen an teilnehmende US-Unternehmen im Geltungsbereich des EU-US Data Privacy Framework gilt der [Angemessenheitsbeschluss der EU-Kommission](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en) (Art. 45 DSGVO). GitHub gibt an, für dieses Programm [zertifiziert](https://www.dataprivacyframework.gov/list) zu sein. Für Übermittlungen in Länder ohne angemessenes Schutzniveau verwendet GitHub nach eigenen Angaben grundsätzlich die [EU-Standardvertragsklauseln](https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj) (Art. 46 DSGVO). Weitere Angaben und Kontaktmöglichkeiten findest du in der [Datenschutzerklärung von GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+Für Personen im EWR nennt [Apple](https://www.apple.com/de/legal/privacy/de-ww/) Apple Distribution International Limited in Irland als Verantwortliche für die dort beschriebenen Verarbeitungen. Für internationale Übermittlungen verweist Apple auf die Standardvertragsklauseln. Eine Kopie kannst du [bei Apple anfordern](https://www.apple.com/privacy/contact/). Bei Fragen zu den Garantien kannst du auch uns kontaktieren.
 
 ## 4. Rechtsgrundlagen
 
 Soweit die DSGVO anwendbar ist, stützen wir die Verarbeitung insbesondere auf:
 
+- **Art. 6 Abs. 1 lit. a DSGVO** für die freiwillige Abo-Statistik,
 - **Art. 6 Abs. 1 lit. b DSGVO**, soweit die Verarbeitung zur Bereitstellung von App-Funktionen, Synchronisierung, Testzugängen, Käufen und Abonnements oder zur Bearbeitung vertragsbezogener Anfragen erforderlich ist,
 - **Art. 6 Abs. 1 lit. f DSGVO**, soweit die Verarbeitung zur sicheren und zuverlässigen Bereitstellung der Website oder zur Bearbeitung allgemeiner Anfragen erforderlich ist,
 - **Art. 6 Abs. 1 lit. f DSGVO**, soweit Beginn und Status der Datensätze zum Testzugang in der Summe ausgewertet werden, um zu zählen, wie viele Tests gestartet und in ein Abo umgewandelt wurden.
 
-Soweit eine Verarbeitung ausschließlich durch eine freiwillige Funktion ausgelöst wird – etwa das Auswählen eines Profilfotos, das Aktivieren einer Erinnerung, das Übernehmen von Terminen aus Apple Kalender, das Einladen von Familienmitgliedern, das Hinzufügen eines Widgets, das Eintragen per Siri oder das Einschalten der App-Sperre – erfolgt die Verarbeitung nur, wenn du diese Funktion aktiv nutzt. Soweit für einzelne Vorgänge künftig eine Einwilligung erforderlich sein sollte, wird TidTil diese gesondert einholen.
+Soweit eine Verarbeitung ausschließlich durch eine freiwillige Funktion ausgelöst wird – etwa das Auswählen eines Profilfotos, das Aktivieren einer Erinnerung, das Übernehmen von Terminen aus Apple Kalender, das Einladen von Familienmitgliedern, das Hinzufügen eines Widgets, das Eintragen per Siri oder das Einschalten der App-Sperre – erfolgt die Verarbeitung nur, wenn du diese Funktion aktiv nutzt.
 
 ## 5. Deine Rechte
 
@@ -342,6 +356,10 @@ Soweit die gesetzlichen Voraussetzungen erfüllt sind, stehen dir insbesondere f
 - Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen,
 - Widerruf einer erteilten Einwilligung mit Wirkung für die Zukunft,
 - Beschwerde bei einer zuständigen Datenschutzaufsichtsbehörde.
+
+**Dein Widerspruchsrecht.** Wenn wir Daten aufgrund eines berechtigten Interesses verarbeiten, kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit widersprechen. Schreibe uns dazu an {{< email >}}. Wir beenden dann die Verarbeitung. Ausnahmen gelten, wenn wir zwingende schutzwürdige Gründe nachweisen können, die deine Interessen, Rechte und Freiheiten überwiegen, oder wenn wir die Daten für die Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen benötigen.
+
+Du kannst dich zum Beispiel [bei der Datenschutzaufsicht in Bremen beschweren](https://www.datenschutz.bremen.de/wir-ueber-uns/online-meldungen/beschwerdeformular-15253).
 
 Ein wesentlicher Teil der privaten App-Daten liegt ausschließlich in deinem Apple-/iCloud-Bereich. Da TidTil keinen eigenen Backend-Server für diese Kalenderinhalte betreibt, können wir diese Daten nicht wie ein klassischer Cloudanbieter zentral für dich auslesen. Viele Daten können direkt über die App und die Apple-/iCloud-Funktionen verwaltet werden.
 

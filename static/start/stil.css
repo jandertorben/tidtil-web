@@ -454,7 +454,7 @@ h2 {
   height: 44px;
 }
 .tablet img,
-.pricing > img {
+.pricing > .photo-with-note img {
   width: 100%;
   border-radius: 26px;
   object-fit: cover;
@@ -489,7 +489,7 @@ summary:after {
 summary:hover {
   color: #49745c;
 }
-.pricing > img {
+.pricing > .photo-with-note img {
   aspect-ratio: 1.06/1;
   object-position: center 68%;
 }
@@ -781,11 +781,11 @@ dialog::backdrop {
     padding-block: 58px;
   }
   .tablet img,
-  .pricing > img {
+  .pricing > .photo-with-note img {
     aspect-ratio: 1.45/1;
     object-position: center 55%;
   }
-  .pricing > img {
+  .pricing > .photo-with-note {
     order: -1;
   }
   .columns p:not(.label) {
@@ -926,11 +926,11 @@ dialog::backdrop {
     font-size: clamp(1.5rem, 5.75vw, 1.95rem);
   }
   .tablet img,
-  .pricing > img {
+  .pricing > .photo-with-note img {
     aspect-ratio: 1.09/1;
     border-radius: 20px;
   }
-  .pricing > img {
+  .pricing > .photo-with-note img {
     aspect-ratio: 1.25/1;
   }
   .columns p:not(.label, .note, .fine),
@@ -1186,5 +1186,89 @@ html:not([lang="de"]) .phone img {
   }
   html:not([lang="de"]) .tour {
     font-size: 0.94rem;
+  }
+}
+
+.photo-with-note {
+  position: relative;
+}
+.photo-with-note .tablet {
+  display: block;
+  width: 100%;
+}
+.source-note,
+.scene-note,
+.gallery-note {
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.35;
+}
+.source-note {
+  position: absolute;
+  background: rgb(17 43 34 / 87%);
+  color: #fff;
+  padding: 0.38rem 0.72rem;
+  border-radius: 1rem;
+  text-decoration: underline;
+  text-underline-offset: 0.14rem;
+}
+.source-note:hover {
+  background: #132d24;
+}
+.film-note {
+  right: calc(clamp(16px, 2vw, 32px) + 56px);
+  bottom: calc(clamp(16px, 2vw, 32px) + 8px);
+  max-width: 32%;
+}
+.detail-note {
+  bottom: 1.55rem;
+  left: 1.2rem;
+  max-width: calc(100% - 6.25rem);
+}
+.gallery-note {
+  display: inline-block;
+  margin-top: 0.6rem;
+  color: var(--soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.picture.scene {
+  position: relative;
+}
+.picture:not(.scene) .scene-note,
+.film-note span + span {
+  display: none;
+}
+.scene-note {
+  position: absolute;
+  bottom: 0.4rem;
+  color: var(--ink);
+}
+@media (max-width: 740px) {
+  .film-note {
+    right: 62px;
+    bottom: 17px;
+    max-width: 42%;
+    font-size: 0.8125rem;
+    line-height: 1.25;
+    text-align: center;
+    padding: 0.34rem 0.65rem;
+  }
+  .film-note span:first-child {
+    display: none;
+  }
+  .film-note span + span {
+    display: inline;
+  }
+  .detail-note {
+    bottom: 1.6rem;
+    left: 0.8rem;
+    font-size: 0.8125rem;
+  }
+  .picture.scene {
+    padding-bottom: 35px;
+  }
+  .gallery-note {
+    font-size: 0.82rem;
   }
 }

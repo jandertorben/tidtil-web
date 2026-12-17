@@ -11,6 +11,8 @@ description: "Udbyderoplysninger for TidTil i henhold til § 5 DDG (tysk lov)."
 
 {{< legal >}}
 
+Har du spørgsmål om appen, kan du skrive til {{< email-support >}}. Du kan også bruge feedbackformularen i TidTil til at melde en fejl eller sende en idé.
+
 ## Ansvarlig for indholdet i henhold til § 18, stk. 2, MStV
 
 Den ovennævnte person.
@@ -25,6 +27,10 @@ garantere, at indholdet er korrekt, fuldstændigt eller aktuelt.
 Denne side indeholder lejlighedsvis links til eksterne tredjepartswebsteder, hvis
 indhold vi ikke har indflydelse på. Den pågældende udbyder er altid ansvarlig for
 sådant eksternt indhold.
+
+## Billeder og video {#media}
+
+Familiescenerne på forsiden og billederne i baggrundsvideoen er skabt med kunstig intelligens. Familierne er fiktive. Visningerne af appen er ægte skærmbilleder fra TidTil med eksempeldata. På nogle billeder har vi indsat dem i AI-genererede omgivelser. Brugerfladen kan variere alt efter appversion, enhed og sprog.
 
 ## Ophavsret
 

@@ -1,7 +1,7 @@
 ---
 title: "Privatliv"
 slug: "privatliv"
-updated: "16. december 2026"
+updated: "17. december 2026"
 description: "Privatliv hos TidTil – transparent information om appen og hjemmesiden."
 ---
 
@@ -20,7 +20,7 @@ Der er på nuværende tidspunkt ikke udpeget en databeskyttelsesrådgiver, da vi
 - TidTil kræver **ingen særskilt TidTil-konto** og ingen ekstra TidTil-adgangskode.
 - Kalender- og profildata behandles lokalt på enheden og via **Apple iCloud/CloudKit**.
 - Familiedeling bruger **CloudKit Sharing**. Delt indhold er tilgængeligt for de personer, du inviterer.
-- TidTil driver **ingen egen backendserver til kalenderindhold**.
+- Ingen reklamer eller reklamesporing. Frivillig abonnementsstatistik er som udgangspunkt slået fra. Derudover bruger vi prøveoplysninger til at tælle, hvor mange prøveperioder der starter og fører til et abonnement (afsnit 1.1).
 - Ingen reklamer, ingen reklamesporing. Abonnementsstatistik kun med dit samtykke.
 - Der er **ingen tredjeparts-SDK'er**.
 - Til **kalenderimporten** læser TidTil kun Apple Kalender på din enhed med din tilladelse. Kun **titel, start og slut** for de aftaler, du vælger, overføres, fra version 2.8 også **sted og noter**. Intet af det sendes til os.
@@ -124,6 +124,8 @@ I appen findes kontakten **„Del abonnementsstatistik“**. Den er som standard
 Hver post indeholder tidspunkt, appversion, buildnummer, iOS-version og enhedsmodel. Selve posten indeholder ingen identifikator. CloudKit registrerer dog automatisk en identifikator for den, der har oprettet posten, og den gælder kun for vores app; derved er posten pseudonymt knyttet til din iCloud-konto. Den fortæller os ikke dit navn, dit Apple-id eller din e-mailadresse. Aftaler, navne, familiemedlemmer eller andet kalenderindhold er **aldrig** med. Andre brugere kan ikke læse posterne.
 
 Vi bruger abonnementsstatistikken kun til at forstå, om TidTil Familie overbeviser – ikke til reklamer, tracking eller profilering. Du kan slå kontakten fra igen når som helst; derefter sendes der ikke mere. Hvis du vil have allerede sendte poster slettet, så skriv til os – adressen står nedenfor.
+
+Den frivillige statistik bygger på dit samtykke efter GDPR artikel 6, stk. 1, litra a. Du kan til enhver tid trække det tilbage med kontakten. Det ændrer ikke lovligheden af den tidligere behandling.
 
 ### 1.3 Familiedeling og synkronisering
 
@@ -286,15 +288,15 @@ Under „Data & deling“ kan du beskytte TidTil med Face ID, Touch ID, Optic ID
 
 ### 2.1 Hosting via GitHub Pages
 
-Denne hjemmeside hostes via **GitHub Pages**. Når en GitHub Pages-side besøges, kan GitHub blandt andet logge den besøgendes IP-adresse og gemme den til sikkerhedsformål. Andre teknisk nødvendige forbindelses- og request-data kan også blive behandlet.
+Når du åbner tidtil.app, henter din browser siden og dens filer fra **GitHub Pages**. Serveren har brug for din IP-adresse for at levere siden. GitHub logger IP-adressen af sikkerhedshensyn. Tidspunkt, den ønskede fil og tekniske oplysninger om browseren kan også blive behandlet.
 
 Behandlingen sker for at levere hjemmesiden sikkert, stabilt og teknisk pålideligt på grundlag af vores legitime interesse, jf. GDPR artikel 6, stk. 1, litra f.
 
-Yderligere oplysninger findes i GitHubs privatlivsinformation.
+GitHub fastsætter opbevaringstiden efter formålet og lovkravene. GitHub oplyser ikke et fast antal dage for sikkerhedslogfiler fra Pages. Se [dokumentationen til GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) og [GitHubs privatlivspolitik](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-### 2.2 Lokalt hostede webfonts
+### 2.2 Skrifttyper, billeder og video
 
-Skrifttyperne **Cormorant Garamond** og **Jost**, der bruges på denne hjemmeside, leveres sammen med hjemmesiden via GitHub Pages. Visningen af skrifttyperne medfører derfor **ingen forbindelse til Google Fonts eller andre eksterne fonttjenester**.
+Forsiden bruger **Fraunces og DM Sans**, og undersiderne bruger **Cormorant Garamond og Jost**. Alle skrifttyper, billeder og den lydløse baggrundsvideo hentes direkte fra tidtil.app. Videoen kan starte automatisk og sættes på pause. Vi bruger ingen eksterne skrifttjenester eller indlejrede videoafspillere fra andre udbydere.
 
 Skriftfilerne anvendes under den respektive **SIL Open Font License (OFL)**. Licensteksterne leveres sammen med skriftfilerne.
 
@@ -302,7 +304,7 @@ Skriftfilerne anvendes under den respektive **SIL Open Font License (OFL)**. Lic
 
 Vi bruger på nuværende tidspunkt **ingen egen webanalyse, Google Analytics, reklamecookies eller reklametrackere** på hjemmesiden.
 
-Hvis du i bunden af siden under „Udseende“ udtrykkeligt vælger „Lyst“ eller „Mørkt“, gemmer din browser dette valg lokalt på din enhed (localStorage, posten `tt-theme`), så siden ser ens ud ved dit næste besøg. Posten sendes hverken til os eller til tredjeparter og forsvinder, når du vælger „Automatisk“ eller sletter hjemmesidens data i din browser. Retsgrundlaget er § 25, stk. 2, nr. 2, i den tyske TDDDG, da lagringen er strengt nødvendig for den funktion, du udtrykkeligt har bedt om.
+På undersider med valget „Udseende“ gemmer browseren dit aktive valg af „Lyst“ eller „Mørkt“ lokalt (`localStorage`, nøglen `tt-theme`). Undersiderne læser indstillingen ved senere besøg. Den videregives ikke. Vælg „Automatisk“ eller slet webstedsdata for at fjerne indstillingen. Forsiden læser den ikke. Lagring og adgang er nødvendige for den ønskede funktion (§ 25, stk. 2, nr. 2 i den tyske TDDDG).
 
 ### 2.4 Kontakt via e-mail
 
@@ -310,25 +312,37 @@ Hvis du kontakter os via e-mail, behandler vi de oplysninger, du sender, især d
 
 Hvis henvendelsen vedrører en aftale eller foranstaltninger forud for en aftale, sker behandlingen på grundlag af GDPR artikel 6, stk. 1, litra b. I andre tilfælde sker den på grundlag af vores legitime interesse i at besvare henvendelser, jf. artikel 6, stk. 1, litra f.
 
+Det er frivilligt at skrive til os. Vi har brug for din e-mailadresse og dit spørgsmål for at svare. Opbevaringstiden afhænger af behandlingen af henvendelsen og eventuelle opfølgende spørgsmål. Lovpligtig opbevaring eller konkrete retskrav kan gøre længere opbevaring nødvendig.
+
+### 2.5 Links til App Store og sociale medier
+
+Links til Apple, Instagram, Threads, TikTok, Pinterest og WhatsApp åbner eksterne tjenester. Vi indlejrer ingen sociale plugins. Følger du et link, modtager udbyderen bl.a. din IP-adresse for at vise siden. Hvis du er logget ind, kan besøget blive knyttet til din konto.
+
+Links til App Store indeholder faste koder for udbyderen og linkets placering, f.eks. øverst på forsiden. Koderne er ens for alle, der bruger samme link. Apple kan registrere, hvilket link der førte til en download, og vise os samlet [kampagnestatistik](https://developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links/). Vores legitime interesse er at se, hvilke links der hjælper folk med at finde TidTil (GDPR artikel 6, stk. 1, litra f).
+
 ## 3. Modtagere og international behandling
 
 Afhængigt af den anvendte funktion kan teknisk nødvendige data især blive behandlet af:
 
 - **Apple** til iCloud, CloudKit, CloudKit Sharing, push-/systemnotifikationer, Siri/Genveje og StoreKit/App Store,
 - **familiemedlemmer, du inviterer**, for fælles delte kalenderdata,
-- **GitHub** til hosting af denne hjemmeside.
+- **GitHub** til hosting af denne hjemmeside,
+- **vores e-mailudbyder** til at sende og modtage beskeder.
 
-Internationale udbydere kan behandle data uden for EU eller EØS. Sådanne overførsler er underlagt de garantier, den pågældende udbyder anvender, samt udbyderens gældende privatlivsvilkår.
+**Overførsler uden for EØS.** GitHub og Apple kan bl.a. behandle oplysninger i USA. [EU-Kommissionens afgørelse om tilstrækkelig beskyttelse](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en) omfatter de relevante overførsler til deltagende amerikanske virksomheder under EU-US Data Privacy Framework (GDPR artikel 45). GitHub oplyser at være [certificeret](https://www.dataprivacyframework.gov/list) under ordningen. Ved overførsler til lande uden tilstrækkelig beskyttelse bruger GitHub som hovedregel [EU’s standardkontraktbestemmelser](https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj) (GDPR artikel 46). Se [GitHubs privatlivspolitik](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) for detaljer og kontaktoplysninger.
+
+For personer i EØS angiver [Apple](https://www.apple.com/legal/privacy/en-ww/) Apple Distribution International Limited i Irland som dataansvarlig for den beskrevne behandling. Apple henviser til standardkontraktbestemmelser ved internationale overførsler. Du kan [bede Apple om en kopi](https://www.apple.com/privacy/contact/) eller kontakte os med spørgsmål om garantierne.
 
 ## 4. Retsgrundlag
 
 Når GDPR finder anvendelse, baserer vi især behandlingen på:
 
+- **GDPR artikel 6, stk. 1, litra a** for frivillig abonnementsstatistik,
 - **GDPR artikel 6, stk. 1, litra b**, når behandlingen er nødvendig for at levere appfunktioner, synkronisering, prøveadgang, køb og abonnementer eller behandle kontraktrelaterede henvendelser,
 - **GDPR artikel 6, stk. 1, litra f**, når behandlingen er nødvendig for sikker og pålidelig drift af hjemmesiden eller behandling af generelle henvendelser,
 - **GDPR artikel 6, stk. 1, litra f**, når start og status for prøveadgangens poster opgøres samlet for at tælle, hvor mange prøver der er startet, og hvor mange der er blevet til et abonnement.
 
-Når behandling alene udløses af en valgfri funktion – f.eks. valg af profilbillede, aktivering af en påmindelse, overførsel af aftaler fra Apple Kalender, invitation af familiemedlemmer, tilføjelse af en widget, oprettelse af en aftale med Siri eller aktivering af app-låsen – sker behandlingen kun, når du aktivt bruger funktionen. Hvis samtykke fremover bliver juridisk nødvendigt for en bestemt behandling, vil TidTil indhente det særskilt.
+Når behandling alene udløses af en valgfri funktion – f.eks. valg af profilbillede, aktivering af en påmindelse, overførsel af aftaler fra Apple Kalender, invitation af familiemedlemmer, tilføjelse af en widget, oprettelse af en aftale med Siri eller aktivering af app-låsen – sker behandlingen kun, når du aktivt bruger funktionen.
 
 ## 5. Dine rettigheder
 
@@ -342,6 +356,10 @@ Når de juridiske betingelser er opfyldt, har du blandt andet ret til:
 - indsigelse mod behandling baseret på legitime interesser,
 - tilbagekaldelse af et samtykke med virkning for fremtiden,
 - at indgive en klage til en kompetent databeskyttelsesmyndighed.
+
+**Din ret til at gøre indsigelse.** Når vi behandler oplysninger på grundlag af legitime interesser, kan du til enhver tid gøre indsigelse af grunde, der vedrører din særlige situation. Skriv til {{< email >}}. Vi stopper behandlingen, medmindre vi kan påvise tungtvejende legitime grunde, der går forud for dine interesser og rettigheder, eller vi har brug for oplysningerne til retskrav.
+
+Du kan f.eks. [klage til datatilsynet i Bremen](https://www.datenschutz.bremen.de/wir-ueber-uns/online-meldungen/beschwerdeformular-15253).
 
 En væsentlig del af de private appdata ligger udelukkende i dit Apple-/iCloud-miljø. Da TidTil ikke driver en egen backendserver til dette kalenderindhold, kan vi ikke centralt hente indholdet for dig på samme måde som en traditionel cloududbyder. Mange data kan administreres direkte via appen og Apples iCloud-funktioner.
 
