@@ -8,7 +8,7 @@ hero_width: 560
 hero_height: 420
 hero_alt: "A private event in TidTil, the dentist, visible only to you."
 hero_lead: "No ads, no ad tracking, no pop-ups. Sync via iCloud, with no account of its own."
-updated: "23 November 2026"
+updated: "17 December 2026"
 faq:
   - q: "Does TidTil show ads or pop-ups?"
     a: "No. TidTil shows no ads and no pop-ups, and it builds no business model on your personal calendar data. The app is funded through the optional family subscription."
@@ -38,18 +38,18 @@ Try free for 14 days: a one-time trial, with no automatic renewal. The trial end
 
 {{< appstore-button >}}
 
-## The pages
+## Which app fits your family?
 
-Two pages for people looking for an alternative. What they say about other apps is said only there, with a source and a date. This overview does not repeat it.
+Compare shared calendars, shopping lists and tasks using information from each provider.
 
 <div class="hub-list">
 <a class="hub-card" href="/cozi-alternative-without-ads/">
 <span class="hub-card-title">Cozi alternative without ads</span>
-<span class="hub-card-text">For a family calendar with no ads and no pop-ups. The page names the reviews its notes on Cozi rest on, with source and date.</span>
+<span class="hub-card-text">How TidTil and Cozi help you organise family life.</span>
 </a>
 <a class="hub-card" href="/en/familywall-alternative/">
 <span class="hub-card-title">FamilyWall alternative</span>
-<span class="hub-card-text">The same question for FamilyWall. The page names the reviews its notes rest on, with source and date.</span>
+<span class="hub-card-text">How TidTil and FamilyWall help you organise family life.</span>
 </a>
 </div>
 

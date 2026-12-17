@@ -56,26 +56,28 @@ TidTil isn't meant to replace a full calendar app – it's deliberately leaner. 
 <div class="compare-table-wrap">
 <table class="compare-table">
 <thead>
-<tr><th></th><th>TidTil</th><th>Apple Calendar</th><th>Google Calendar</th><th>FamCal</th></tr>
+<tr><th scope="col">Feature</th><th scope="col">TidTil</th><th scope="col">Apple Calendar</th><th scope="col">Google Calendar</th><th scope="col">FamCal</th></tr>
 </thead>
 <tbody>
-<tr><td>Price (family)</td><td>€1.99/month or €19.99/year (German App Store)</td><td>Free</td><td>Free</td><td>Free with in-app purchases, several subscription and purchase tiers from €3.99<sup>3</sup></td></tr>
-<tr><td>Private/shared per event</td><td>Yes, for every event</td><td>No – the shared Family calendar is a separate calendar; there's no per-event visibility setting<sup>1,2</sup></td><td>Yes, with a caveat – members with edit permissions can still see events marked private<sup>4</sup></td><td>Not documented in official sources<sup>5,6</sup></td></tr>
-<tr><td>Family members without their own account</td><td>Yes, by name only</td><td>No – every member needs an Apple ID, including children (as a Child Account)<sup>7</sup></td><td>No – every member needs their own Google Account<sup>8</sup></td><td>Not documented in official sources<sup>5,6</sup></td></tr>
-<tr><td>Task lists, notes &amp; extras</td><td>Deliberately not included</td><td>Not part of the Calendar app (separate Reminders app)</td><td>Not part of the Calendar app (separate Tasks app)</td><td>Yes – tasks, notes, recipes, trip expenses and more<sup>6</sup></td></tr>
-<tr><td>Ads</td><td>None</td><td>–</td><td>–</td><td>Yes, App Store: “Contains Advertising”<sup>3</sup></td></tr>
-<tr><td>Tracking</td><td>No ad tracking</td><td>–</td><td>–</td><td>Yes, according to the developer's privacy details in the App Store (location, contact info, identifiers, usage data, diagnostics)<sup>9</sup></td></tr>
+<tr><th scope="row">Price (family)</th><td>€1.99/month or €19.99/year (German App Store)</td><td>Free</td><td>Free</td><td>Free with in-app purchases, several subscription and purchase tiers from €3.99<sup>3</sup></td></tr>
+<tr><th scope="row">Event visibility</th><td>Choose private or family when creating an event</td><td>Choose a private or shared calendar<sup>1,2,12</sup></td><td>People with permission to edit events can see private details too<sup>4</sup></td><td>Not documented in official sources<sup>5,6</sup></td></tr>
+<tr><th scope="row">Family members and accounts</th><td>Assign by name only. Sync requires iCloud.</td><td>Each Family Sharing member needs an Apple Account<sup>7</sup></td><td>Joining a family group requires a Google Account<sup>8</sup></td><td>Not documented in official sources<sup>5,6</sup></td></tr>
+<tr><th scope="row">Tasks and reminders</th><td>Event reminders, no separate task list</td><td>View and create scheduled reminders in Calendar from iOS 18 onwards<sup>10</sup></td><td>Create and edit tasks directly in Calendar on iPhone<sup>11</sup></td><td>Task lists with assignments for family members<sup>3,6</sup></td></tr>
+<tr><th scope="row">Ads</th><td>None</td><td>–</td><td>–</td><td>Yes, App Store: “Contains Advertising”<sup>3</sup></td></tr>
+<tr><th scope="row">Tracking</th><td>No ad tracking</td><td>–</td><td>–</td><td>Yes, according to the developer's privacy details in the App Store (location, contact info, identifiers, usage data, diagnostics)<sup>9</sup></td></tr>
 </tbody>
 </table>
 </div>
 
-<p class="compare-caveat">All figures are based on official sources (Apple and Google support pages, and official App Store / manufacturer sites). Figures for Apple and Google are as of 31 Aug 2026, figures for FamCal as of 24 Oct 2026. FamCal's price is from the German App Store (as of 24 Oct 2026) and may vary by country or App Store account. Where a cell shows "not documented in official sources," that doesn't mean the feature doesn't exist – only that we couldn't find an official, verifiable source for it.</p>
+From version 2.8, you can also add a note directly to a TidTil event.
+
+<p class="compare-caveat">See below for sources and dates. We checked Apple and Google support for tasks and reminders on 17 December 2026. FamCal's price is from the German App Store (as of 24 Oct 2026) and may vary by country or App Store account. Where a cell shows "not documented in official sources," that doesn't mean the feature doesn't exist – only that we couldn't find an official, verifiable source for it.</p>
 
 <details class="sources-details">
 <summary>Sources and verification date</summary>
 <ol>
 <li>Apple Support – "Share a calendar on iCloud.com". <a href="https://support.apple.com/guide/icloud/share-a-calendar-mm6b1a9479/icloud" target="_blank" rel="noopener">support.apple.com/guide/icloud/share-a-calendar-mm6b1a9479</a>. Checked 31 Aug 2026.</li>
-<li>Apple Support – "Add events to your Family Sharing calendar". <a href="https://support.apple.com/en-ie/guide/mac-help/add-events-to-your-family-sharing-calendar-mhd8f2037623" target="_blank" rel="noopener">support.apple.com/…/add-events-to-your-family-sharing-calendar</a>. Checked 31 Aug 2026.</li>
+<li><a href="https://support.apple.com/guide/iphone/share-icloud-calendars-iph7613c4fb/ios" target="_blank" rel="noopener noreferrer">Apple Support – Share iCloud calendars on iPhone</a> (17.12.2026).</li>
 <li>Apple App Store (Germany) – "FamCal: Gemeinsamer Kalender". <a href="https://apps.apple.com/de/app/famcal-gemeinsamer-kalender/id1098999871" target="_blank" rel="nofollow noopener noreferrer">apps.apple.com/de/app/…/id1098999871</a>. Pricing as of 24 Oct 2026, German App Store.</li>
 <li>Google Calendar Help – "Change your event visibility settings". <a href="https://support.google.com/calendar/answer/34580" target="_blank" rel="noopener">support.google.com/calendar/answer/34580</a>. Checked 31 Aug 2026.</li>
 <li>Google Play Store – "Family Shared Calendar: FamCal" listing (documents visibility for lists, not events). <a href="https://play.google.com/store/apps/details?id=com.appxy.famcal&amp;hl=de&amp;gl=DE" target="_blank" rel="nofollow noopener noreferrer">play.google.com/store/apps/details?id=com.appxy.famcal</a>. Checked 24 Oct 2026.</li>
@@ -83,6 +85,9 @@ TidTil isn't meant to replace a full calendar app – it's deliberately leaner. 
 <li>Apple Support – "How to set up Family Sharing on your iPhone, iPad, or Mac". <a href="https://support.apple.com/en-us/108380" target="_blank" rel="noopener">support.apple.com/en-us/108380</a>. Checked 31 Aug 2026.</li>
 <li>Google Families Help – "Use a family calendar on Google". <a href="https://support.google.com/families/answer/7157782" target="_blank" rel="noopener">support.google.com/families/answer/7157782</a>. Checked 31 Aug 2026.</li>
 <li>Developer's own information, not verified by Apple. Apple App Store (Germany) – "FamCal: Gemeinsamer Kalender". <a href="https://apps.apple.com/de/app/famcal-gemeinsamer-kalender/id1098999871" target="_blank" rel="nofollow noopener noreferrer">apps.apple.com/de/app/…/id1098999871</a>. Checked 24 Oct 2026.</li>
+<li><a href="https://support.apple.com/en-us/102484" target="_blank" rel="noopener noreferrer">Apple Support – Reminders in Calendar</a> (17 December 2026).</li>
+<li><a href="https://support.google.com/calendar/answer/9901136?co=GENIE.Platform%3DiOS&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Calendar Help – Tasks on iPhone</a> (17 December 2026).</li>
+<li><a href="https://support.apple.com/guide/iphone/use-multiple-calendars-iph3d1110d4/ios" target="_blank" rel="noopener noreferrer">Apple Support – Multiple calendars on iPhone</a> (17 December 2026).</li>
 </ol>
 </details>
 

@@ -20,8 +20,9 @@ Ein Datenschutzbeauftragter ist derzeit nicht benannt, da nach der aktuellen Unt
 - TidTil benötigt **kein eigenes Benutzerkonto** und kein zusätzliches TidTil-Passwort.
 - Kalender- und Profildaten werden lokal auf dem Gerät und über **Apple iCloud/CloudKit** verarbeitet.
 - Für die Familienfreigabe verwendet TidTil **CloudKit Sharing**. Freigegebene Inhalte sind für die von dir eingeladenen Mitglieder zugänglich.
-- Keine Werbung und kein Werbe-Tracking. Die freiwillige Abo-Statistik ist standardmäßig aus. Unabhängig davon zählen wir anhand der Testzugangsdaten, wie viele Tests beginnen und zu einem Abo führen (Abschnitt 1.1).
-- Keine Werbung, kein Werbe-Tracking. Abo-Statistik nur mit deiner Zustimmung.
+- TidTil enthält keine Werbung und kein Werbe-Tracking.
+- Die **freiwillige Abo-Statistik** ist ausgeschaltet, bis du zustimmst. Dann meldet die App einzelne Schritte auf dem Weg zum Abo (Abschnitt 1.2).
+- **Testzugänge** zählen wir unabhängig von dieser Einstellung. Aus Beginn und Status der Testzugänge ermitteln wir insgesamt, wie viele Tests starten und wie viele zu einem Abo führen (Abschnitte 1.1 und 1.7).
 - Es gibt **keine Drittanbieter-SDKs**.
 - Für den **Kalenderimport** liest TidTil nur mit deiner Erlaubnis den Apple Kalender auf deinem Gerät. Übernommen werden nur **Titel, Beginn und Ende** der Termine, die du auswählst, ab Version 2.8 auch **Ort und Notizen**. Nichts davon wird an uns übermittelt.
 - Erinnerungen und Hinweise auf neue Familientermine werden als **lokale iOS-Mitteilungen** erzeugt.
@@ -114,7 +115,7 @@ Es gibt kein Tracking zu Werbezwecken und keine Drittanbieter-SDKs. Für den kos
 
 ### Abo-Statistik (freiwillig, standardmäßig aus)
 
-In der App gibt es unter „Daten & Freigabe“ den Schalter **„Abo-Statistik teilen“**. Er ist standardmäßig **aus**. Nur wenn du ihn einschaltest, übermittelt die App bei diesen vier Ereignissen einen kurzen Eintrag an die öffentliche Datenbank unseres iCloud-Containers – dasselbe Ereignis höchstens einmal am Tag:
+In der App findest du unter „Daten & Freigabe“ den Schalter **„Abo-Statistik teilen“**. Er ist standardmäßig **aus**. Nur wenn du ihn einschaltest, sendet die App zu den folgenden vier Ereignissen kurze Einträge an die öffentliche Datenbank unseres iCloud-Containers. Dasselbe Ereignis mit denselben Angaben meldet sie höchstens einmal pro Kalendertag. Unterscheiden sich die Angaben, etwa weil du die Abo-Seite von zwei verschiedenen Stellen aus öffnest, kann es mehrere Meldungen am selben Tag geben.
 
 - die Abo-Seite wurde geöffnet (mit der Angabe, von wo aus),
 - der kostenlose Test wurde gestartet,
@@ -123,7 +124,7 @@ In der App gibt es unter „Daten & Freigabe“ den Schalter **„Abo-Statistik 
 
 Zu jedem Eintrag gehören Zeitpunkt, App-Version, Build-Nummer, iOS-Version und Gerätemodell. Der Eintrag selbst enthält keine Kennung. CloudKit vermerkt aber automatisch eine Kennung des Erstellers, die nur für unsere App gilt; dadurch ist der Eintrag pseudonym mit deinem iCloud-Konto verknüpft. Deinen Namen, deine Apple-ID oder E-Mail-Adresse erfahren wir dadurch nicht. **Nie dabei** sind Termine, Namen, Familienmitglieder oder andere Kalenderinhalte. Andere Nutzer können die Einträge nicht lesen.
 
-Wir nutzen die Abo-Statistik nur, um zu verstehen, ob TidTil Familie überzeugt – nicht für Werbung, Tracking oder Profile. Du kannst den Schalter jederzeit wieder ausschalten; danach wird nichts mehr übermittelt. Möchtest du bereits übermittelte Einträge gelöscht haben, schreib uns – die Adresse steht unten.
+Wir nutzen die freiwillige Statistik, um zu verstehen, wie der Weg vom Öffnen der Abo-Seite bis zum Abschluss verläuft. Wir verwenden die Einträge weder für Werbung noch zur Verfolgung deiner Aktivitäten in anderen Apps oder zur Profilbildung. Wie du die Übermittlung beendest und die Löschung anfordern kannst, steht in Abschnitt 1.9.
 
 Rechtsgrundlage für diese freiwillige Abo-Statistik ist deine Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO. Du kannst sie jederzeit mit dem Schalter widerrufen. Der Widerruf ändert nichts an der Rechtmäßigkeit der vorherigen Verarbeitung.
 
@@ -223,6 +224,7 @@ Die aktuelle App-Version behandelt Daten insbesondere wie folgt:
 - Eine bestehende CloudKit-Freigabe muss gegebenenfalls zusätzlich über die Familien-/Freigabeverwaltung beendet oder verlassen werden.
 - Das bloße Löschen der App vom iPhone bedeutet **nicht zwingend**, dass bereits in iCloud/CloudKit gespeicherte Daten gelöscht werden.
 - Beginn, Ende und Status des Testzugangs werden so lange gespeichert, wie dies für seine Bereitstellung und Abwicklung erforderlich ist. Dieselbe Speicherung ermöglicht uns die oben beschriebene Zählung in der Summe. Die Information, dass der einmalige Testzugang bereits verwendet wurde, bleibt gespeichert, solange dies erforderlich ist, um eine erneute Nutzung zu verhindern. Gesetzliche Löschungsansprüche bleiben unberührt.
+- **Freiwillige Abo-Statistik** (Abschnitt 1.2). Wenn du „Abo-Statistik teilen“ ausschaltest, sendet die App keine neuen Statistikmeldungen mehr. Der Schalter löscht bereits übermittelte Einträge in CloudKit nicht automatisch. Die App legt für diese Einträge keine feste Löschfrist fest. Für Auskunft oder Löschung kannst du uns direkt an {{< email >}} schreiben. Bitte sende uns dafür keine Kalenderinhalte und kein Passwort.
 
 ### 1.10 Kinder und andere Personen ohne eigenes Gerät
 

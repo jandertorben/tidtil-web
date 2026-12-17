@@ -8,7 +8,7 @@ hero_width: 560
 hero_height: 420
 hero_alt: "Privater Termin in TidTil, Zahnarzt, nur für dich sichtbar."
 hero_lead: "Keine Werbung, keine Pop-ups, kein eigenes Konto. Eure Termine bleiben in eurer iCloud."
-updated: "23.11.2026"
+updated: "17.12.2026"
 faq:
   - q: "Zeigt TidTil Werbung oder Pop-ups?"
     a: "Nein. TidTil zeigt keine Werbung und keine Pop-ups und baut kein Geschäftsmodell auf euren persönlichen Kalenderdaten auf. Finanziert wird die App über das optionale Familienabo."
@@ -21,54 +21,35 @@ faq:
   - q: "Hat TidTil eine Einkaufsliste?"
     a: "Nein. Eine Einkaufsliste ist nicht enthalten."
   - q: "Kann ich einen Cozi-Kalender importieren?"
-    a: "Nein. TidTil importiert keinen Kalender aus einer anderen Familien-App. Termine, die schon im Apple Kalender auf dem iPhone stehen, lassen sich einmalig übernehmen: Titel, Beginn und Ende. Der Apple Kalender bleibt unverändert."
+    a: "Nein. TidTil importiert keinen Kalender aus einer anderen Familien-App. Termine, die schon im Apple Kalender auf dem iPhone stehen, lassen sich einmalig übernehmen: Titel, Beginn und Ende, ab Version 2.8 auch Ort und Notizen. Der Apple Kalender bleibt unverändert."
 ---
 
 Übersicht: [TidTil als Alternative](/alternativen/).
 
 ## Eine Cozi-Alternative ohne Werbung
 
-Wer nach einer Cozi-Alternative ohne Werbung sucht, will den Familienalltag sehen und danach das Handy weglegen – ohne Anzeigen dazwischen. TidTil ist ein Familienkalender fürs iPhone, der sich auf Termine konzentriert.
+Ihr sucht eine werbefreie Alternative zu Cozi für das iPhone? Mit TidTil seht ihr, wer heute welchen Termin hat und wann ihr gemeinsam Zeit habt.
 
 Die App zeigt **keine Werbung und keine Pop-ups** und wertet eure persönlichen Daten nicht zu Werbezwecken aus. Finanziert wird die Weiterentwicklung über das optionale Familienabo, nicht über eure Kalenderdaten.
 
-## Was aktuelle Bewertungen zu Cozi sagen
+## TidTil und Cozi im Vergleich
 
-In aktuellen App-Store-Bewertungen beschweren sich Nutzer über Werbung und über ein Pop-up. Stand: 23.11.2026, Quelle: Apple App Store (USA), Kundenrezensionen zu „Cozi Family Organizer“.
-
-Eine Bewertung mit 2 Sternen vom 21.11.2026 beschreibt Werbung, die über die App verteilt sei, und dass ein Großteil der App hinter einer Bezahlschranke liege.<sup>1</sup> Eine Bewertung mit 4 Sternen vom 11.10.2026 begründet den fehlenden fünften Stern damit, dass ein Hinweis auf das kostenpflichtige Angebot ständig als Pop-up erscheine.<sup>2</sup> Eine Bewertung mit 3 Sternen vom 5.10.2026 spricht von störender Display-Werbung in der kostenlosen Version.<sup>3</sup>
-
-Das sind Erfahrungsberichte einzelner Nutzer, keine Beschreibung des Angebots von Cozi. Die Bewertung vom 21.11.2026 sagt nicht, dass die Person ein bezahltes Abo hatte. Preise und der übrige Funktionsumfang von Cozi stehen hier deshalb nicht.
-
-## TidTil im Vergleich
+Cozi verbindet den Familienkalender mit Einkaufslisten und Aufgaben. In TidTil plant ihr gemeinsame und private Termine. Für die Einkaufsliste oder die Verteilung von Aufgaben braucht ihr eine andere Lösung.
 
 <div class="compare-table-wrap">
 <table class="compare-table">
 <thead>
-<tr><th></th><th>TidTil</th><th>Cozi, nur das Belegte</th></tr>
+<tr><th scope="col">Funktion</th><th scope="col">TidTil</th><th scope="col">Cozi</th></tr>
 </thead>
 <tbody>
-<tr><td>Werbung</td><td>Keine</td><td>Beschwerden in aktuellen US-App-Store-Bewertungen: verteilte Werbung neben einer Bezahlschranke (2 Sterne, 21.11.2026)<sup>1</sup> und Display-Werbung in der kostenlosen Version (3 Sterne, 5.10.2026)<sup>3</sup></td></tr>
-<tr><td>Pop-ups</td><td>Keine</td><td>Beschwerde über ein wiederkehrendes Pop-up zum kostenpflichtigen Angebot (4 Sterne, 11.10.2026)<sup>2</sup></td></tr>
-<tr><td>Eigenes Konto</td><td>Keines. Synchronisierung über iCloud</td><td>Hier nicht belegt</td></tr>
-<tr><td>Werbe-Tracking</td><td>Keines</td><td>Hier nicht belegt</td></tr>
-<tr><td>Preis (Familie)</td><td>TidTil Familie: 1,99&nbsp;€/Monat oder 19,99&nbsp;€/Jahr (deutscher App Store). Einer zahlt für die ganze Familie</td><td>Hier nicht belegt</td></tr>
-<tr><td>Einkaufsliste</td><td>Nicht enthalten</td><td>Hier nicht belegt</td></tr>
-<tr><td>Kalender übernehmen</td><td>Keinen Kalender aus einer anderen App. Einmalig Termine aus dem Apple Kalender: Titel, Beginn und Ende</td><td>Hier nicht belegt</td></tr>
+<tr><th scope="row">Gemeinsamer Kalender</th><td>Ja, mit TidTil Familie</td><td>Ja</td></tr>
+<tr><th scope="row">Geteilte Einkaufslisten</th><td>Nein</td><td>Ja</td></tr>
+<tr><th scope="row">Aufgabenlisten</th><td>Nein</td><td>Ja</td></tr>
 </tbody>
 </table>
 </div>
 
-<p class="compare-caveat">Aussagen zu Cozi auf dieser Seite stammen nur aus den genannten Bewertungen im US-App-Store, Stand 23.11.2026. „Hier nicht belegt“ heißt nicht, dass etwas fehlt oder vorhanden ist – nur, dass diese Seite dafür keine geprüfte Quelle nennt. Preise von Cozi sind nicht aufgeführt.</p>
-
-<details class="sources-details">
-<summary>Quellen und Stand der Angaben</summary>
-<ol>
-<li>Apple App Store (USA), Kundenrezensionen, zuletzt sortiert, „Cozi Family Organizer“ (App-ID 407108860). Bewertung mit 2 Sternen vom 21.11.2026, Titel „Cluttered“. Öffentlicher Feed: <a href="https://itunes.apple.com/us/rss/customerreviews/page=1/id=407108860/sortby=mostrecent/json" target="_blank" rel="nofollow noopener noreferrer">itunes.apple.com/us/rss/customerreviews/…/id=407108860/…</a>. Abgerufen 23.11.2026. App-Seite: <a href="https://apps.apple.com/us/app/cozi-family-organizer/id407108860?see-all=reviews" target="_blank" rel="nofollow noopener noreferrer">apps.apple.com/us/app/cozi-family-organizer/id407108860</a>.</li>
-<li>Dieselbe Bewertungsliste, Bewertung mit 4 Sternen vom 11.10.2026. Steht nicht auf Seite 1 des öffentlichen RSS-Feeds; gelesen am 23.11.2026 in Apples nach Aktualität sortierter Liste derselben App-ID. Übersicht: <a href="https://apps.apple.com/us/app/cozi-family-organizer/id407108860?see-all=reviews" target="_blank" rel="nofollow noopener noreferrer">apps.apple.com/us/app/cozi-family-organizer/id407108860</a>.</li>
-<li>Dieselbe Bewertungsliste, Bewertung mit 3 Sternen vom 5.10.2026 zum Thema Werbung. Ebenfalls nicht auf Seite 1 des RSS-Feeds; gelesen am 23.11.2026. Übersicht: <a href="https://apps.apple.com/us/app/cozi-family-organizer/id407108860?see-all=reviews" target="_blank" rel="nofollow noopener noreferrer">apps.apple.com/us/app/cozi-family-organizer/id407108860</a>.</li>
-</ol>
-</details>
+<p class="compare-caveat">Die Angaben zu Cozi stammen aus der <a href="https://www.cozi.com/" rel="noopener noreferrer" target="_blank">Funktionsübersicht von Cozi</a> (abgerufen am 17.12.2026). Der Vergleich bezieht sich auf die aufgeführten Funktionen. Welche Funktionen im jeweiligen Tarif enthalten sind, erfahrt ihr beim Anbieter.</p>
 
 ## Ohne Konto, in eurer iCloud
 
@@ -90,7 +71,7 @@ Kostenpflichtig ist die **Familienfreigabe**, mit der ihr Familienmitglieder ein
 
 Eine Einkaufsliste hat TidTil nicht. Wer Listen, Chats und ein komplettes Organisationssystem sucht, ist hier falsch. Viele Familien-Apps bündeln genau das. TidTil bleibt bei den Terminen.
 
-Einen Kalender aus einer anderen Familien-App importiert TidTil nicht. Liegen Termine schon im Apple Kalender auf dem iPhone, holt ihr sie mit wenigen Tipps herüber: Profilmenü, „Kalenderimport“. Übernommen werden Titel, Beginn und Ende, einmalig, auch ohne Abo. Der Apple Kalender bleibt unverändert. Spätere Änderungen im Apple Kalender kommen nicht automatisch nach.
+Einen Kalender aus einer anderen Familien-App importiert TidTil nicht. Liegen Termine schon im Apple Kalender auf dem iPhone, holt ihr sie mit wenigen Tipps herüber: Profilmenü, „Kalenderimport“. Der einmalige Import umfasst Titel, Beginn und Ende, ab Version 2.8 auch Ort und Notizen. Er funktioniert auch ohne Abo. Der Apple Kalender bleibt unverändert. Spätere Änderungen im Apple Kalender kommen nicht automatisch nach.
 
 ## Für wen das passt
 

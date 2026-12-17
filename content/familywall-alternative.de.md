@@ -8,7 +8,7 @@ hero_width: 560
 hero_height: 420
 hero_alt: "Privater Termin in TidTil, Zahnarzt, nur für dich sichtbar."
 hero_lead: "Keine Werbung, keine Pop-ups, kein eigenes Konto. Eure Termine bleiben in eurer iCloud."
-updated: "23.11.2026"
+updated: "17.12.2026"
 faq:
   - q: "Zeigt TidTil Werbung oder Pop-ups?"
     a: "Nein. TidTil zeigt keine Werbung und keine Pop-ups und baut kein Geschäftsmodell auf euren persönlichen Kalenderdaten auf. Finanziert wird die App über das optionale Familienabo."
@@ -21,53 +21,35 @@ faq:
   - q: "Hat TidTil eine Einkaufsliste?"
     a: "Nein. Eine Einkaufsliste ist nicht enthalten."
   - q: "Kann ich einen FamilyWall-Kalender importieren?"
-    a: "Nein. TidTil importiert keinen Kalender aus einer anderen Familien-App. Termine, die schon im Apple Kalender auf dem iPhone stehen, lassen sich einmalig übernehmen: Titel, Beginn und Ende. Der Apple Kalender bleibt unverändert."
+    a: "Nein. TidTil importiert keinen Kalender aus einer anderen Familien-App. Termine, die schon im Apple Kalender auf dem iPhone stehen, lassen sich einmalig übernehmen: Titel, Beginn und Ende, ab Version 2.8 auch Ort und Notizen. Der Apple Kalender bleibt unverändert."
 ---
 
 Übersicht: [TidTil als Alternative](/alternativen/).
 
 ## Eine FamilyWall-Alternative ohne Werbung
 
-Wer eine FamilyWall-Alternative sucht, ist oft die Werbung leid und will nur wissen, was in der Familie ansteht. TidTil ist ein Familienkalender fürs iPhone, der sich auf Termine konzentriert.
+Ihr sucht eine werbefreie Alternative zu FamilyWall für das iPhone? Mit TidTil seht ihr, wer heute welchen Termin hat und wann ihr gemeinsam Zeit habt.
 
 Die App zeigt **keine Werbung und keine Pop-ups** und wertet eure persönlichen Daten nicht zu Werbezwecken aus. Finanziert wird die Weiterentwicklung über das optionale Familienabo, nicht über eure Kalenderdaten.
 
-## Was aktuelle Bewertungen zu FamilyWall sagen
+## TidTil und FamilyWall im Vergleich
 
-In aktuellen App-Store-Bewertungen beschweren sich Nutzer über Werbung. Stand: 23.11.2026, Quelle: Apple App Store (USA), Kundenrezensionen zu „FamilyWall: Family Organizer“.
-
-In einer Bewertung mit 2 Sternen vom 20.11.2026 beschwert sich ein Nutzer über Werbung trotz bezahltem Abo: eine Benachrichtigung der App habe sich beim Öffnen als Werbung herausgestellt.<sup>1</sup> In einer Bewertung mit 1 Stern vom 5.11.2026 geht es um Upgrade-Angebote, die als dringende Nachricht ankamen. Dort steht nicht, ob ein Abo bestand.<sup>2</sup>
-
-Das sind Erfahrungsberichte einzelner Nutzer, keine Beschreibung des Angebots von FamilyWall. Preise und der übrige Funktionsumfang von FamilyWall stehen hier nicht.
-
-## TidTil im Vergleich
+FamilyWall verbindet den Familienkalender mit Einkaufslisten und Aufgaben. In TidTil plant ihr gemeinsame und private Termine. Für die Einkaufsliste oder die Verteilung von Aufgaben braucht ihr eine andere Lösung.
 
 <div class="compare-table-wrap">
 <table class="compare-table">
 <thead>
-<tr><th></th><th>TidTil</th><th>FamilyWall, nur das Belegte</th></tr>
+<tr><th scope="col">Funktion</th><th scope="col">TidTil</th><th scope="col">FamilyWall</th></tr>
 </thead>
 <tbody>
-<tr><td>Werbung</td><td>Keine</td><td>Beschwerde in einer US-App-Store-Bewertung mit 2 Sternen vom 20.11.2026: Werbung trotz selbst genanntem bezahltem Abo<sup>1</sup></td></tr>
-<tr><td>Pop-ups</td><td>Keine</td><td>Beschwerde mit 1 Stern vom 5.11.2026 über Upgrade-Angebote, die als dringende Nachricht ankamen. Ein Abo wird dort nicht genannt<sup>2</sup></td></tr>
-<tr><td>Eigenes Konto</td><td>Keines. Synchronisierung über iCloud</td><td>Hier nicht belegt</td></tr>
-<tr><td>Werbe-Tracking</td><td>Keines</td><td>Hier nicht belegt</td></tr>
-<tr><td>Preis (Familie)</td><td>TidTil Familie: 1,99&nbsp;€/Monat oder 19,99&nbsp;€/Jahr (deutscher App Store). Einer zahlt für die ganze Familie</td><td>Hier nicht belegt</td></tr>
-<tr><td>Einkaufsliste</td><td>Nicht enthalten</td><td>Hier nicht belegt</td></tr>
-<tr><td>Kalender übernehmen</td><td>Keinen Kalender aus einer anderen App. Einmalig Termine aus dem Apple Kalender: Titel, Beginn und Ende</td><td>Hier nicht belegt</td></tr>
+<tr><th scope="row">Gemeinsamer Kalender</th><td>Ja, mit TidTil Familie</td><td>Ja</td></tr>
+<tr><th scope="row">Geteilte Einkaufslisten</th><td>Nein</td><td>Ja</td></tr>
+<tr><th scope="row">Aufgabenlisten</th><td>Nein</td><td>Ja</td></tr>
 </tbody>
 </table>
 </div>
 
-<p class="compare-caveat">Aussagen zu FamilyWall auf dieser Seite stammen nur aus den genannten Bewertungen im US-App-Store, Stand 23.11.2026. „Hier nicht belegt“ heißt nicht, dass etwas fehlt oder vorhanden ist – nur, dass diese Seite dafür keine geprüfte Quelle nennt. Preise von FamilyWall sind nicht aufgeführt. Der öffentliche RSS-Feed der Kundenrezensionen zu dieser App lieferte am 23.11.2026 keine Einträge; die Bewertungen wurden am selben Tag in Apples Bewertungsliste gelesen.</p>
-
-<details class="sources-details">
-<summary>Quellen und Stand der Angaben</summary>
-<ol>
-<li>Apple App Store (USA), „FamilyWall: Family Organizer“ (App-ID 496889629). Bewertung mit 2 Sternen vom 20.11.2026, Titel „Why am I seeing ads?“. Der öffentliche Feed <a href="https://itunes.apple.com/us/rss/customerreviews/page=1/id=496889629/sortby=mostrecent/json" target="_blank" rel="nofollow noopener noreferrer">itunes.apple.com/us/rss/customerreviews/…/id=496889629/…</a> lieferte am 23.11.2026 keine Bewertungen. Gelesen am 23.11.2026 in Apples nach Aktualität sortierter Bewertungsliste derselben App-ID. App-Seite: <a href="https://apps.apple.com/us/app/familywall-family-organizer/id496889629?see-all=reviews" target="_blank" rel="nofollow noopener noreferrer">apps.apple.com/us/app/familywall-family-organizer/id496889629</a>.</li>
-<li>Dieselbe Bewertungsliste, Bewertung mit 1 Stern vom 5.11.2026. Gelesen am 23.11.2026. Übersicht: <a href="https://apps.apple.com/us/app/familywall-family-organizer/id496889629?see-all=reviews" target="_blank" rel="nofollow noopener noreferrer">apps.apple.com/us/app/familywall-family-organizer/id496889629</a>.</li>
-</ol>
-</details>
+<p class="compare-caveat">Die Angaben zu FamilyWall stammen aus der <a href="https://www.familywall.com/" rel="noopener noreferrer" target="_blank">Funktionsübersicht von FamilyWall</a> (abgerufen am 17.12.2026). Der Vergleich bezieht sich auf die aufgeführten Funktionen. Welche Funktionen im jeweiligen Tarif enthalten sind, erfahrt ihr beim Anbieter.</p>
 
 ## Ohne Konto, in eurer iCloud
 
@@ -89,7 +71,7 @@ Kostenpflichtig ist die **Familienfreigabe**, mit der ihr Familienmitglieder ein
 
 Eine Einkaufsliste hat TidTil nicht. Wer Listen, Chats und ein komplettes Organisationssystem sucht, ist hier falsch. Viele Familien-Apps bündeln genau das. TidTil bleibt bei den Terminen.
 
-Einen Kalender aus einer anderen Familien-App importiert TidTil nicht. Liegen Termine schon im Apple Kalender auf dem iPhone, holt ihr sie mit wenigen Tipps herüber: Profilmenü, „Kalenderimport“. Übernommen werden Titel, Beginn und Ende, einmalig, auch ohne Abo. Der Apple Kalender bleibt unverändert. Spätere Änderungen im Apple Kalender kommen nicht automatisch nach.
+Einen Kalender aus einer anderen Familien-App importiert TidTil nicht. Liegen Termine schon im Apple Kalender auf dem iPhone, holt ihr sie mit wenigen Tipps herüber: Profilmenü, „Kalenderimport“. Der einmalige Import umfasst Titel, Beginn und Ende, ab Version 2.8 auch Ort und Notizen. Er funktioniert auch ohne Abo. Der Apple Kalender bleibt unverändert. Spätere Änderungen im Apple Kalender kommen nicht automatisch nach.
 
 ## Für wen das passt
 

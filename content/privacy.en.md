@@ -20,8 +20,9 @@ No data protection officer is currently designated because, based on the present
 - TidTil requires **no separate TidTil account** and no additional TidTil password.
 - Calendar and profile data are processed locally on the device and through **Apple iCloud/CloudKit**.
 - Family sharing uses **CloudKit Sharing**. Shared content is accessible to the people you invite.
-- No ads or ad tracking. Optional subscription statistics are off by default. Separately, we use trial records to count trials and conversions in aggregate (section 1.1).
-- No ads, no ad tracking. Subscription statistics only with your consent.
+- TidTil has no ads or ad tracking.
+- **Optional subscription statistics** stay off until you give consent. Once enabled, the app reports individual steps towards a subscription (section 1.2).
+- **Trial counts** are independent of this setting. We use the start dates and status of trial records to count how many trials start and how many lead to a subscription (sections 1.1 and 1.7).
 - There are **no third-party SDKs**.
 - For the **calendar import**, TidTil reads Apple Calendar on your device only with your permission. Only the **title, start and end** of the events you select are taken over, from version 2.8 also the **location and notes**. None of this is sent to us.
 - Event reminders and notifications about new family events are generated as **local iOS notifications**.
@@ -114,7 +115,7 @@ There is no tracking for advertising and there are no third-party SDKs. For the 
 
 ### Subscription statistics (optional, off by default)
 
-Under "Data & Sharing" the app has a switch called **"Share subscription statistics"**. It is **off** by default. Only if you turn it on does the app send a short entry to the public database of our iCloud container for these four events – the same event at most once a day:
+In the app, go to “Data & Sharing” to find the **“Share subscription statistics”** switch. It is **off** by default. Only when you enable it does the app send brief entries for the following four events to the public database of our iCloud container. The app reports the same event with the same details at most once per calendar day. If the details differ, for example when you open the subscription page from two different places, it may send several entries on the same day.
 
 - the subscription screen was opened (with where it was opened from),
 - the free trial was started,
@@ -123,7 +124,7 @@ Under "Data & Sharing" the app has a switch called **"Share subscription statist
 
 Each entry includes the time, app version, build number, iOS version and device model. The entry itself contains no identifier. CloudKit does, however, automatically record an identifier of the creator that is valid only for our app; this links the entry pseudonymously to your iCloud account. It does not tell us your name, Apple ID or email address. Events, names, family members or other calendar content are **never** included. Other users cannot read these entries.
 
-We use subscription statistics only to understand whether TidTil Family is convincing – not for advertising, tracking or profiling. You can turn the switch off at any time; nothing is sent after that. If you want entries already sent to be deleted, write to us – the address is below.
+We use these optional statistics to understand how people go from opening the subscription page to subscribing. We do not use the entries for advertising, tracking activity across apps or profiling. Section 1.9 explains how to stop sharing and request deletion.
 
 We rely on your consent under Article 6(1)(a) GDPR for these optional statistics. You can withdraw it at any time using the switch. This does not affect the lawfulness of processing before withdrawal.
 
@@ -223,6 +224,7 @@ The current app version handles data in particular as follows:
 - An existing CloudKit share may additionally need to be ended or left through the family/sharing controls.
 - Simply deleting the app from the iPhone does **not necessarily** delete data already stored in iCloud/CloudKit.
 - The start, end and status of trial access are retained for as long as necessary to provide and administer it. The same storage allows us to carry out the aggregate count described above. The information that the one-time trial access has already been used is retained for as long as necessary to prevent repeated use. Statutory rights to erasure remain unaffected.
+- **Optional subscription statistics** (section 1.2). Turning off “Share subscription statistics” stops the app from sending new statistics. The switch does not automatically delete entries already sent to CloudKit. The app sets no fixed deletion period for those entries. To request access or deletion, email us at {{< email >}}. Please do not send calendar content or passwords.
 
 ### 1.10 Children and other people without their own device
 

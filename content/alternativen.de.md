@@ -8,7 +8,7 @@ hero_width: 560
 hero_height: 420
 hero_alt: "Privater Termin in TidTil, Zahnarzt, nur für dich sichtbar."
 hero_lead: "Keine Werbung, kein Werbe-Tracking, keine Pop-ups. Synchronisierung über iCloud, ohne eigenes Konto."
-updated: "23.11.2026"
+updated: "17.12.2026"
 faq:
   - q: "Zeigt TidTil Werbung oder Pop-ups?"
     a: "Nein. TidTil zeigt keine Werbung und keine Pop-ups und baut kein Geschäftsmodell auf euren persönlichen Kalenderdaten auf. Finanziert wird die App über das optionale Familienabo."
@@ -38,18 +38,18 @@ Kostenpflichtig ist die Familienfreigabe, mit der ihr Familienmitglieder einlade
 
 {{< appstore-button >}}
 
-## Die Seiten
+## Welche App passt zu euch?
 
-Zwei Seiten für die Suche nach einer Alternative. Was dort über andere Apps steht, steht nur dort – mit Quelle und Datum. Diese Übersicht wiederholt es nicht.
+Vergleicht gemeinsame Kalender, Einkaufslisten und Aufgaben anhand der Angaben der Anbieter.
 
 <div class="hub-list">
 <a class="hub-card" href="/cozi-alternative-ohne-werbung/">
 <span class="hub-card-title">Cozi-Alternative ohne Werbung</span>
-<span class="hub-card-text">Für die Suche nach einem Familienkalender ohne Werbung und ohne Pop-ups. Die Seite nennt die Bewertungen, auf denen die Angaben zu Cozi beruhen, mit Quelle und Datum.</span>
+<span class="hub-card-text">So unterscheiden sich TidTil und Cozi bei der Familienplanung.</span>
 </a>
 <a class="hub-card" href="/familywall-alternative/">
 <span class="hub-card-title">FamilyWall-Alternative</span>
-<span class="hub-card-text">Dieselbe Frage für FamilyWall. Die Seite nennt die Bewertungen, auf denen die Angaben beruhen, mit Quelle und Datum.</span>
+<span class="hub-card-text">So unterscheiden sich TidTil und FamilyWall bei der Familienplanung.</span>
 </a>
 </div>
 

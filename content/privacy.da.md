@@ -20,8 +20,9 @@ Der er på nuværende tidspunkt ikke udpeget en databeskyttelsesrådgiver, da vi
 - TidTil kræver **ingen særskilt TidTil-konto** og ingen ekstra TidTil-adgangskode.
 - Kalender- og profildata behandles lokalt på enheden og via **Apple iCloud/CloudKit**.
 - Familiedeling bruger **CloudKit Sharing**. Delt indhold er tilgængeligt for de personer, du inviterer.
-- Ingen reklamer eller reklamesporing. Frivillig abonnementsstatistik er som udgangspunkt slået fra. Derudover bruger vi prøveoplysninger til at tælle, hvor mange prøveperioder der starter og fører til et abonnement (afsnit 1.1).
-- Ingen reklamer, ingen reklamesporing. Abonnementsstatistik kun med dit samtykke.
+- TidTil indeholder ingen reklamer og bruger ikke reklamesporing.
+- **Frivillig abonnementsstatistik** er slået fra, indtil du giver dit samtykke. Derefter sender appen oplysninger om de enkelte trin frem mod et abonnement (afsnit 1.2).
+- **Prøveperioder** tæller vi uafhængigt af denne indstilling. Ud fra startdato og status tæller vi samlet, hvor mange prøveperioder der starter, og hvor mange der fører til et abonnement (afsnit 1.1 og 1.7).
 - Der er **ingen tredjeparts-SDK'er**.
 - Til **kalenderimporten** læser TidTil kun Apple Kalender på din enhed med din tilladelse. Kun **titel, start og slut** for de aftaler, du vælger, overføres, fra version 2.8 også **sted og noter**. Intet af det sendes til os.
 - Påmindelser og beskeder om nye familieaftaler oprettes som **lokale iOS-notifikationer**.
@@ -114,7 +115,7 @@ Der er ingen tracking til reklameformål og ingen tredjeparts-SDK'er. Til den gr
 
 ### Abonnementsstatistik (frivillig, slået fra som standard)
 
-I appen findes kontakten **„Del abonnementsstatistik“**. Den er som standard **slået fra**. Kun hvis du slår den til, sender appen en kort post til den offentlige database i vores iCloud-container ved disse fire hændelser – den samme hændelse højst én gang om dagen:
+I appen finder du kontakten **„Del abonnementsstatistik“**. Den er som standard **slået fra**. Kun når du slår den til, sender appen korte poster om følgende fire hændelser til den offentlige database i vores iCloud-container. Den samme hændelse med de samme oplysninger sendes højst én gang pr. kalenderdag. Hvis oplysningerne er forskellige, f.eks. hvis du åbner abonnementssiden fra to forskellige steder, kan appen sende flere poster samme dag.
 
 - abonnementssiden blev åbnet (med angivelse af, hvorfra),
 - den gratis prøveperiode blev startet,
@@ -123,7 +124,7 @@ I appen findes kontakten **„Del abonnementsstatistik“**. Den er som standard
 
 Hver post indeholder tidspunkt, appversion, buildnummer, iOS-version og enhedsmodel. Selve posten indeholder ingen identifikator. CloudKit registrerer dog automatisk en identifikator for den, der har oprettet posten, og den gælder kun for vores app; derved er posten pseudonymt knyttet til din iCloud-konto. Den fortæller os ikke dit navn, dit Apple-id eller din e-mailadresse. Aftaler, navne, familiemedlemmer eller andet kalenderindhold er **aldrig** med. Andre brugere kan ikke læse posterne.
 
-Vi bruger abonnementsstatistikken kun til at forstå, om TidTil Familie overbeviser – ikke til reklamer, tracking eller profilering. Du kan slå kontakten fra igen når som helst; derefter sendes der ikke mere. Hvis du vil have allerede sendte poster slettet, så skriv til os – adressen står nedenfor.
+Vi bruger den frivillige statistik til at forstå, hvordan brugerne går fra at åbne abonnementssiden til at tegne et abonnement. Vi bruger ikke oplysningerne til reklamer, sporing på tværs af apps eller profilering. I afsnit 1.9 kan du se, hvordan du stopper delingen og anmoder om sletning.
 
 Den frivillige statistik bygger på dit samtykke efter GDPR artikel 6, stk. 1, litra a. Du kan til enhver tid trække det tilbage med kontakten. Det ændrer ikke lovligheden af den tidligere behandling.
 
@@ -223,6 +224,7 @@ Den nuværende appversion håndterer data blandt andet således:
 - En eksisterende CloudKit-deling skal eventuelt også afsluttes eller forlades via familie-/delingsadministrationen.
 - Hvis du blot sletter appen fra din iPhone, betyder det **ikke nødvendigvis**, at data, der allerede er gemt i iCloud/CloudKit, slettes.
 - Prøveadgangens start, slutning og status gemmes, så længe det er nødvendigt for at levere og administrere den. Den samme opbevaring gør det muligt for os at foretage den samlede optælling, der er beskrevet ovenfor. Oplysningen om, at engangsprøven allerede er blevet brugt, gemmes, så længe det er nødvendigt for at forhindre gentagen brug. Lovbestemte rettigheder til sletning berøres ikke.
+- **Frivillig abonnementsstatistik** (afsnit 1.2). Når du slår „Del abonnementsstatistik“ fra, sender appen ikke længere nye statistikposter. Kontakten sletter ikke automatisk de poster, der allerede er sendt til CloudKit. Appen fastsætter ingen bestemt frist for sletning af disse poster. Du kan anmode om indsigt eller sletning ved at skrive til {{< email >}}. Send os ikke kalenderindhold eller adgangskoder.
 
 ### 1.10 Børn og andre personer uden egen enhed
 
