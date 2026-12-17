@@ -34,8 +34,14 @@ function show(i, mode = scene) {
   const a = collection[index];
   $(".picture").className =
     "picture" + (scene ? " scene" : index === 5 ? " tabletview" : "");
-  $("#shot").src = a.src;
-  $("#shot").alt = scene ? a.title : "TidTil – " + a.title;
+  const shot = $("#shot");
+  shot.src = a.src;
+  shot.alt = scene ? a.title : "TidTil – " + a.title;
+  if (scene) {
+    shot.setAttribute("aria-describedby", "ai-viewer-note");
+  } else {
+    shot.removeAttribute("aria-describedby");
+  }
   const preview = ui.preview && (scene ? [1, 2, 3].includes(index) : [2, 3].includes(index));
   const label = scene
     ? a.time + (language === "de" ? " Uhr" : "")
