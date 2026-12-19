@@ -124,6 +124,7 @@
 <a class="brand" href="#start"><img src="/start/bilder/icon.svg" alt="" width="40" height="40">TidTil</a>
 <div class="footlinks">
     <a href="{{ .Site.Params.instagramURL }}">Instagram</a>
+    {{ with .Site.Params.facebookURL }}<a href="{{ . }}">{{ i18n "social_facebook" }}</a>{{ end }}
     <a href="{{ (.Site.GetPage "support").RelPermalink }}">{{ $ui.help }}</a>
     <a href="{{ ($.Site.GetPage "privacy").RelPermalink }}">{{ i18n "nav_privacy" }}</a>
     <a href="{{ (.Site.GetPage "impressum").RelPermalink }}">{{ i18n "nav_impressum" }}</a>
