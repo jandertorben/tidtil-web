@@ -37,6 +37,7 @@ disableKinds = ["taxonomy", "term"]
   # Provider Token (pt). Leer lassen, dann wird pt an Kampagnenlinks nicht angehängt.
   appStoreProviderToken = "129035554"
 
+  facebookURL = "https://www.facebook.com/profile.php?id=61597505262310"
   instagramURL = "https://www.instagram.com/tidtil.app/"
   tiktokURL = "https://www.tiktok.com/@tidtil.app"
   threadsURL = "https://www.threads.com/@tidtil.app"
