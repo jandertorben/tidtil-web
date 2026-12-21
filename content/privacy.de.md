@@ -1,7 +1,7 @@
 ---
 title: "Datenschutz"
 slug: "datenschutz"
-updated: "17. Dezember 2026"
+updated: "21. Dezember 2026"
 description: "Datenschutz bei TidTil: lokale Speicherung, iCloud/CloudKit, TidTil Familie, Käufe, Feedback und Website transparent erklärt."
 ---
 
@@ -296,9 +296,9 @@ Die Verarbeitung erfolgt zur sicheren, stabilen und technisch zuverlässigen Ber
 
 GitHub legt die Speicherdauer nach dem jeweiligen Zweck und gesetzlichen Pflichten fest. Für die Sicherheitsprotokolle von Pages nennt GitHub keine feste Zahl von Tagen. Einzelheiten stehen in der [Dokumentation zu GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) und in der [Datenschutzerklärung von GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-### 2.2 Schriftarten, Bilder und Video
+### 2.2 Schriftarten und Bilder
 
-Die Startseite lädt **Fraunces und DM Sans**, die Unterseiten **Cormorant Garamond und Jost**. Alle Schriften, Bilder und das stumme Hintergrundvideo kommen direkt von tidtil.app. Das Video kann automatisch starten und lässt sich pausieren. Wir binden weder externe Schriftdienste noch Videoplayer anderer Anbieter ein.
+Die Website lädt die Schriftarten **Cormorant Garamond und Jost** sowie ihre Bilder direkt von tidtil.app. Die Bildauswahl und die vergrößerten App-Ansichten funktionieren im Browser. Es werden keine externen Schrift- oder Videodienste eingebunden.
 
 Die Schriftdateien werden unter der jeweiligen **SIL Open Font License (OFL)** verwendet. Die Lizenztexte werden zusammen mit den Schriftdateien bereitgestellt.
 

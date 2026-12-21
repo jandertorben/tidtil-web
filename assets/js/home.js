@@ -1,0 +1,63 @@
+(() => {
+  const id = name => document.getElementById(name);
+  const photos = Array.from(document.querySelectorAll('[data-story]'));
+  const views = Array.from(document.querySelectorAll('[data-screen]'));
+  function choose(buttons, selected) {
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button === selected));
+  }
+  function showStory(button) {
+    const item = button.dataset;
+    choose(photos, button);
+    const accent = document.createElement('em');
+    accent.textContent = item.accent;
+    id('title').replaceChildren(item.lead, document.createElement('br'), accent);
+    id('copy').textContent = item.copy;
+    id('caption').textContent = item.caption;
+    id('folio').textContent = item.time;
+    id('folio').dateTime = item.time;
+    id('scene').src = item.image;
+    id('scene').alt = item.alt;
+    id('proof-label').textContent = item.link;
+    id('excerpt').hidden = item.view !== 'oma';
+    id('story-link').href = item.view === 'pair' ? '#zu-zweit' : '#einblicke';
+  }
+  function restoreStory() {
+    const key = new URL(location.href).searchParams.get('moment');
+    showStory(photos.find(button => button.dataset.story === key) || photos[0]);
+  }
+  photos.forEach(button => button.addEventListener('click', () => {
+    showStory(button);
+    const url = new URL(location.href);
+    url.searchParams.set('moment', button.dataset.story);
+    history.replaceState(null, '', url);
+  }));
+  function showView(button) {
+    choose(views, button);
+    const item = button.dataset;
+    id('screen').src = item.image;
+    id('screen').alt = item.alt;
+    id('screen-note').textContent = item.note;
+    id('screen').parentElement.classList.toggle('tablet', item.screen === 'ipad');
+    id('device-label').textContent = item.label;
+  }
+  views.forEach(button => button.addEventListener('click', () => showView(button)));
+  id('story-link').addEventListener('click', () => {
+    const selected = photos.find(button => button.getAttribute('aria-pressed') === 'true');
+    const view = views.find(button => button.dataset.screen === selected.dataset.view);
+    if (view) showView(view);
+  });
+  const viewer = id('viewer');
+  id('enlarge').addEventListener('click', () => {
+    id('large').src = id('screen').src;
+    id('large').alt = id('screen').alt;
+    viewer.showModal();
+  });
+  id('close').addEventListener('click', () => viewer.close());
+  viewer.addEventListener('click', event => {
+    if (event.target !== viewer) return;
+    const rect = viewer.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) viewer.close();
+  });
+  if (new URL(location.href).searchParams.has('moment')) restoreStory();
+  window.addEventListener('popstate', restoreStory);
+})();

@@ -26,9 +26,9 @@ Diese Seite enthält vereinzelt Links zu externen Websites Dritter, auf deren
 Inhalte wir keinen Einfluss haben. Für diese fremden Inhalte ist stets der
 jeweilige Anbieter verantwortlich.
 
-## Bilder und Video {#media}
+## Bilder und KI-Hinweise {#media}
 
-Die Familienszenen auf der Startseite und die Bilder im Hintergrundvideo wurden mit künstlicher Intelligenz erstellt. Die dargestellten Familien sind erfunden. Die App-Ansichten sind echte Bildschirmaufnahmen von TidTil mit Beispieldaten. In einigen Motiven haben wir sie in eine KI-generierte Umgebung eingesetzt. Die Oberfläche kann je nach App-Version, Gerät und Sprache abweichen.
+Die Familienszenen auf der Startseite wurden mit künstlicher Intelligenz erstellt. Die dargestellten Familien sind erfunden. Die App-Bilder zeigen echte Bildschirmaufnahmen von TidTil mit Beispieldaten, teilweise als Ausschnitt. Die Oberfläche kann je nach App-Version, Gerät und Sprache abweichen.
 
 ## Urheberrecht
 

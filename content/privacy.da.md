@@ -1,7 +1,7 @@
 ---
 title: "Privatliv"
 slug: "privatliv"
-updated: "17. december 2026"
+updated: "21. december 2026"
 description: "Privatliv hos TidTil – transparent information om appen og hjemmesiden."
 ---
 
@@ -296,9 +296,9 @@ Behandlingen sker for at levere hjemmesiden sikkert, stabilt og teknisk pålidel
 
 GitHub fastsætter opbevaringstiden efter formålet og lovkravene. GitHub oplyser ikke et fast antal dage for sikkerhedslogfiler fra Pages. Se [dokumentationen til GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) og [GitHubs privatlivspolitik](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-### 2.2 Skrifttyper, billeder og video
+### 2.2 Skrifttyper og billeder
 
-Forsiden bruger **Fraunces og DM Sans**, og undersiderne bruger **Cormorant Garamond og Jost**. Alle skrifttyper, billeder og den lydløse baggrundsvideo hentes direkte fra tidtil.app. Videoen kan starte automatisk og sættes på pause. Vi bruger ingen eksterne skrifttjenester eller indlejrede videoafspillere fra andre udbydere.
+Hjemmesiden henter skrifttyperne **Cormorant Garamond og Jost** og sine billeder direkte fra tidtil.app. Valg af billeder og forstørrelse af appvisninger sker i din browser. Vi indlejrer ingen eksterne skrifttjenester eller videotjenester.
 
 Skriftfilerne anvendes under den respektive **SIL Open Font License (OFL)**. Licensteksterne leveres sammen med skriftfilerne.
 

@@ -1,7 +1,7 @@
 ---
 title: "Privacy"
 slug: "privacy"
-updated: "17 December 2026"
+updated: "21 December 2026"
 description: "Privacy at TidTil – transparent information about the app and website."
 ---
 
@@ -296,9 +296,9 @@ This processing serves the secure, stable and reliable provision of the website 
 
 GitHub determines retention based on the purpose and legal obligations. GitHub does not specify a fixed number of days for Pages security logs. See the [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) and [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-### 2.2 Fonts, images and video
+### 2.2 Fonts and images
 
-The homepage uses **Fraunces and DM Sans**. Other pages use **Cormorant Garamond and Jost**. All fonts, images and the silent background video load directly from tidtil.app. The video may play automatically and can be paused. We do not embed external font services or third-party video players.
+The website loads the fonts **Cormorant Garamond and Jost** and its images directly from tidtil.app. Image selection and enlarged app views work in your browser. We do not embed external font or video services.
 
 The font files are used under their respective **SIL Open Font License (OFL)**. The licence texts are delivered together with the font files.
 

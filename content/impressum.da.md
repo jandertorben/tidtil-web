@@ -28,9 +28,9 @@ Denne side indeholder lejlighedsvis links til eksterne tredjepartswebsteder, hvi
 indhold vi ikke har indflydelse på. Den pågældende udbyder er altid ansvarlig for
 sådant eksternt indhold.
 
-## Billeder og video {#media}
+## Billeder og kunstig intelligens {#media}
 
-Familiescenerne på forsiden og billederne i baggrundsvideoen er skabt med kunstig intelligens. Familierne er fiktive. Visningerne af appen er ægte skærmbilleder fra TidTil med eksempeldata. På nogle billeder har vi indsat dem i AI-genererede omgivelser. Brugerfladen kan variere alt efter appversion, enhed og sprog.
+Familiescenerne på forsiden er skabt med kunstig intelligens. Familierne er fiktive. Appbillederne er ægte skærmbilleder fra TidTil med eksempeldata, nogle gange vist som udsnit. Brugerfladen kan variere efter appversion, enhed og sprog.
 
 ## Ophavsret
 

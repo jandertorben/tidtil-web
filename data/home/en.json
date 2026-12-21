@@ -1,0 +1,86 @@
+{
+  "day": "A family day",
+  "inside": "Inside the app",
+  "free": "Free for personal use.",
+  "trial": "Try it as a family for 14 days.",
+  "thursday": "Thursday",
+  "scenechoice": "Choose a family moment",
+  "screenchoice": "Choose an app view",
+  "ai": "AI-generated image",
+  "sources": "About the images",
+  "overview": "A look at",
+  "yourday": "your day.",
+  "overviewcopy": "Family plans and your own appointments sit together in your day view. A little lock marks the things only you can see.",
+  "zoom": "Enlarge the view",
+  "pair": "Time for us",
+  "datehead": "“Thursday.",
+  "dateem": "Just us two?”",
+  "datecopy": "Suggest an evening in TidTil. Is half past six too early? Your partner can suggest another time. The invitation, your reply and the date stay between the two of you.",
+  "datehint": "Tap the heart at the top right of the day view to find time for the two of you.",
+  "datealt": "A couple sit at a candlelit table.",
+  "why": "Why TidTil?",
+  "share": "What you share",
+  "decide": "is up to you.",
+  "widget": "Practice in the widget. Your appointment stays private.",
+  "widgetcopy": "The Home Screen widget shows family events. Your personal appointments stay in the app, where you can turn on the app lock for extra privacy.",
+  "remind": "Reminders go to the people taking part.",
+  "remindcopy": "Choose who is involved when you add a family event. By default, TidTil reminds those people.",
+  "cloud": "Already using iCloud? You’re ready.",
+  "cloudcopy": "You don’t need a separate TidTil account. Your calendar data is stored on your devices and in Apple’s iCloud. The app is free of ads and ad tracking from day one.",
+  "try": "Try TidTil",
+  "peryear": "a year for",
+  "whole": "your whole family.",
+  "familycopy": "One of you subscribes. Everyone you invite can add and edit events. Ad-free for everyone.",
+  "freehead": "Try it free for 14 days",
+  "trialend": "The trial ends automatically. If you’d like to keep planning together, choose either plan.",
+  "pricefine": "Both prices cover the whole family. Your personal calendar stays free. Prices shown for the German App Store.",
+  "faq": "Good to know",
+  "question": "Any questions?",
+  "stories": [
+    {
+      "name": "At Grandma’s",
+      "lead": "Today it’s",
+      "accent": "pasta at Grandma’s.",
+      "copy": "Lunch is half an hour later today. Mum changes the time in TidTil. Dad checks on his way and sees they’re due at Grandma’s at half past twelve.",
+      "caption": "In Grandma’s kitchen",
+      "alt": "Grandma and her granddaughter laugh over spaghetti.",
+      "link": "See the event in TidTil"
+    },
+    {
+      "name": "By the pitch",
+      "lead": "Who’s doing",
+      "accent": "pickup today?",
+      "copy": "Her football boots are packed. Dad drops her off and Mum picks her up. Both can find the address of the new pitch in the event.",
+      "caption": "On the touchline after practice",
+      "alt": "A girl holding a football high-fives her dad by the pitch.",
+      "link": "See how to add an event"
+    },
+    {
+      "name": "Just us",
+      "lead": "An evening",
+      "accent": "just for us.",
+      "copy": "The kids are asleep. Two glasses are still on the table. They arranged dinner together on Monday using Time for us.",
+      "caption": "An evening for two",
+      "alt": "A couple sit at a candlelit table set for dinner.",
+      "link": "Explore Time for us"
+    }
+  ],
+  "views": [
+    {
+      "name": "Day view",
+      "note": "Thursday at a glance, from swimming to parents’ evening."
+    },
+    {
+      "name": "Add an event",
+      "note": "Set the time and choose who’s involved as you add an event."
+    },
+    {
+      "name": "At Grandma’s",
+      "note": "Half past twelve every week, for Lea and Mats. The event also shows who last changed it."
+    },
+    {
+      "name": "On iPad",
+      "note": "On iPad, the month stays visible on the left as you plan the selected day on the right."
+    }
+  ]
+}

@@ -1,13 +1,8 @@
 <meta charset="utf-8">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{{ if .IsHome }}
-<link rel="preload" as="font" type="font/woff" href="/start/fonts/Fraunces_700Bold.woff" crossorigin>
-{{ else }}
-<link rel="preload" as="font" type="font/woff2" href="{{ "fonts/cormorant-garamond-semibold-latin.woff2" | relURL }}" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="{{ "fonts/jost-latin.woff2" | relURL }}" crossorigin>
-
-{{ end }}
+<link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond-semibold-latin.woff2" crossorigin>
+{{ if not .IsHome }}<link rel="preload" as="font" type="font/woff2" href="/fonts/jost-latin.woff2" crossorigin>{{ end }}
 {{ $description := cond (ne .Description "") .Description (i18n "meta_description") }}
 {{ $pageTitle := cond .IsHome (printf "%s – %s" .Site.Title (i18n "tagline")) (printf "%s · %s" (cond (eq .Kind "404") (i18n "error_404_title") .Title) .Site.Title) }}
 {{ $shareTitle := $pageTitle }}
@@ -47,7 +42,7 @@
 <meta name="twitter:image:alt" content="{{ i18n "og_image_alt" }}">
 
 {{ if .IsHome }}
-<meta name="theme-color" content="#fcfaf5">
+<meta name="theme-color" content="#f5f1ea">
 {{ else }}
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f5f1ea" media="(prefers-color-scheme: light)">
@@ -128,8 +123,10 @@
 {{ end }}
 
 {{ if .IsHome }}
-<link rel="stylesheet" href="/start/stil.css?v=20261217-a11y">
-<script src="/start/seite.js?v=20261217-a11y" defer></script>
+{{ $css := resources.Get "css/home.css" | resources.Minify | resources.Fingerprint }}
+{{ $js := resources.Get "js/home.js" | resources.Minify | resources.Fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
 {{ else }}
 {{ $css := resources.Get "css/main.css" | resources.Minify | resources.Fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">

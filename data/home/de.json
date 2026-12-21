@@ -1,0 +1,86 @@
+{
+  "day": "Ein Familientag",
+  "inside": "In der App",
+  "free": "Privat kostenlos.",
+  "trial": "Als Familie 14 Tage gratis testen.",
+  "thursday": "Donnerstag",
+  "scenechoice": "Alltagsszene auswählen",
+  "screenchoice": "App-Ansicht auswählen",
+  "ai": "KI-generiertes Bild",
+  "sources": "Hinweise zu den Bildern",
+  "overview": "Ein Blick auf",
+  "yourday": "euren Tag.",
+  "overviewcopy": "Familientermine und deine eigenen Verabredungen stehen zusammen in deiner Tagesansicht. Am Schloss erkennst du, was nur du sehen kannst.",
+  "zoom": "Ansicht vergrößern",
+  "pair": "Zeit für uns",
+  "datehead": "„Donnerstag.",
+  "dateem": "Nur wir zwei?“",
+  "datecopy": "Du schlägst in TidTil einen Abend vor. Halb sieben ist zu früh? Dein Gegenüber kann eine andere Zeit vorschlagen. Die Einladung, eure Antwort und der gemeinsame Termin bleiben unter euch beiden.",
+  "datehint": "In der Tagesansicht findest du „Zeit für uns“ über das Herz oben rechts.",
+  "datealt": "Zwei Menschen sitzen bei Kerzenlicht am Tisch.",
+  "why": "Warum TidTil?",
+  "share": "Was ihr teilt,",
+  "decide": "entscheidet ihr.",
+  "widget": "Das Training im Widget. Der Arzttermin bleibt privat.",
+  "widgetcopy": "Auf dem Home-Bildschirm zeigt das Widget nur Familientermine. Deine privaten Termine siehst du in der App. Wenn du möchtest, schützt du sie zusätzlich mit der App-Sperre.",
+  "remind": "Die Erinnerung bekommt, wer dabei ist.",
+  "remindcopy": "Beim Anlegen wählst du die Beteiligten aus. Standardmäßig erinnert TidTil bei einem Familientermin diese Personen.",
+  "cloud": "Schon mit iCloud angemeldet? Das reicht.",
+  "cloudcopy": "Für TidTil braucht ihr kein weiteres Konto. Eure Kalenderdaten liegen auf euren Geräten und in Apples iCloud. Die App ist vom ersten Tag an frei von Werbung und Werbetracking.",
+  "try": "TidTil ausprobieren",
+  "peryear": "im Jahr für",
+  "whole": "eure ganze Familie.",
+  "familycopy": "Einer von euch schließt das Abo ab. Alle Eingeladenen können Termine eintragen und ändern. Werbefrei für alle.",
+  "freehead": "14 Tage kostenlos testen",
+  "trialend": "Der Test endet automatisch. Wenn ihr danach weiter gemeinsam planen möchtet, habt ihr die Wahl.",
+  "pricefine": "Beide Preise gelten für die ganze Familie. Dein privater Kalender bleibt kostenlos. Preise im deutschen App Store.",
+  "faq": "Gut zu wissen",
+  "question": "Noch eine Frage?",
+  "stories": [
+    {
+      "name": "Bei Oma",
+      "lead": "Heute gibt’s",
+      "accent": "Pasta bei Oma.",
+      "copy": "Heute eine halbe Stunde später als sonst. Mama ändert die Uhrzeit in TidTil. Papa sieht unterwegs, dass sie erst um halb eins bei Oma sein müssen.",
+      "caption": "Bei Oma in der Küche",
+      "alt": "Oma und ihre Enkelin lachen beim Spaghettiessen.",
+      "link": "Termin in TidTil ansehen"
+    },
+    {
+      "name": "Am Spielfeld",
+      "lead": "Wer holt",
+      "accent": "heute ab?",
+      "copy": "Die Fußballschuhe sind gepackt. Papa bringt sie zum Training, Mama holt sie ab. Die Adresse vom neuen Platz steht für beide im Termin.",
+      "caption": "Nach dem Training am Spielfeldrand",
+      "alt": "Ein Mädchen mit Fußball und sein Vater klatschen sich am Spielfeldrand ab.",
+      "link": "So tragt ihr einen Termin ein"
+    },
+    {
+      "name": "Zu zweit",
+      "lead": "Der Abend",
+      "accent": "gehört uns.",
+      "copy": "Die Kinder schlafen. Auf dem Tisch stehen noch zwei Gläser. Über „Zeit für uns“ haben sich die beiden schon am Montag zum Abendessen verabredet.",
+      "caption": "Ein Abend zu zweit",
+      "alt": "Ein Paar sitzt beim Kerzenschein am gedeckten Tisch.",
+      "link": "„Zeit für uns“ entdecken"
+    }
+  ],
+  "views": [
+    {
+      "name": "Tagesansicht",
+      "note": "Der Donnerstag im Überblick, vom Schwimmen bis zum Elternabend."
+    },
+    {
+      "name": "Termin eintragen",
+      "note": "Uhrzeit und Beteiligte lassen sich direkt beim Eintragen festlegen."
+    },
+    {
+      "name": "Bei Oma",
+      "note": "12.30 Uhr, jede Woche, für Lea und Mats. Im Termin steht auch, wer ihn zuletzt geändert hat."
+    },
+    {
+      "name": "Auf dem iPad",
+      "note": "Auf dem iPad bleibt links der Monat sichtbar, während ihr rechts den gewählten Tag plant."
+    }
+  ]
+}

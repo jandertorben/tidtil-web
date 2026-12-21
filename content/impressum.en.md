@@ -28,9 +28,9 @@ This site occasionally contains links to external third-party websites over
 whose content we have no influence. The respective provider is always
 responsible for such external content.
 
-## Images and video {#media}
+## Images and AI disclosures {#media}
 
-The family scenes on the homepage and the images in the background video were created with artificial intelligence. The families are fictional. The app views are actual TidTil screenshots with sample data. Some images place these screenshots in AI-generated settings. The interface may vary by app version, device and language.
+The family scenes on the homepage were created using artificial intelligence. The families are fictional. The app images are real TidTil screenshots with sample data, sometimes shown as a crop. The interface may vary by app version, device and language.
 
 ## Copyright
 

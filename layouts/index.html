@@ -1,169 +1,69 @@
 <!doctype html>
-<html lang="{{ .Site.Language.Lang }}" class="no-js">
-<head>
-  {{ partial "head.html" . }}
-</head>
-{{ $p := .Params }}
-{{ $ui := $p.ui }}
+<html lang="{{ .Site.Language.Lang }}">
+<head>{{ partial "head.html" . }}</head>
 {{ $lang := .Site.Language.Lang }}
-{{ $media := printf "%s#media" (.Site.GetPage "impressum").RelPermalink }}
-{{ $price := $p.price }}
+{{ $t := index hugo.Data.home $lang }}
+{{ $ui := .Params.ui }}
+{{ $price := .Params.price }}
 {{ $month := partial "money.html" (dict "amount" $price.amount_month "lang" $lang "currency" $price.currency) }}
 {{ $year := partial "money.html" (dict "amount" $price.amount_year "lang" $lang "currency" $price.currency) }}
-{{ $average := partial "money.html" (dict "amount" (div (float $price.amount_year) 12.0) "lang" $lang "currency" $price.currency) }}
-{{ $yearnote := replace $ui.yearnote "{m}" $average }}
+{{ $media := printf "%s#media" (.Site.GetPage "impressum").RelPermalink }}
+{{ $hero := index $t.stories 0 }}
+{{ $day := index .Params.screens 0 }}
 <body id="start">
 <a class="skip" href="#main">{{ i18n "skip_link" }}</a>
-<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
-<symbol id="apple" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M17.1 12.75c.03 3.38 2.96 4.51 3 4.52-.03.08-.47 1.61-1.55 3.18-.92 1.35-1.87 2.69-3.38 2.72-1.48.03-1.96-.88-3.66-.88-1.7 0-2.23.85-3.63.91-1.45.05-2.55-1.46-3.48-2.81C2.51 17.63 1.06 12.56 3 9.16a5.4 5.4 0 0 1 4.6-2.8c1.44-.03 2.8.96 3.67.96.88 0 2.53-1.19 4.28-1.01.73.03 2.77.3 4.08 2.25-.11.07-2.56 1.51-2.53 4.19M14.47 4.5c.78-.94 1.31-2.24 1.17-3.54-1.13.04-2.5.76-3.32 1.7-.73.83-1.37 2.14-1.19 3.4 1.26.1 2.55-.64 3.34-1.56"/></symbol>
-<symbol id="more" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
-<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
-<symbol id="time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
-<symbol id="ok" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
-</svg>
-<header>
-<div class="wrap bar">
-<a class="brand" href="#start"><img width="40" height="40" src="/start/bilder/icon.svg" alt="">TidTil</a>
-<nav id="menu" aria-label="{{ i18n "nav_label" }}">
-<a href="#today">{{ $ui.daily }}</a>
-<a href="#features">{{ $ui.features }}</a>
-<a href="#pricing">{{ $ui.prices }}</a>
-<a href="#faq">{{ $ui.questions }}</a></nav>
-<a class="download" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-hero") }}"><svg><use href="#apple"/></svg>{{ $ui.get }}</a>
-<button id="burger" aria-controls="menu" aria-expanded="false" aria-label="{{ $ui.openmenu }}"><span></span><span></span></button>
+<header><div class="wrap bar">
+  <a class="brand" href="#start"><img src="/start/bilder/icon.svg" width="38" height="38" alt="">TidTil</a>
+  <nav aria-label="{{ i18n "nav_label" }}"><a href="#alltag">{{ $t.day }}</a><a href="#einblicke">{{ $t.inside }}</a><a href="#testen">{{ $ui.prices }}</a></nav>
+  <a class="top-cta" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-header") }}">{{ $ui.get }}</a>
 </div></header>
 <main id="main">
-<section class="hero" id="video">
-<div class="landscape"><img fetchpriority="high" src="/start/bilder/familie.webp" alt="{{ $ui.breakfast }}" aria-describedby="ai-film-note">
-<video id="film" aria-hidden="true" muted playsinline loop preload="none" disablepictureinpicture></video>
-</div>
-<div class="wrap intro">
-<div class="copy">
-<p class="label">{{ $ui.label }}</p>
-<h1>{{ $ui.first }}<br>{{ $ui.second }}</h1>
-<p class="lead">{{ $ui.lead }}</p>
-<div class="actions">
-<a class="badge" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-hero") }}"><img width="156" height="52" src="/img/badges/app-store-{{ $lang }}.svg" alt="{{ i18n "get_app" }}"></a>
-<button class="tour" data-tour="0"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="14"/><path d="M13 10.8 21 16l-8 5.2Z" fill="currentColor" stroke="none"/></svg>{{ $ui.tour }}</button></div>
-<p class="small"><svg><use href="#ok"/></svg>{{ $ui.trial }}</p>
-</div>
-<button class="phone" data-tour="0" aria-label="{{ $ui.zoom }}"><img src="{{ (index $p.screens 0).src }}" width="800" height="1738" fetchpriority="high" alt="{{ $ui.dayalt }}"></button>
-</div>
-<a id="ai-film-note" class="source-note film-note" href="{{ $media }}"><span>{{ i18n "ai_film" }}</span><span>{{ i18n "ai_compact" }}</span></a>
-<button id="filmTaste" aria-describedby="ai-film-note" hidden aria-label="{{ $ui.play }}" aria-controls="film">
-<svg viewBox="0 0 44 44" aria-hidden="true">
-<circle cx="22" cy="22" r="20" opacity=".32"/>
-<circle class="stand" cx="22" cy="22" r="20" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" transform="rotate(-90 22 22)"/>
-<path class="abspielen" d="M17.5 14.5Q17.5 13.5 18.5 14L31 21.3Q32 22 31 22.7L18.5 30Q17.5 30.5 17.5 29.5Z"/>
-<path class="pause" d="M17.8 15.7v12.6M26.2 15.7v12.6" stroke-width="3.6"/>
-</svg>
-</button>
-</section>
-<section class="wrap everyday" id="today">
-<div class="line"><div><h2>{{ $ui.day }}</h2><a id="ai-gallery-note" class="gallery-note" href="{{ $media }}">{{ i18n "ai_gallery" }}</a></div>
-<div class="arrows">
-<button class="circle prev" id="back" aria-label="{{ $ui.earlier }}"><svg><use href="#next"/></svg></button>
-<button class="circle" id="forward" aria-label="{{ $ui.later }}"><svg><use href="#next"/></svg></button>
-</div></div>
-<div class="moments" tabindex="0" aria-label="{{ $ui.browse }}" role="region">
-    {{ range $i, $item := $p.stories }}
-    <button class="story" data-story="{{ $i }}" aria-describedby="ai-gallery-note">
-      <img src="{{ $item.src }}" width="830" height="1037" alt="" loading="lazy">
-      <span class="when"><svg><use href="#time"/></svg>{{ $item.time }}</span>
-      <span class="storyname">{{ $item.title }}</span>
-      <span class="plus"><svg><use href="#more"/></svg></span>
-    </button>
-    {{ end }}
+<section class="wrap hero" id="alltag" aria-labelledby="title"><div class="spread" id="video">
+  <div class="storycopy"><p class="kicker"><span class="rule"></span>{{ $ui.label }}</p>
+    <div aria-live="polite" aria-atomic="true"><h1 id="title">{{ $hero.lead }}<br><em>{{ $hero.accent }}</em></h1><p class="intro" id="copy">{{ $hero.copy }}</p></div>
+    <div class="hero-download"><a class="appbadge" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-hero") }}"><img src="/img/badges/app-store-{{ $lang }}.svg" alt="{{ i18n "get_app" }}" width="135" height="45"></a><p>{{ $t.free }}<br>{{ $t.trial }}</p></div>
   </div>
-</section>
-<section class="features" id="features">
-<div class="wrap columns">
-<div class="photo-with-note">
-<button class="tablet" data-tour="5" aria-label="{{ $ui.ipadzoom }}" aria-describedby="ai-tablet-note"><img loading="lazy" src="/start/bilder/tisch.webp" width="1122" height="1064" alt="{{ $ui.ipadalt }}"><span class="zoom"><svg viewBox="0 0 24 24"><path d="M15 4h5v5M9 20H4v-5M20 4l-6 6M4 20l6-6"/></svg></span></button>
-<a id="ai-tablet-note" class="source-note detail-note" href="{{ $media }}">{{ i18n "ai_tablet" }}</a>
+  <figure class="frame"><div class="photo">
+    <img id="scene" src="/start/bilder/oma.webp" width="830" height="1037" alt="{{ $hero.alt }}" aria-describedby="hero-credit" fetchpriority="high">
+    <a class="scene-proof" id="story-link" href="#einblicke"><span class="excerpt" id="excerpt" aria-hidden="true"><img src="/start/bilder/app3.webp" alt="" width="778" height="1690"></span><span class="proof-label" id="proof-label">{{ $hero.link }}</span></a>
+  </div><figcaption><span><span id="caption">{{ $hero.caption }}</span> · <a class="media-note" id="hero-credit" href="{{ $media }}">{{ $t.ai }}</a></span><time class="folio" id="folio" datetime="12:30">12:30</time></figcaption></figure>
 </div>
-<div><p class="label">{{ $ui.how }}</p><h2>{{ $ui.share }}<br>{{ $ui.private }}</h2>
-<p>{{ $ui.invite }}</p>
-<p><strong>{{ $ui.reminders_new }}</strong></p>
-<div class="links">
-<button data-tour="1">{{ $ui.link1 }}</button>
-<button data-tour="2">{{ $ui.link2 }}</button>
-<button data-tour="3">{{ $ui.link3 }}</button></div>
-</div></div>
-</section>
-<section id="pricing" class="wrap columns pricing">
-<div><p class="label">{{ $ui.prices }}</p><h2>{{ $ui.one }}<br>{{ $ui.family }}</h2>
-<p>{{ $ui.mine }} <strong>{{ $ui.free }}</strong> {{ $ui.ends }}</p>
-<div class="options" role="group" aria-label="{{ $ui.period }}">
-<button aria-pressed="false" data-plan="m" data-price="{{ $month }}" data-unit="{{ $ui.permonth }}" data-note="{{ $ui.monthnote }}">{{ $ui.monthly }}</button>
-<button aria-pressed="true" data-plan="y" data-price="{{ $year }}" data-unit="{{ $ui.peryear }}" data-note="{{ $yearnote }}">{{ $ui.yearly }}</button></div>
-<div aria-live="polite" class="cost"><strong>{{ $year }}</strong> <span>{{ $ui.peryear }}</span></div>
-<p class="note" id="costnote">{{ $yearnote }}</p>
-<a class="download" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-closing") }}"><svg><use href="#apple"/></svg>{{ $ui.download }}</a>
-<p class="fine">{{ $ui.fine }}</p>
-</div>
-<div class="photo-with-note">
-<img loading="lazy" src="/start/bilder/spielen.webp" alt="{{ $ui.train }}" aria-describedby="ai-play-note" width="830" height="1037">
-<a id="ai-play-note" class="source-note detail-note" href="{{ $media }}">{{ i18n "ai_scene" }}</a>
-</div>
-</section>
-<section id="faq" class="wrap faq">
-<div><h2>{{ $ui.questions }}</h2><p>{{ $ui.ask }}<br>
-<a href="mailto:{{ .Site.Params.emailSupport }}">{{ $ui.email }}</a></p></div>
-<div>
-{{ range $i, $question := $p.faq }}
-    <details>
-      <summary>{{ $question.q }}</summary>
-      <p>{{ $question.a }}{{ if eq $i (sub (len $p.faq) 1) }} <a href="{{ ($.Site.GetPage "privacy").RelPermalink }}">{{ $ui.moreprivacy }}</a>{{ end }}</p>
-    </details>
-    {{ end }}
+<div class="daynav" id="today"><div class="daylabel"><span>{{ $t.day }}</span><b>{{ $t.thursday }}</b></div>
+  <div class="moments" role="group" aria-label="{{ $t.scenechoice }}">
+  {{ range $i, $item := $t.stories }}
+    {{ $src := index $.Params.stories (index (slice 2 3 5) $i) }}
+    <button type="button" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}" data-story="{{ index (slice "bei-oma" "abholen" "zeit-zu-zweit") $i }}" data-lead="{{ $item.lead }}" data-accent="{{ $item.accent }}" data-copy="{{ $item.copy }}" data-caption="{{ $item.caption }}" data-alt="{{ $item.alt }}" data-image="{{ $src.src }}" data-link="{{ $item.link }}" data-time="{{ $src.time }}" data-view="{{ index (slice "oma" "add" "pair") $i }}"><span>{{ $src.time }}</span><b>{{ $item.name }}</b></button>
+  {{ end }}
+  </div></div></section>
+<section class="product" id="einblicke"><div class="wrap productgrid" id="features">
+  <div class="productcopy"><p class="kicker"><span class="rule"></span>{{ $t.inside }}</p><h2>{{ $t.overview }}<br><em>{{ $t.yourday }}</em></h2><p class="bodycopy">{{ $t.overviewcopy }}</p>
+    <div class="screens" role="group" aria-label="{{ $t.screenchoice }}">
+      {{ range $i,$item := $t.views }}
+        {{ $shot := index $.Params.screens (index (slice 0 2 3 5) $i) }}
+        <button type="button" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}" data-screen="{{ index (slice "day" "add" "oma" "ipad") $i }}" data-image="{{ $shot.src }}" data-alt="{{ $shot.title }}" data-note="{{ $item.note }}" data-label="{{ if eq $i 3 }}{{ $ui.pad }}{{ else }}{{ $ui.phone }}{{ end }}">{{ $item.name }}</button>
+      {{ end }}
+    </div><p class="screen-note" aria-live="polite" id="screen-note">{{ (index $t.views 0).note }}</p></div>
+  <div class="stage"><div class="device"><img id="screen" src="{{ $day.src }}" width="800" height="1738" loading="lazy" alt="{{ $day.title }}"></div><div class="stagefoot"><span id="device-label">{{ $ui.phone }}</span><button id="enlarge" aria-haspopup="dialog">{{ $t.zoom }}</button></div></div>
 </div></section>
+<section class="together" id="zu-zweit" aria-labelledby="together-title"><div class="wrap evening">
+  <figure><img src="/start/bilder/zweisamkeit.webp" width="830" height="1037" loading="lazy" alt="{{ $t.datealt }}" aria-describedby="pair-credit"><figcaption><a class="media-note" id="pair-credit" href="{{ $media }}">{{ $t.ai }}</a></figcaption></figure>
+  <div><p class="kicker"><span class="rule"></span>{{ $t.pair }}</p><h2 id="together-title">{{ $t.datehead }}<br><em>{{ $t.dateem }}</em></h2><p class="bodycopy">{{ $t.datecopy }}</p><p class="aside-note">{{ $t.datehint }}</p></div>
+</div></section>
+<section class="wrap promises" id="warum" aria-labelledby="why-title"><div><p class="kicker"><span class="rule"></span>{{ $t.why }}</p><h2 id="why-title">{{ $t.share }}<br><em>{{ $t.decide }}</em></h2></div>
+  <dl>{{ range slice "widget" "remind" "cloud" }}<div><dt>{{ index $t . }}</dt><dd>{{ index $t (printf "%scopy" .) }}</dd></div>{{ end }}</dl>
+</section>
+<section class="offer" id="testen"><div class="wrap offergrid" id="pricing"><div><p class="kicker"><span class="rule"></span>{{ $t.try }}</p><h2>{{ $year }} {{ $t.peryear }}<br><em>{{ $t.whole }}</em></h2><p>{{ $t.familycopy }}</p><a class="store" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-closing") }}">{{ i18n "get_app" }}</a></div>
+  <div class="pricebox"><h3>{{ $t.freehead }}</h3><p>{{ $t.trialend }}</p><div class="pricerow"><span>{{ $ui.monthly }}</span><strong>{{ $month }}</strong></div><div class="pricerow"><span>{{ $ui.yearly }}</span><strong>{{ $year }}</strong></div><p>{{ $t.pricefine }}</p></div>
+</div></section>
+<section class="wrap faq" id="faq"><div><p class="kicker"><span class="rule"></span>{{ $t.faq }}</p><h2>{{ $t.question }}</h2></div><div class="answers">{{ range .Params.faq }}<details><summary>{{ .q }}</summary><p>{{ .a }}</p></details>{{ end }}</div></section>
 </main>
-<footer>
-<div class="wrap">
-<a class="brand" href="#start"><img src="/start/bilder/icon.svg" alt="" width="40" height="40">TidTil</a>
-<div class="footlinks">
-    <a href="{{ .Site.Params.instagramURL }}">Instagram</a>
-    {{ with .Site.Params.facebookURL }}<a href="{{ . }}">{{ i18n "social_facebook" }}</a>{{ end }}
-    <a href="{{ (.Site.GetPage "support").RelPermalink }}">{{ $ui.help }}</a>
-    <a href="{{ ($.Site.GetPage "privacy").RelPermalink }}">{{ i18n "nav_privacy" }}</a>
-    <a href="{{ (.Site.GetPage "impressum").RelPermalink }}">{{ i18n "nav_impressum" }}</a>
-  </div>
-</div>
-<div class="wrap morelinks">
-  <div class="footlinks">
-    {{ range $key, $label := dict "familienkalender-iphone" "nav_family_calendar" "familienkalender-ohne-werbung" "nav_no_ads" "familienkalender-kinder-ohne-handy" "nav_kids" "alternativen" "nav_alternatives" }}
-      {{ with $.Site.GetPage $key }}<a href="{{ .RelPermalink }}">{{ i18n $label }}</a>{{ end }}
-    {{ end }}
-  </div>
-  <div class="footlinks">
-    <a href="{{ .Site.Params.tiktokURL }}">TikTok</a>
-    <a href="{{ .Site.Params.threadsURL }}">Threads</a>
-    <a href="{{ .Site.Params.pinterestURL }}">Pinterest</a>
-    <a href="mailto:{{ .Site.Params.email }}">{{ i18n "nav_contact" }}</a>
-  </div>
-</div>
-<div class="wrap languages">
-  <div class="footlinks" role="group" aria-label="{{ i18n "lang_label" }}">
-    {{ range .AllTranslations }}
-      <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}"{{ if eq .Language.Lang $lang }} aria-current="page"{{ end }}>{{ .Language.Label }}</a>
-    {{ end }}
-  </div>
-  <span>© {{ now.Year }} TidTil</span>
-</div>
-<p class="wrap legal" lang="en">Apple, the Apple logo, iPhone, iPad, iCloud and Siri are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc., registered in the U.S. and other countries.</p>
-</footer>
-<dialog id="viewer" aria-labelledby="viewerTitle">
-<button class="close circle" aria-label="{{ $ui.close }}"><svg><use href="#more"/></svg></button>
-<div class="inside">
-<div class="picture"><img id="shot" alt=""><span id="ai-viewer-note" class="scene-note">{{ i18n "ai_scene" }}</span></div>
-<div class="caption">
-<div aria-live="polite"><p class="label" id="topic"></p><h2 id="viewerTitle"></h2><p id="explain"></p></div>
-<div class="navrow">
-<button id="before" class="circle prev" aria-label="{{ $ui.back }}"><svg><use href="#next"/></svg></button><span id="counter"></span>
-<button id="after" class="circle" aria-label="{{ $ui.next }}"><svg><use href="#next"/></svg></button></div>
-<button class="tour fromStory">{{ $ui.view }}</button></div></div></dialog>
-<script id="day-data" type="application/json">
-  {{ dict "stories" $p.stories "screens" $p.screens "ui" $ui | jsonify | safeJS }}
-</script>
+<footer><div class="wrap foot"><a class="brand" href="#start"><img src="/start/bilder/icon.svg" width="32" height="32" alt="">TidTil</a><div>
+  <a href="{{ (.Site.GetPage "impressum").RelPermalink }}">{{ i18n "nav_impressum" }}</a><a href="{{ (.Site.GetPage "privacy").RelPermalink }}">{{ i18n "nav_privacy" }}</a><a href="{{ $media }}">{{ $t.sources }}</a><a href="{{ (.Site.GetPage "support").RelPermalink }}">{{ i18n "nav_support" }}</a><a href="mailto:{{ .Site.Params.email }}">{{ i18n "nav_contact" }}</a>
+</div></div><div class="wrap foot-extra">
+  <nav aria-label="{{ i18n "nav_family_calendar" }}">{{ range $page,$key := dict "familienkalender-iphone" "nav_family_calendar" "familienkalender-ohne-werbung" "nav_no_ads" "familienkalender-kinder-ohne-handy" "nav_kids" "alternativen" "nav_alternatives" }}{{ with $.Site.GetPage $page }}<a href="{{ .RelPermalink }}">{{ i18n $key }}</a>{{ end }}{{ end }}</nav>
+  <nav aria-label="{{ i18n "lang_label" }}">{{ range .AllTranslations }}<a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}"{{ if eq .Language.Lang $lang }} aria-current="page"{{ end }}>{{ .Language.Label }}</a>{{ end }}</nav>
+  <nav aria-label="{{ i18n "footer_social" }}">{{ range $name,$url := dict "Instagram" .Site.Params.instagramURL "Facebook" .Site.Params.facebookURL "Threads" .Site.Params.threadsURL "TikTok" .Site.Params.tiktokURL "Pinterest" .Site.Params.pinterestURL }}{{ with $url }}<a href="{{ . }}">{{ $name }}</a>{{ end }}{{ end }}</nav>
+  <small lang="en">Apple, the Apple logo, iPhone, iPad and iCloud are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</small>
+</div></footer>
+<dialog id="viewer" aria-label="{{ $t.zoom }}"><button id="close" autofocus>{{ $ui.close }}</button><img id="large" alt=""></dialog>
 </body></html>
