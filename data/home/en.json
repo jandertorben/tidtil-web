@@ -2,7 +2,7 @@
   "day": "A family day",
   "inside": "Inside the app",
   "free": "Free for personal use.",
-  "trial": "Try it as a family for 14 days.",
+  "trial": "Try it free as a family for 14 days. No automatic charge.",
   "thursday": "Thursday",
   "scenechoice": "Choose a family moment",
   "screenchoice": "Choose an app view",
@@ -41,7 +41,7 @@
       "name": "At Grandma’s",
       "lead": "Today it’s",
       "accent": "pasta at Grandma’s.",
-      "copy": "Lunch is half an hour later today. Mum changes the time in TidTil. Dad checks on his way and sees they’re due at Grandma’s at half past twelve.",
+      "copy": "Lunch is at half past twelve today. Mum changes the time in TidTil. Dad sees the new time on his iPhone while he’s out.",
       "caption": "In Grandma’s kitchen",
       "alt": "Grandma and her granddaughter laugh over spaghetti.",
       "link": "See the event in TidTil"

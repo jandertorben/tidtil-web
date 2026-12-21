@@ -2,7 +2,7 @@
   "day": "En familiedag",
   "inside": "I appen",
   "free": "Gratis til privat brug.",
-  "trial": "Prøv den gratis med familien i 14 dage.",
+  "trial": "Prøv den gratis med familien i 14 dage. Ingen automatisk betaling.",
   "thursday": "Torsdag",
   "scenechoice": "Vælg en familiescene",
   "screenchoice": "Vælg en appvisning",
@@ -41,7 +41,7 @@
       "name": "Hos bedstemor",
       "lead": "I dag er der",
       "accent": "pasta hos bedstemor.",
-      "copy": "I dag bliver frokosten en halv time senere. Mor ændrer tiden i TidTil. På vejen kan far se, at de først skal være hos bedstemor klokken halv et.",
+      "copy": "I dag spiser vi først klokken halv et. Mor ændrer tidspunktet i TidTil. Far ser den nye tid på sin iPhone, mens han er ude.",
       "caption": "I bedstemors køkken",
       "alt": "Bedstemor og hendes barnebarn griner over spaghettien.",
       "link": "Se aftalen i TidTil"
