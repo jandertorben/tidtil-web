@@ -2,7 +2,7 @@
   "day": "Ein Familientag",
   "inside": "In der App",
   "free": "Privat kostenlos.",
-  "trial": "Als Familie 14 Tage gratis testen.",
+  "trial": "14 Tage als Familie gratis testen. Keine automatische Abbuchung.",
   "thursday": "Donnerstag",
   "scenechoice": "Alltagsszene auswählen",
   "screenchoice": "App-Ansicht auswählen",
@@ -41,7 +41,7 @@
       "name": "Bei Oma",
       "lead": "Heute gibt’s",
       "accent": "Pasta bei Oma.",
-      "copy": "Heute eine halbe Stunde später als sonst. Mama ändert die Uhrzeit in TidTil. Papa sieht unterwegs, dass sie erst um halb eins bei Oma sein müssen.",
+      "copy": "Heute erst um halb eins. Mama ändert die Uhrzeit in TidTil. Papa sieht den neuen Termin unterwegs auf seinem iPhone.",
       "caption": "Bei Oma in der Küche",
       "alt": "Oma und ihre Enkelin lachen beim Spaghettiessen.",
       "link": "Termin in TidTil ansehen"

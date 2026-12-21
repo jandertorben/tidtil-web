@@ -16,3 +16,4 @@
 @media(max-width:650px){.hero-download{gap:12px;margin-top:16px}.appbadge img{width:116px}.hero-download p{font-size:.85rem}.scene-proof{bottom:8px;right:8px;width:135px}.proof-label{font-size:.8rem;padding:5px 6px}.photo{aspect-ratio:1.4}}
 .media-note{font:400 .85rem/1.45 Jost,system-ui,sans-serif;text-decoration:underline;text-underline-offset:.18em;color:var(--mute)}
 .folio{white-space:nowrap}figcaption{column-gap:12px}.foot div,.foot-extra nav{display:flex;flex-wrap:wrap;gap:8px 18px}.foot-extra{display:grid;gap:10px;margin-top:20px;color:var(--mute);font-size:.875rem}.foot-extra a:hover,.foot-extra [aria-current]{text-decoration:underline;text-underline-offset:3px}.foot-extra small{font-size:.78rem}.foot a,.foot-extra a{padding-block:3px}.pricebox>.pricerow:first-of-type{margin-top:16px}
+.storycopy .kicker{color:var(--ink);font-size:clamp(.85rem,1.15vw,.98rem);font-weight:650;letter-spacing:.085em;line-height:1.28}.storycopy .kicker .rule{flex-shrink:0}
