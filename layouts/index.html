@@ -18,14 +18,15 @@
   <a class="top-cta" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-header") }}">{{ $ui.get }}</a>
 </div></header>
 <main id="main">
-<section class="wrap hero" id="alltag" aria-labelledby="title"><div class="spread" id="video">
+<section class="wrap hero" id="alltag" aria-labelledby="brand-promise"><div class="spread" id="video">
   <div class="storycopy"><p class="kicker"><span class="rule"></span>{{ $ui.label }}</p>
-    <div aria-live="polite" aria-atomic="true"><h1 id="title">{{ $hero.lead }}<br><em>{{ $hero.accent }}</em></h1><p class="intro" id="copy">{{ $hero.copy }}</p></div>
+    <h1 id="brand-promise">{{ $t.brand }}</h1><p class="brand-benefit">{{ $t.benefit }}</p>
+    <div aria-live="polite" aria-atomic="true"><h2 id="title" class="story-head">{{ $hero.lead }}<br><em>{{ $hero.accent }}</em></h2><p class="intro" id="copy">{{ $hero.copy }}</p></div>
     <div class="hero-download"><a class="appbadge" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-hero") }}"><img src="/img/badges/app-store-{{ $lang }}.svg" alt="{{ i18n "get_app" }}" width="135" height="45"></a><p>{{ $t.free }}<br>{{ $t.trial }}</p></div>
   </div>
   <figure class="frame"><div class="photo">
     <img id="scene" src="/start/bilder/oma.webp" width="830" height="1037" alt="{{ $hero.alt }}" aria-describedby="hero-credit" fetchpriority="high">
-    <a class="scene-proof" id="story-link" href="#einblicke"><span class="excerpt" id="excerpt" aria-hidden="true"><img src="/start/bilder/app3.webp" alt="" width="778" height="1690"></span><span class="proof-label" id="proof-label">{{ $hero.link }}</span></a>
+    <a class="scene-proof" id="story-link" href="#einblicke"><span class="excerpt" id="excerpt" aria-hidden="true"><img src="/start/bilder/app3.webp" alt="" width="778" height="1690"></span>{{ if ne $lang "de" }}<span class="excerpt-language">{{ $ui.sample }}</span>{{ end }}<span class="proof-label" id="proof-label">{{ $hero.link }}</span></a>
   </div><figcaption><span><span id="caption">{{ $hero.caption }}</span> · <a class="media-note" id="hero-credit" href="{{ $media }}">{{ $t.ai }}</a></span><time class="folio" id="folio" datetime="12:30">12:30</time></figcaption></figure>
 </div>
 <div class="daynav" id="today"><div class="daylabel"><span>{{ $t.day }}</span><b>{{ $t.thursday }}</b></div>
@@ -40,10 +41,10 @@
     <div class="screens" role="group" aria-label="{{ $t.screenchoice }}">
       {{ range $i,$item := $t.views }}
         {{ $shot := index $.Params.screens (index (slice 0 2 3 5) $i) }}
-        <button type="button" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}" data-screen="{{ index (slice "day" "add" "oma" "ipad") $i }}" data-image="{{ $shot.src }}" data-alt="{{ $shot.title }}" data-note="{{ $item.note }}" data-label="{{ if eq $i 3 }}{{ $ui.pad }}{{ else }}{{ $ui.phone }}{{ end }}">{{ $item.name }}</button>
+        <button type="button" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}" data-screen="{{ index (slice "day" "add" "oma" "ipad") $i }}" data-image="{{ $shot.src }}" data-alt="{{ $shot.title }}{{ if ne $lang "de" }} · {{ $ui.sample }}{{ end }}" data-note="{{ $item.note }}" data-label="{{ if eq $i 3 }}{{ $ui.pad }}{{ else }}{{ $ui.phone }}{{ end }}">{{ $item.name }}</button>
       {{ end }}
     </div><p class="screen-note" aria-live="polite" id="screen-note">{{ (index $t.views 0).note }}</p></div>
-  <div class="stage"><div class="device"><img id="screen" src="{{ $day.src }}" width="800" height="1738" loading="lazy" alt="{{ $day.title }}"></div><div class="stagefoot"><span id="device-label">{{ $ui.phone }}</span><button id="enlarge" aria-haspopup="dialog">{{ $t.zoom }}</button></div></div>
+  <div class="stage"><div class="device"><img id="screen" src="{{ $day.src }}" width="800" height="1738" loading="lazy" alt="{{ $day.title }}{{ if ne $lang "de" }} · {{ $ui.sample }}{{ end }}"></div><div class="stagefoot"><span><span id="device-label">{{ $ui.phone }}</span>{{ if ne $lang "de" }}<small class="screen-language">{{ $ui.sample }}</small>{{ end }}</span><button id="enlarge" aria-haspopup="dialog">{{ $t.zoom }}</button></div></div>
 </div></section>
 <section class="together" id="zu-zweit" aria-labelledby="together-title"><div class="wrap evening">
   <figure><img src="/start/bilder/zweisamkeit.webp" width="830" height="1037" loading="lazy" alt="{{ $t.datealt }}" aria-describedby="pair-credit"><figcaption><a class="media-note" id="pair-credit" href="{{ $media }}">{{ $t.ai }}</a></figcaption></figure>
@@ -65,5 +66,5 @@
   <nav aria-label="{{ i18n "footer_social" }}">{{ range $name,$url := dict "Instagram" .Site.Params.instagramURL "Facebook" .Site.Params.facebookURL "Threads" .Site.Params.threadsURL "TikTok" .Site.Params.tiktokURL "Pinterest" .Site.Params.pinterestURL }}{{ with $url }}<a href="{{ . }}">{{ $name }}</a>{{ end }}{{ end }}</nav>
   <small lang="en">Apple, the Apple logo, iPhone, iPad and iCloud are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</small>
 </div></footer>
-<dialog id="viewer" aria-label="{{ $t.zoom }}"><button id="close" autofocus>{{ $ui.close }}</button><img id="large" alt=""></dialog>
+<dialog id="viewer" aria-label="{{ $t.zoom }}"><button id="close" autofocus>{{ $ui.close }}</button><img id="large" alt="">{{ if ne $lang "de" }}<p class="zoom-language">{{ $ui.sample }}</p>{{ end }}</dialog>
 </body></html>
