@@ -1,5 +1,6 @@
 ---
 title: TidTil
+description: Jeres familie. Én kalender. Planlæg sammen, hold private aftaler private, og få mere tid til hinanden. Reklamefri familiekalender til iPhone og iPad.
 price:
   currency: DKK
   region: DK
@@ -17,7 +18,7 @@ ui:
   label: Familiekalender til iPhone og iPad
   first: Én kalender.
   second: Til jer alle.
-  lead: Med TidTil deler I jeres aftaler og ser straks, hvad der sker i dag. Du bestemmer, hvad der er privat.
+  lead: Jeres familie. Én kalender. Planlæg sammen, bevar overblikket, og få mere tid til hinanden. Reklamefri og uden reklamesporing.
   tour: Se appen
   trial: Prøv gratis med familien i 14 dage
   zoom: Forstør dagsvisningen
@@ -98,7 +99,7 @@ stories:
   time: '19:30'
   screen: 4
 screens:
-- src: /img/2.7.3/phone-tag-da@2x.webp
+- src: /start/bilder/tag.webp
   title: Din dag på ét blik
   text: Se fælles og private aftaler sammen. En lille lås markerer de aftaler, som kun du kan se.
 - src: /start/bilder/app4.webp
@@ -110,7 +111,7 @@ screens:
 - src: /start/bilder/app3.webp
   title: Påmind de rette
   text: Vælg, hvem aftalen gælder. Som standard får kun de valgte personer en påmindelse.
-- src: /img/2.7.3/phone-tag-da-dark@2x.webp
+- src: /start/bilder/app5.webp
   title: En aften sammen
   text: Du kan også se hele dagen i mørk tilstand. Tryk på hjertet for at finde tid til hinanden.
 - src: /start/bilder/ipad.webp

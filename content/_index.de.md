@@ -1,5 +1,6 @@
 ---
 title: TidTil
+description: Eure Familie. Ein Kalender. Gemeinsam planen, Privates privat halten und mehr Zeit füreinander finden. Werbefreier Familienkalender für iPhone und iPad.
 price:
   currency: EUR
   region: DE
@@ -17,8 +18,7 @@ ui:
   label: Familienkalender für iPhone und iPad
   first: Ein Kalender.
   second: Für euch alle.
-  lead: Mit TidTil teilt ihr eure Termine und seht auf einen Blick, was heute ansteht. Was privat bleibt, entscheidest
-    du.
+  lead: Eure Familie. Ein Kalender. Gemeinsam planen, den Überblick behalten und mehr Zeit füreinander finden. Werbefrei und ohne Werbetracking.
   tour: App ansehen
   trial: 14 Tage als Familie gratis testen
   zoom: Tagesansicht der App vergrößern

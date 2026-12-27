@@ -1,5 +1,6 @@
 ---
 title: TidTil
+description: Your family. One calendar. Plan together, keep private events private and make more time for each other. Ad-free family calendar for iPhone and iPad.
 price:
   currency: EUR
   region: DE
@@ -17,7 +18,7 @@ ui:
   label: Family calendar for iPhone and iPad
   first: One calendar.
   second: For all of you.
-  lead: Share family plans and see what’s on today at a glance. You choose which events to keep private.
+  lead: Your family. One calendar. Plan together, stay in the loop and make more time for each other. Ad-free, with no ad tracking.
   tour: Explore the app
   trial: Try it free as a family for 14 days
   zoom: Enlarge the day view
@@ -100,7 +101,7 @@ stories:
   time: '19:30'
   screen: 4
 screens:
-- src: /img/2.7.3/phone-tag-en@2x.webp
+- src: /start/bilder/tag.webp
   title: Your day at a glance
   text: See family and private events together. A small lock marks events only you can see.
 - src: /start/bilder/app4.webp
@@ -112,7 +113,7 @@ screens:
 - src: /start/bilder/app3.webp
   title: Remind the right people
   text: Select who’s involved. By default, only those people get a reminder.
-- src: /img/2.7.3/phone-tag-en-dark@2x.webp
+- src: /start/bilder/app5.webp
   title: An evening together
   text: You can see the full day in dark mode too. Tap the heart to make time for each other.
 - src: /start/bilder/ipad.webp
