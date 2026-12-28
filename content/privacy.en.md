@@ -117,7 +117,7 @@ There is no tracking for advertising and there are no third-party SDKs. For the 
 
 ### Subscription statistics (optional, off by default)
 
-In the app, go to “Data & Sharing” to find the **“Share subscription statistics”** switch. It is **off** by default. Only when you enable it does the app send brief entries for the following four events to the public database of our iCloud container. The app reports the same event with the same details at most once per calendar day. If the details differ, for example when you open the subscription page from two different places, it may send several entries on the same day.
+In the app, go to “Privacy & Data” to find the **“Share subscription statistics”** switch. It is **off** by default. Only when you enable it does the app send brief entries for the following four events to the public database of our iCloud container. The app reports the same event with the same details at most once per calendar day. If the details differ, for example when you open the subscription page from two different places, it may send several entries on the same day.
 
 - the subscription screen was opened (with where it was opened from),
 - the free trial was started,
@@ -160,7 +160,7 @@ For the date invitation (“Time for us”), TidTil creates a **separate CloudKi
 
 **Encryption.** TidTil stores the photo, and the message the invited person writes with a counter-proposal, in additionally encrypted fields in iCloud. The other details, including the message from the person who sent the invitation, are covered by iCloud's standard encryption.
 
-**Ending the share.** You can end a date share under “Data & Sharing”. If you created the shared area, it is deleted for both of you with all invitations, messages, events and photos. If the other person created it, you leave it: your photo is deleted there, while the other person keeps the invitations, messages and events. If you only choose a different partner, the earlier share remains until you end it.
+**Ending the share.** You can end a date share under “Privacy & Data”. If you created the shared area, it is deleted for both of you with all invitations, messages, events and photos. If the other person created it, you leave it: your photo is deleted there, while the other person keeps the invitations, messages and events. If you only choose a different partner, the earlier share remains until you end it.
 
 **Notifications.** TidTil tells you about new invitations and responses with an **iOS notification**. From version 2.8.6, Apple also delivers it through iCloud when the app is closed; TidTil creates the exact text on your device. The notification may contain the other person's name, the type of response, the date and the time, but neither your messages nor photos. A number on the app icon shows how many invitations are waiting for your answer. For this, TidTil keeps technical identifiers of these invitations on the device.
 
@@ -183,7 +183,7 @@ TidTil uses Apple's notification system for:
 - reminders you choose for events,
 - notifications about newly synchronised family events that concern you,
 - notifications about invitations and responses in “Time for us” (see 1.4),
-- if you want, a daily overview (off by default, can be switched on under “Data & Sharing”): one local notification in the morning with everything on today. On free days it stays quiet.
+- if you want, a daily overview (off by default, can be switched on under “Notifications”): one local notification in the morning with everything on today. On free days it stays quiet.
 
 These notifications are generated on the device using `UNUserNotificationCenter`. Notification content may include the event title, date, time and, where available, the name of the family member who created the event.
 
@@ -301,7 +301,7 @@ The diagnostics contain no names and no event content, never the notification to
 
 ### 1.15 App lock (Face ID, Touch ID or device passcode)
 
-Under “Data & Sharing” you can protect TidTil with Face ID, Touch ID, Optic ID or your device passcode. The app lock is **off by default**.
+Under “App Lock” in the app settings, you can protect TidTil with Face ID, Touch ID, Optic ID or your device passcode. The app lock is **off by default**.
 
 - The check is carried out by iOS through Apple's **LocalAuthentication** interface. TidTil only receives the result “successful” or “not successful”. **TidTil never receives face or fingerprint data**; it does not leave the device.
 - The check always falls back to the device passcode. Without a passcode the lock cannot be turned on; if the passcode is removed later, the lock turns itself off the next time you open the app.

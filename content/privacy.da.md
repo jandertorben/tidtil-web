@@ -160,7 +160,7 @@ Til date-invitationen („Tid til os“) opretter TidTil en **separat CloudKit-d
 
 **Kryptering.** TidTil gemmer fotoet og den besked, som den inviterede person skriver til et modforslag, i ekstra krypterede felter i iCloud. For de øvrige oplysninger, også beskeden fra den person, der inviterer, gælder iClouds standardkryptering.
 
-**Afslut delingen.** Du kan afslutte en datedeling under „Data & deling“. Har du oprettet det fælles område, slettes det for jer begge med alle invitationer, beskeder, aftaler og fotos. Har den anden person oprettet det, forlader du det: Dit foto slettes dér, mens den anden person beholder invitationer, beskeder og aftaler. Vælger du blot en anden partner, består den tidligere deling, indtil du afslutter den.
+**Afslut delingen.** Du kan afslutte en datedeling under „Privatliv & data“. Har du oprettet det fælles område, slettes det for jer begge med alle invitationer, beskeder, aftaler og fotos. Har den anden person oprettet det, forlader du det: Dit foto slettes dér, mens den anden person beholder invitationer, beskeder og aftaler. Vælger du blot en anden partner, består den tidligere deling, indtil du afslutter den.
 
 **Notifikationer.** TidTil giver dig besked om nye invitationer og svar med en **iOS-notifikation**. Fra version 2.8.6 leverer Apple den også via iCloud, når appen er lukket; TidTil danner den præcise tekst på din enhed. Notifikationen kan indeholde den anden persons navn, svarets art, dato og tidspunkt, men hverken jeres beskeder eller fotos. Et tal på appikonet viser, hvor mange invitationer der venter på dit svar. Til det gemmer TidTil tekniske id'er for disse invitationer på enheden.
 
@@ -183,7 +183,7 @@ TidTil bruger Apples notifikationssystem til:
 - påmindelser, som du selv vælger til aftaler,
 - beskeder om nye synkroniserede familieaftaler, der vedrører dig,
 - beskeder om invitationer og svar i „Tid til os“ (se 1.4),
-- efter ønske et dagsoverblik (slået fra som standard, kan slås til under „Data & deling“): en lokal notifikation om morgenen med alt, hvad der er på programmet i dag. På fridage forbliver den stille.
+- efter ønske et dagsoverblik (slået fra som standard, kan slås til under „Notifikationer“): en lokal notifikation om morgenen med alt, hvad der er på programmet i dag. På fridage forbliver den stille.
 
 Disse notifikationer oprettes på enheden via `UNUserNotificationCenter`. Indholdet kan omfatte aftalens titel, dato, tidspunkt og eventuelt navnet på det familiemedlem, der oprettede aftalen.
 
@@ -301,7 +301,7 @@ Diagnosen indeholder ingen navne og intet aftaleindhold, aldrig notifikations-to
 
 ### 1.15 App-lås (Face ID, Touch ID eller enhedens kode)
 
-Under „Data & deling“ kan du beskytte TidTil med Face ID, Touch ID, Optic ID eller enhedens kode. App-låsen er **slået fra som standard**.
+Under „Applås“ i appindstillingerne kan du beskytte TidTil med Face ID, Touch ID, Optic ID eller enhedens kode. App-låsen er **slået fra som standard**.
 
 - Kontrollen udføres af iOS via Apples grænseflade **LocalAuthentication**. TidTil modtager kun resultatet „lykkedes“ eller „lykkedes ikke“. **TidTil modtager aldrig ansigts- eller fingeraftryksdata**; de forlader ikke enheden.
 - Der kontrolleres altid med enhedens kode som reserve. Uden kode kan låsen ikke slås til; fjernes koden senere, slår låsen sig selv fra, næste gang appen åbnes.

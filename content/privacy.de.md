@@ -117,7 +117,7 @@ Es gibt kein Tracking zu Werbezwecken und keine Drittanbieter-SDKs. Für den kos
 
 ### Abo-Statistik (freiwillig, standardmäßig aus)
 
-In der App findest du unter „Daten & Freigabe“ den Schalter **„Abo-Statistik teilen“**. Er ist standardmäßig **aus**. Nur wenn du ihn einschaltest, sendet die App zu den folgenden vier Ereignissen kurze Einträge an die öffentliche Datenbank unseres iCloud-Containers. Dasselbe Ereignis mit denselben Angaben meldet sie höchstens einmal pro Kalendertag. Unterscheiden sich die Angaben, etwa weil du die Abo-Seite von zwei verschiedenen Stellen aus öffnest, kann es mehrere Meldungen am selben Tag geben.
+In der App findest du unter „Datenschutz & Daten“ den Schalter **„Abo-Statistik teilen“**. Er ist standardmäßig **aus**. Nur wenn du ihn einschaltest, sendet die App zu den folgenden vier Ereignissen kurze Einträge an die öffentliche Datenbank unseres iCloud-Containers. Dasselbe Ereignis mit denselben Angaben meldet sie höchstens einmal pro Kalendertag. Unterscheiden sich die Angaben, etwa weil du die Abo-Seite von zwei verschiedenen Stellen aus öffnest, kann es mehrere Meldungen am selben Tag geben.
 
 - die Abo-Seite wurde geöffnet (mit der Angabe, von wo aus),
 - der kostenlose Test wurde gestartet,
@@ -160,7 +160,7 @@ Für die Date-Einladung („Zeit für uns“) legt TidTil eine **eigene CloudKit
 
 **Verschlüsselung.** Das Foto und die Nachricht, die die eingeladene Person zu einem Gegenvorschlag schreibt, legt TidTil in iCloud in zusätzlich verschlüsselten Feldern ab. Für die übrigen Angaben, auch für die Nachricht der einladenden Person, gilt die Standardverschlüsselung von iCloud.
 
-**Freigabe beenden.** Unter „Daten & Freigabe“ kannst du eine Date-Freigabe beenden. Hast du den gemeinsamen Bereich angelegt, wird er mit allen Einladungen, Nachrichten, Terminen und Fotos für euch beide gelöscht. Hat ihn die andere Person angelegt, verlässt du ihn: Dein Foto wird dort gelöscht, Einladungen, Nachrichten und Termine behält die andere Person. Wählst du nur einen anderen Partner aus, bleibt die frühere Freigabe bestehen, bis du sie beendest.
+**Freigabe beenden.** Unter „Datenschutz & Daten“ kannst du eine Date-Freigabe beenden. Hast du den gemeinsamen Bereich angelegt, wird er mit allen Einladungen, Nachrichten, Terminen und Fotos für euch beide gelöscht. Hat ihn die andere Person angelegt, verlässt du ihn: Dein Foto wird dort gelöscht, Einladungen, Nachrichten und Termine behält die andere Person. Wählst du nur einen anderen Partner aus, bleibt die frühere Freigabe bestehen, bis du sie beendest.
 
 **Mitteilungen.** Über neue Einladungen und Antworten informiert dich TidTil mit einer **iOS-Mitteilung**. Ab Version 2.8.6 stellt Apple sie über iCloud auch zu, wenn die App geschlossen ist; den genauen Text erstellt TidTil auf deinem Gerät. Die Mitteilung kann den Namen der anderen Person, die Art der Antwort, Datum und Uhrzeit enthalten, aber weder eure Nachrichten noch Fotos. Eine Zahl am App-Symbol zeigt, wie viele Einladungen auf deine Antwort warten. Dafür merkt sich TidTil auf dem Gerät technische Kennungen dieser Einladungen.
 
@@ -183,7 +183,7 @@ TidTil verwendet Apples Benachrichtigungssystem für:
 - selbst gewählte Erinnerungen an Termine,
 - Hinweise auf neu synchronisierte Familientermine, die dich betreffen,
 - Hinweise auf Einladungen und Antworten bei „Zeit für uns“ (siehe 1.4),
-- auf Wunsch einen Tagesüberblick (standardmäßig aus, einschaltbar unter „Daten & Freigabe“): eine lokale Mitteilung am Morgen mit allem, was heute ansteht. An freien Tagen bleibt sie still.
+- auf Wunsch einen Tagesüberblick (standardmäßig aus, einschaltbar unter „Mitteilungen“): eine lokale Mitteilung am Morgen mit allem, was heute ansteht. An freien Tagen bleibt sie still.
 
 Diese Mitteilungen werden auf dem Gerät über `UNUserNotificationCenter` erstellt. Inhalte können den Termintitel, Datum, Uhrzeit und gegebenenfalls den Namen des Familienmitglieds enthalten, das den Termin angelegt hat.
 
@@ -301,7 +301,7 @@ Die Diagnose enthält keine Namen und keine Termininhalte, das Mitteilungs-Token
 
 ### 1.15 App-Sperre (Face ID, Touch ID oder Gerätecode)
 
-Unter „Daten & Freigabe“ kannst du TidTil mit Face ID, Touch ID, Optic ID oder dem Gerätecode schützen. Die App-Sperre ist **standardmäßig aus**.
+Unter „App-Sperre“ in den App-Einstellungen kannst du TidTil mit Face ID, Touch ID, Optic ID oder dem Gerätecode schützen. Die App-Sperre ist **standardmäßig aus**.
 
 - Die Prüfung übernimmt iOS über Apples Schnittstelle **LocalAuthentication**. TidTil erhält nur das Ergebnis „erfolgreich“ oder „nicht erfolgreich“. **Gesichts- oder Fingerabdruckdaten erhält TidTil nie**; sie verlassen das Gerät nicht.
 - Es wird immer mit Rückfall auf den Gerätecode geprüft. Ohne Gerätecode lässt sich die Sperre nicht einschalten; wird der Code später entfernt, schaltet sie sich beim nächsten Öffnen aus.
