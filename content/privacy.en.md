@@ -1,7 +1,7 @@
 ---
 title: "Privacy"
 slug: "privacy"
-updated: "21 December 2026"
+updated: "28 December 2026"
 description: "Privacy at TidTil – transparent information about the app and website."
 ---
 
@@ -26,6 +26,7 @@ No data protection officer is currently designated because, based on the present
 - There are **no third-party SDKs**.
 - For the **calendar import**, TidTil reads Apple Calendar on your device only with your permission. Only the **title, start and end** of the events you select are taken over, from version 2.8 also the **location and notes**. None of this is sent to us.
 - Event reminders and notifications about new family events are generated as **local iOS notifications**.
+- **“Time for us”** is visible only to you and your partner. A photo of you is **optional** there and can be turned off or removed at any time (from version 2.8.6, section 1.4).
 - **TidTil Family** can be tried once free of charge for 14 days. The trial access ends automatically and does not convert into a paid subscription.
 - Purchases and subscriptions are handled through **Apple StoreKit/App Store**.
 - The **app lock** with Face ID, Touch ID or device passcode is off by default. iOS performs the check; TidTil receives no biometric data.
@@ -74,11 +75,12 @@ Your own profile may contain:
 
 - name,
 - custom text for the home card,
-- optional profile photo.
+- optional profile photo,
+- optional photo of yourself for “Time for us” (from version 2.8.6, see 1.4).
 
 Versions before 2.4 could also store a telephone number and an email address in the profile. From version 2.6, TidTil clears these two fields when the app starts; the cleared fields are also synchronised through iCloud.
 
-These profile details are generally associated with the user's private CloudKit area. When you use a shared family calendar, your **profile name is additionally published within the shared family area** so that other family members can identify you in the participant list. This name publication does not automatically share your profile photo or home-card text with family members.
+These profile details are generally associated with the user's private CloudKit area. When you use a shared family calendar, your **profile name is additionally published within the shared family area** so that other family members can identify you in the participant list. This name publication does not automatically share your profile photo or home-card text with family members. Only your partner sees your own photo for “Time for us”, and only if you share it.
 
 ### CloudKit participant data
 
@@ -142,6 +144,28 @@ TidTil uses Apple's **system photo picker (PhotosPicker)** to select a profile p
 
 The selected image is resized for use as a profile image and stored with the profile data. It is not uploaded to a proprietary TidTil server.
 
+### “Time for us”: invitations, messages and photos
+
+For the date invitation (“Time for us”), TidTil creates a **separate CloudKit share for just two people**. The invitation, the response and the resulting event are kept in their own area that only you and the invited person can access. Other family members cannot see it, because CloudKit does not deliver this data to them at all. We cannot view the content either.
+
+**Invitation and messages.** Stored are the proposed time, a counter-proposal if any, an optional message with the invitation, the status (open, counter-proposal, accepted, declined), timestamps and the technical participant identifiers of the two people. From version 2.8.6, you can both add a message to a counter-proposal as well; this is also optional. The app automatically deletes open invitations whose time has passed, and completed invitations after 30 days. The messages are deleted with them.
+
+**Your photo (from version 2.8.6).** You can show your partner a photo of yourself in “Time for us”. This is optional. Without a photo, your initial is shown.
+
+- **Choosing:** When you choose a photo for the first time, you share it with your partner. The app tells you this before you choose. The profile photo on your home screen is separate and is not shared here.
+- **What is shared:** TidTil stores the photo in your profile, i.e. on your device and in your private iCloud area, reduced in size and without location, camera details or time taken. Your partner receives a copy of it in the shared area for two people, at the latest with your next invitation or reply.
+- **Turning it off:** If you turn off “Show my profile photo”, TidTil deletes the shared copy. The photo in your own profile stays until you remove it.
+- **Deleting:** “Remove Photo” deletes the photo from your profile and the shared copy. The shared copy is also deleted when you choose a different partner.
+- **Without an internet connection**, the photo only disappears for your partner once both devices have synced with iCloud again. TidTil cannot delete screenshots your partner has taken.
+
+**Encryption.** TidTil stores the photo, and the message the invited person writes with a counter-proposal, in additionally encrypted fields in iCloud. The other details, including the message from the person who sent the invitation, are covered by iCloud's standard encryption.
+
+**Ending the share.** You can end a date share under “Data & Sharing”. If you created the shared area, it is deleted for both of you with all invitations, messages, events and photos. If the other person created it, you leave it: your photo is deleted there, while the other person keeps the invitations, messages and events. If you only choose a different partner, the earlier share remains until you end it.
+
+**Notifications.** TidTil tells you about new invitations and responses with an **iOS notification**. From version 2.8.6, Apple also delivers it through iCloud when the app is closed; TidTil creates the exact text on your device. The notification may contain the other person's name, the type of response, the date and the time, but neither your messages nor photos. A number on the app icon shows how many invitations are waiting for your answer. For this, TidTil keeps technical identifiers of these invitations on the device.
+
+Versions before 2.7 additionally created a short record for date invitations (hash of the recipient identifier, kind, timestamp) in the public database of our iCloud container. The current version no longer creates such records and, on launch, removes the CloudKit subscriptions that were previously set up for them.
+
 ### Calendar import from Apple Calendar (from version 2.6)
 
 The calendar import lets you take over events from Apple's Calendar app into TidTil. TidTil uses Apple's **EventKit** interface for this. Only when you tap “Allow access” in the import does iOS ask whether TidTil may access your calendars. Without this permission, TidTil reads no calendar data. You can revoke it at any time in the iOS Settings under TidTil.
@@ -158,15 +182,12 @@ TidTil uses Apple's notification system for:
 
 - reminders you choose for events,
 - notifications about newly synchronised family events that concern you,
+- notifications about invitations and responses in “Time for us” (see 1.4),
 - if you want, a daily overview (off by default, can be switched on under “Data & Sharing”): one local notification in the morning with everything on today. On free days it stays quiet.
 
 These notifications are generated on the device using `UNUserNotificationCenter`. Notification content may include the event title, date, time and, where available, the name of the family member who created the event.
 
 CloudKit may wake the app through system/background notifications when changes occur. TidTil does not operate its own push-notification server for this purpose.
-
-For the date invitation (“Time for us”), TidTil creates a **separate CloudKit share for just two people**. The invitation, the response and the resulting event are kept in their own area that only you and the invited person can access. Other family members cannot see it, because CloudKit does not deliver this data to them at all. Stored are the proposed time, a counter-proposal if any, an optional message, the status (open, counter-proposal, accepted, declined), timestamps and the technical participant identifiers of the two people. TidTil tells you about new invitations and responses with a **local iOS notification**. The app automatically deletes open invitations whose time has passed, and completed invitations after 30 days.
-
-Versions before 2.7 additionally created a short record for date invitations (hash of the recipient identifier, kind, timestamp) in the public database of our iCloud container. The current version no longer creates such records and, on launch, removes the CloudKit subscriptions that were previously set up for them.
 
 Notification permission is controlled through the iOS system dialog. Notifications about new family events can also be disabled in TidTil's settings.
 
@@ -221,6 +242,7 @@ The current app version handles data in particular as follows:
 - Individual events can be deleted directly in the app.
 - “Delete all my events” removes your own events from the private area.
 - “Reset app completely” removes or clears your own events, your own person entries and profile data. It does not indiscriminately delete other participants' data from the shared calendar.
+- **“Time for us”:** Section 1.4 explains when invitations, messages and your photo are deleted. “Reset app completely” also removes your photo and its shared copy and ends your date shares. If you only delete the app, the shared copy stays with your partner. Turn the photo off first if you do not want this.
 - An existing CloudKit share may additionally need to be ended or left through the family/sharing controls.
 - Simply deleting the app from the iPhone does **not necessarily** delete data already stored in iCloud/CloudKit.
 - The start, end and status of trial access are retained for as long as necessary to provide and administer it. The same storage allows us to carry out the aggregate count described above. The information that the one-time trial access has already been used is retained for as long as necessary to prevent repeated use. Statutory rights to erasure remain unaffected.
@@ -328,6 +350,7 @@ Depending on the function used, technically necessary data may in particular be 
 
 - **Apple** for iCloud, CloudKit, CloudKit Sharing, push/system notifications, Siri/Shortcuts and StoreKit/App Store,
 - **family members you invite** for jointly shared calendar data,
+- **the person you choose as your partner** for invitations, messages, events and the photo you share in “Time for us”,
 - **GitHub** for hosting this website,
 - **our email provider** for sending and receiving messages.
 
@@ -344,7 +367,7 @@ Where the GDPR applies, we rely in particular on:
 - **Art. 6(1)(f) GDPR** where processing is necessary for secure and reliable website operation or handling general enquiries,
 - **Art. 6(1)(f) GDPR** where the start and status of the trial-access records are evaluated in aggregate to count how many trials were started and converted into a subscription.
 
-Where processing is triggered solely by an optional feature – such as selecting a profile photo, enabling a reminder, taking over events from Apple Calendar, inviting family members, adding a widget, adding an event with Siri or turning on the app lock – processing occurs only when you actively use that feature.
+Where processing is triggered solely by an optional feature – such as selecting a profile photo, sharing a photo or message in “Time for us”, enabling a reminder, taking over events from Apple Calendar, inviting family members, adding a widget, adding an event with Siri or turning on the app lock – processing occurs only when you actively use that feature.
 
 ## 5. Your rights
 
