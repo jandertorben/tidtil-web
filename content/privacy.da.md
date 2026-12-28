@@ -152,9 +152,9 @@ Til date-invitationen („Tid til os“) opretter TidTil en **separat CloudKit-d
 
 **Dit foto (fra version 2.8.6).** Du kan vise din partner et foto af dig selv i „Tid til os“. Det er frivilligt. Uden foto vises dit forbogstav.
 
-- **Valg:** Når du vælger et foto første gang, deler du det med din partner. Det oplyser appen om, før du vælger. Profilbilledet på din startside er adskilt fra dette og deles ikke her.
-- **Hvad der deles:** TidTil gemmer fotoet i din profil, dvs. på enheden og i dit private iCloud-område, i formindsket udgave og uden sted, kameradata og optagelsestidspunkt. Din partner får en kopi af det i det fælles område for to personer, senest med jeres næste invitation eller svar.
-- **Slå fra:** Slår du „Vis mit profilbillede“ fra, sletter TidTil den delte kopi. Fotoet i din egen profil bliver liggende, indtil du fjerner det.
+- **Valg:** Det kan du gøre under „Min familie“ eller direkte i en invitation. Når du vælger et foto første gang, deler du det med din partner. Det oplyser appen om, før du vælger. Profilbilledet på din startside er adskilt fra dette og deles ikke her.
+- **Hvad der deles:** TidTil gemmer fotoet i din profil, dvs. på enheden og i dit private iCloud-område, i formindsket udgave og uden sted, kameradata og optagelsestidspunkt. Din partner får en kopi af det i det fælles område for to personer. Findes området ikke endnu, deles kopien med jeres første invitation. Var iCloud ikke tilgængelig, da du valgte fotoet, deler TidTil det, næste gang du åbner appen.
+- **Slå fra:** Slår du „Vis mit profilbillede“ fra under „Min familie“, sletter TidTil den delte kopi. Fotoet i din egen profil bliver liggende, indtil du fjerner det.
 - **Slet:** Med „Fjern foto“ sletter TidTil fotoet fra din profil og den delte kopi. Den delte kopi slettes også, hvis du vælger en anden partner.
 - **Uden internetforbindelse** forsvinder fotoet først hos din partner, når begge enheder igen er synkroniseret med iCloud. TidTil kan ikke slette skærmbilleder, som din partner har taget.
 
@@ -350,7 +350,7 @@ Afhængigt af den anvendte funktion kan teknisk nødvendige data især blive beh
 
 - **Apple** til iCloud, CloudKit, CloudKit Sharing, push-/systemnotifikationer, Siri/Genveje og StoreKit/App Store,
 - **familiemedlemmer, du inviterer**, for fælles delte kalenderdata,
-- **den person, du vælger som partner**, for invitationer, beskeder, aftaler og det foto, du deler i „Tid til os“,
+- **den person, du vælger som partner, eller hvis date-invitation du modtager**, for invitationer, beskeder, aftaler og det foto, du deler i „Tid til os“,
 - **GitHub** til hosting af denne hjemmeside,
 - **vores e-mailudbyder** til at sende og modtage beskeder.
 

@@ -152,9 +152,9 @@ For the date invitation (“Time for us”), TidTil creates a **separate CloudKi
 
 **Your photo (from version 2.8.6).** You can show your partner a photo of yourself in “Time for us”. This is optional. Without a photo, your initial is shown.
 
-- **Choosing:** When you choose a photo for the first time, you share it with your partner. The app tells you this before you choose. The profile photo on your home screen is separate and is not shared here.
-- **What is shared:** TidTil stores the photo in your profile, i.e. on your device and in your private iCloud area, reduced in size and without location, camera details or time taken. Your partner receives a copy of it in the shared area for two people, at the latest with your next invitation or reply.
-- **Turning it off:** If you turn off “Show my profile photo”, TidTil deletes the shared copy. The photo in your own profile stays until you remove it.
+- **Choosing:** You can do this under “My family” or directly in an invitation. When you choose a photo for the first time, you share it with your partner. The app tells you this before you choose. The profile photo on your home screen is separate and is not shared here.
+- **What is shared:** TidTil stores the photo in your profile, i.e. on your device and in your private iCloud area, reduced in size and without location, camera details or time taken. Your partner receives a copy of it in the shared area for two people. If this area does not exist yet, the copy is shared with your first invitation. If iCloud was not available when you chose the photo, TidTil shares it when you next open the app.
+- **Turning it off:** If you turn off “Show my profile photo” under “My family”, TidTil deletes the shared copy. The photo in your own profile stays until you remove it.
 - **Deleting:** “Remove Photo” deletes the photo from your profile and the shared copy. The shared copy is also deleted when you choose a different partner.
 - **Without an internet connection**, the photo only disappears for your partner once both devices have synced with iCloud again. TidTil cannot delete screenshots your partner has taken.
 
@@ -350,7 +350,7 @@ Depending on the function used, technically necessary data may in particular be 
 
 - **Apple** for iCloud, CloudKit, CloudKit Sharing, push/system notifications, Siri/Shortcuts and StoreKit/App Store,
 - **family members you invite** for jointly shared calendar data,
-- **the person you choose as your partner** for invitations, messages, events and the photo you share in “Time for us”,
+- **the person you choose as your partner or whose date invitation you receive** for invitations, messages, events and the photo you share in “Time for us”,
 - **GitHub** for hosting this website,
 - **our email provider** for sending and receiving messages.
 

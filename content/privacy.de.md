@@ -152,9 +152,9 @@ Für die Date-Einladung („Zeit für uns“) legt TidTil eine **eigene CloudKit
 
 **Dein Foto (ab Version 2.8.6).** Du kannst deinem Partner bei „Zeit für uns“ ein Foto von dir zeigen. Das ist freiwillig. Ohne Foto steht dort dein Anfangsbuchstabe.
 
-- **Auswahl:** Wählst du zum ersten Mal ein Foto aus, gibst du es damit für deinen Partner frei. Darauf weist die App vor der Auswahl hin. Das Profilfoto auf deiner Startseite ist davon getrennt und wird hier nicht geteilt.
-- **Was geteilt wird:** TidTil speichert das Foto verkleinert und ohne Aufnahmeort, Kameradaten und Aufnahmezeit in deinem Profil, also auf dem Gerät und in deinem privaten iCloud-Bereich. Dein Partner bekommt eine Kopie davon im gemeinsamen Bereich für zwei Personen, spätestens mit eurer nächsten Einladung oder Antwort.
-- **Ausschalten:** Schaltest du „Mein Profilbild zeigen“ aus, löscht TidTil die geteilte Kopie. Das Foto in deinem eigenen Profil bleibt, bis du es entfernst.
+- **Auswahl:** Das geht unter „Meine Familie“ oder direkt in einer Einladung. Wählst du zum ersten Mal ein Foto aus, gibst du es damit für deinen Partner frei. Darauf weist die App vor der Auswahl hin. Das Profilfoto auf deiner Startseite ist davon getrennt und wird hier nicht geteilt.
+- **Was geteilt wird:** TidTil speichert das Foto verkleinert und ohne Aufnahmeort, Kameradaten und Aufnahmezeit in deinem Profil, also auf dem Gerät und in deinem privaten iCloud-Bereich. Dein Partner bekommt eine Kopie davon im gemeinsamen Bereich für zwei Personen. Gibt es diesen Bereich noch nicht, wird sie mit eurer ersten Einladung geteilt. War iCloud beim Auswählen nicht erreichbar, holt TidTil das nach, wenn du die App wieder öffnest.
+- **Ausschalten:** Schaltest du unter „Meine Familie“ den Schalter „Mein Profilbild zeigen“ aus, löscht TidTil die geteilte Kopie. Das Foto in deinem eigenen Profil bleibt, bis du es entfernst.
 - **Löschen:** Mit „Foto entfernen“ löscht TidTil das Foto aus deinem Profil und die geteilte Kopie. Auch wenn du einen anderen Partner auswählst, wird die geteilte Kopie gelöscht.
 - **Ohne Internetverbindung** verschwindet das Foto beim Partner erst, wenn sich beide Geräte wieder mit iCloud abgeglichen haben. Bildschirmfotos, die dein Partner gemacht hat, kann TidTil nicht löschen.
 
@@ -350,7 +350,7 @@ Technisch erforderliche Daten können – abhängig von der genutzten Funktion �
 
 - **Apple** für iCloud, CloudKit, CloudKit Sharing, Push-/Systembenachrichtigungen, Siri/Kurzbefehle und StoreKit/App Store,
 - **von dir eingeladene Familienmitglieder** für gemeinsam freigegebene Kalenderdaten,
-- **die Person, die du als Partner auswählst**, für Einladungen, Nachrichten, Termine und dein freigegebenes Foto bei „Zeit für uns“,
+- **die Person, die du als Partner auswählst oder deren Date-Einladung du erhältst**, für Einladungen, Nachrichten, Termine und dein freigegebenes Foto bei „Zeit für uns“,
 - **GitHub** für das Hosting dieser Website,
 - **unser E-Mail-Anbieter** für den Versand und Empfang von Nachrichten.
 
