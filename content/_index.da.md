@@ -99,16 +99,16 @@ stories:
   time: '19:30'
   screen: 4
 screens:
-- src: /start/bilder/tag.webp
+- src: /start/bilder/app-tag-da.webp
   title: Din dag på ét blik
   text: Se fælles og private aftaler sammen. En lille lås markerer de aftaler, som kun du kan se.
 - src: /start/bilder/app4.webp
   title: Invitér familien
   text: Send et invitationslink. Når de andre er med, kan de se de fælles aftaler på deres egne enheder.
-- src: /start/bilder/app2.webp
+- src: /start/bilder/app-termin-da.webp
   title: Tilføj en aftale
   text: Vælg tidspunkt, og hvem aftalen gælder. Hold den privat, eller del den med familien.
-- src: /start/bilder/app3.webp
+- src: /start/bilder/app-oma-termin-da.webp
   title: Påmind de rette
   text: Vælg, hvem aftalen gælder. Som standard får kun de valgte personer en påmindelse.
 - src: /start/bilder/app5.webp

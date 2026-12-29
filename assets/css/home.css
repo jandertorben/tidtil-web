@@ -19,6 +19,7 @@
 .storycopy .kicker{color:var(--ink);font-size:clamp(.85rem,1.15vw,.98rem);font-weight:650;letter-spacing:.085em;line-height:1.28}.storycopy .kicker .rule{flex-shrink:0}
 
 .screen-language{display:block;font:inherit;line-height:1.4}
+.screen-language[hidden],.zoom-language[hidden]{display:none}
 .zoom-language{font-size:.85rem;text-align:center;margin-top:8px}
 @media(max-width:650px){.stagefoot button{min-height:44px}.stagefoot{bottom:4px}.screens button{min-height:44px}.hero-download{align-items:flex-start}}
 
@@ -28,7 +29,7 @@
 .storycopy .hero-download{align-items:center;margin-top:30px}.storycopy .hero-download p{max-width:25em;text-wrap:balance}
 .heroapp-stage{background:var(--sage-light);padding:clamp(18px,2.1vw,32px)}
 .heroapp-crop{aspect-ratio:800/715;overflow:hidden;border-radius:22px;box-shadow:0 10px 28px #1F382D30}
-.heroapp-crop img{width:100%;height:auto;transform:translateY(-33.1%)}
+.heroapp-crop img{width:100%;height:auto;transform:translateY(-36.1%)}
 .heroapp figcaption{font:400 .94rem/1.4 Jost,system-ui,sans-serif;margin-top:12px;flex-wrap:wrap}.heroapp figcaption b{font-weight:500;color:var(--ink)}
 .familyday{background:var(--paper);border-top:1px solid var(--line);padding-block:clamp(36px,3.6vw,56px)}
 .story{display:grid;grid-template-columns:1.07fr 1fr;align-items:center;gap:clamp(36px,5vw,85px)}.story .photo{height:clamp(280px,27vw,430px)}.story .photo img{object-position:center 30%}

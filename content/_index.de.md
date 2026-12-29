@@ -104,7 +104,7 @@ stories:
   time: '19:30'
   screen: 4
 screens:
-- src: /start/bilder/tag.webp
+- src: /start/bilder/app-tag-de.webp
   title: Euer Tag im Blick
   text: TidTil zeigt dir private und gemeinsame Termine zusammen. Am kleinen Schloss erkennst du, was nur du sehen
     kannst.
@@ -112,11 +112,11 @@ screens:
   title: Familie einladen
   text: Schicke deiner Familie einen Einladungslink. Wer ihn annimmt, sieht eure gemeinsamen Termine auf dem eigenen
     Gerät.
-- src: /start/bilder/app2.webp
+- src: /start/bilder/app-termin-de.webp
   title: Termin eintragen
   text: Trage Uhrzeit, Ort und eine Notiz ein. Entscheide, ob der Termin privat bleibt oder für die Familie sichtbar
     ist.
-- src: /start/bilder/app3.webp
+- src: /start/bilder/app-oma-termin-de.webp
   title: An die Richtigen erinnern
   text: Lege fest, wen der Termin betrifft. Standardmäßig erinnert TidTil nur diese Personen.
 - src: /start/bilder/app5.webp
