@@ -65,7 +65,6 @@ ui:
   view: Se visningen i appen
   phone: TidTil på iPhone
   pad: TidTil på iPad
-  sample: Eksempel på tysk
 stories:
 - src: /start/bilder/schwimmen.webp
   title: Svømning
@@ -114,7 +113,7 @@ screens:
 - src: /start/bilder/app5.webp
   title: En aften sammen
   text: Du kan også se hele dagen i mørk tilstand. Tryk på hjertet for at finde tid til hinanden.
-- src: /start/bilder/ipad.webp
+- src: /start/bilder/app-ipad-da.webp
   title: Mere plads på iPad
   text: Se hele måneden til venstre og den valgte dag til højre. Find et tidspunkt, hvor I begge har fri.
 faq:

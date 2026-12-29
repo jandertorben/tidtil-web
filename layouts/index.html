@@ -47,10 +47,10 @@
     <div class="screens" role="group" aria-label="{{ $t.screenchoice }}">
       {{ range $i,$item := $t.views }}
         {{ $shot := index $.Params.screens (index (slice 0 2 3 5) $i) }}
-        <button type="button" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}" data-screen="{{ index (slice "day" "add" "oma" "ipad") $i }}" data-image="{{ $shot.src }}" data-alt="{{ $shot.title }}{{ if and (eq $i 3) (ne $lang "de") }} · {{ $ui.sample }}{{ end }}" data-note="{{ $item.note }}" data-label="{{ if eq $i 3 }}{{ $ui.pad }}{{ else }}{{ $ui.phone }}{{ end }}">{{ $item.name }}</button>
+        <button type="button" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}" data-screen="{{ index (slice "day" "add" "oma" "ipad") $i }}" data-image="{{ $shot.src }}" data-alt="{{ $shot.title }}" data-note="{{ $item.note }}" data-label="{{ if eq $i 3 }}{{ $ui.pad }}{{ else }}{{ $ui.phone }}{{ end }}">{{ $item.name }}</button>
       {{ end }}
     </div><p class="screen-note" aria-live="polite" id="screen-note">{{ (index $t.views 0).note }}</p></div>
-  <div class="stage"><div class="device"><img id="screen" src="{{ $day.src }}" width="1206" height="2622" loading="lazy" alt="{{ $day.title }}"></div><div class="stagefoot"><span><span id="device-label">{{ $ui.phone }}</span>{{ if ne $lang "de" }}<small class="screen-language" hidden>{{ $ui.sample }}</small>{{ end }}</span><button id="enlarge" aria-haspopup="dialog">{{ $t.zoom }}</button></div></div>
+  <div class="stage"><div class="device"><img id="screen" src="{{ $day.src }}" width="1206" height="2622" loading="lazy" alt="{{ $day.title }}"></div><div class="stagefoot"><span id="device-label">{{ $ui.phone }}</span><button id="enlarge" aria-haspopup="dialog">{{ $t.zoom }}</button></div></div>
 </div></section>
 <section class="together" id="zu-zweit" aria-labelledby="together-title"><div class="wrap evening">
   <figure><img src="/start/bilder/zweisamkeit.webp" width="830" height="1037" loading="lazy" alt="{{ $t.datealt }}" aria-describedby="pair-credit"><figcaption><a class="media-note" id="pair-credit" href="{{ $media }}">{{ $t.ai }}</a></figcaption></figure>
@@ -72,5 +72,5 @@
   <nav aria-label="{{ i18n "footer_social" }}">{{ range $name,$url := dict "Instagram" .Site.Params.instagramURL "Facebook" .Site.Params.facebookURL "Threads" .Site.Params.threadsURL "TikTok" .Site.Params.tiktokURL "Pinterest" .Site.Params.pinterestURL }}{{ with $url }}<a href="{{ . }}">{{ $name }}</a>{{ end }}{{ end }}</nav>
   <small lang="en">Apple, the Apple logo, iPhone, iPad and iCloud are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</small>
 </div></footer>
-<dialog id="viewer" aria-label="{{ $t.zoom }}"><button id="close" autofocus>{{ $ui.close }}</button><img id="large" alt="">{{ if ne $lang "de" }}<p class="zoom-language" hidden>{{ $ui.sample }}</p>{{ end }}</dialog>
+<dialog id="viewer" aria-label="{{ $t.zoom }}"><button id="close" autofocus>{{ $ui.close }}</button><img id="large" alt=""></dialog>
 </body></html>
