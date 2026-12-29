@@ -101,16 +101,16 @@ stories:
   time: '19:30'
   screen: 4
 screens:
-- src: /start/bilder/tag.webp
+- src: /start/bilder/app-tag-en.webp
   title: Your day at a glance
   text: See family and private events together. A small lock marks events only you can see.
 - src: /start/bilder/app4.webp
   title: Invite your family
   text: Send an invitation link. Once they join, family members can see shared events on their own devices.
-- src: /start/bilder/app2.webp
+- src: /start/bilder/app-termin-en.webp
   title: Add an event
   text: Choose a time and decide who it’s for. Keep it private or share it with your family.
-- src: /start/bilder/app3.webp
+- src: /start/bilder/app-oma-termin-en.webp
   title: Remind the right people
   text: Select who’s involved. By default, only those people get a reminder.
 - src: /start/bilder/app5.webp

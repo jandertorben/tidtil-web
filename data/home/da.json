@@ -39,12 +39,12 @@
   "question": "Flere spørgsmål?",
   "stories": [
     {
-      "name": "Hos bedstemor",
+      "name": "Hos mormor",
       "lead": "I dag er der",
-      "accent": "pasta hos bedstemor.",
+      "accent": "pasta hos mormor.",
       "copy": "I dag spiser vi først klokken halv et. Mor ændrer tidspunktet i TidTil. Far ser den nye tid på sin iPhone, mens han er ude.",
-      "caption": "I bedstemors køkken",
-      "alt": "Bedstemor og hendes barnebarn griner over spaghettien.",
+      "caption": "I mormors køkken",
+      "alt": "Mormor og hendes barnebarn griner over spaghettien.",
       "link": "Se aftalen i TidTil"
     },
     {
@@ -76,7 +76,7 @@
       "note": "Vælg tidspunkt og deltagere, når du opretter aftalen."
     },
     {
-      "name": "Hos bedstemor",
+      "name": "Hos mormor",
       "note": "Klokken halv et hver uge for Lea og Mats. I aftalen kan du også se, hvem der sidst ændrede den."
     },
     {
