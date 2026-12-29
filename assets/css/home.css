@@ -38,3 +38,9 @@
 @media(min-width:651px) and (max-width:1000px){.storycopy .kicker{font-size:.78rem;letter-spacing:.04em}.storycopy .kicker .rule{width:14px}}
 /* Reserve the longest story so the day bar stays under the finger. */
 @media(max-width:480px){.storytext{min-height:15.1rem}}
+
+/* Short film: poster first, the video itself only loads on request. */
+.film{padding-bottom:clamp(44px,5vw,80px)}.film-head,.film-stage{max-width:1080px;margin-inline:auto}.film-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;margin-bottom:22px}.film h2{font-size:clamp(2.4rem,3.9vw,3.7rem)}.film-head p{color:var(--mute);font-size:.94rem}
+.film-stage{position:relative;aspect-ratio:16/9;overflow:hidden;border:1px solid var(--line);border-radius:22px;background:var(--bg)}.film-stage.portrait{aspect-ratio:3/4}.film-play{display:block;height:100%}.film-play img,.film-stage video{display:block;width:100%;height:100%;object-fit:contain}
+.film-play:focus-visible{outline-offset:-6px;border-radius:22px}.film-button{position:absolute;left:6.4%;bottom:9%;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 24px 10px 20px;border-radius:4px;background:var(--ink);color:var(--paper);font-weight:500}.film-play:hover .film-button{background:var(--sage)}
+@media(max-width:650px){.film{padding-bottom:32px}.film h2 em{display:inline-block}.film-head{margin-bottom:14px}.film h2{font-size:clamp(2.1rem,9.6vw,3.2rem)}.film-stage:not(.landscape){aspect-ratio:3/4}.film-stage{border-radius:16px}.film-button{left:50%;bottom:2.6%;transform:translateX(-50%);white-space:nowrap}}

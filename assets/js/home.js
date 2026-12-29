@@ -45,6 +45,25 @@
     const view = views.find(button => button.dataset.screen === selected.dataset.view);
     if (view) showView(view);
   });
+  // Without JavaScript the link simply opens the film.
+  id('film-play').addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const link = event.currentTarget;
+    const portrait = matchMedia('(max-width:650px)').matches;
+    const film = document.createElement('video');
+    film.controls = true;
+    film.muted = true;
+    film.playsInline = true;
+    film.poster = link.querySelector('img').currentSrc;
+    film.src = portrait ? link.dataset.portrait : link.href;
+    film.setAttribute('aria-labelledby', 'film-title');
+    // Keep the shape of the chosen film when the phone is turned.
+    id('film-stage').classList.add(portrait ? 'portrait' : 'landscape');
+    link.replaceWith(film);
+    film.focus({ preventScroll: true });
+    film.play().catch(() => {});
+  });
   const viewer = id('viewer');
   id('enlarge').addEventListener('click', () => {
     id('large').src = id('screen').src;
