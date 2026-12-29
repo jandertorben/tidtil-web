@@ -53,7 +53,7 @@ def main():
         assert len(read(privacy)) > 1000, privacy
         asset_paths = set()
         for tag, a in tags:
-            for key in ["src", "data-image"] + (["href"] if tag == "link" and a.get("rel") in ("preload", "stylesheet", "icon", "apple-touch-icon") else []):
+            for key in ["src", "data-image", "data-portrait", "srcset"] + (["href"] if tag == "link" and a.get("rel") in ("preload", "stylesheet", "icon", "apple-touch-icon") else []):
                 if a.get(key):
                     url = urlsplit(urljoin(ORIGIN + home, a[key]))
                     assert url.hostname == "tidtil.app", url
