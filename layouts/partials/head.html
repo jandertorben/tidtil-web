@@ -2,7 +2,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond-semibold-latin.woff2" crossorigin>
-{{ if not .IsHome }}<link rel="preload" as="font" type="font/woff2" href="/fonts/jost-latin.woff2" crossorigin>{{ end }}
+{{ if .IsHome }}<link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond-semibold-italic-latin.woff2" crossorigin>{{ else }}<link rel="preload" as="font" type="font/woff2" href="/fonts/jost-latin.woff2" crossorigin>{{ end }}
 {{ $description := cond (ne .Description "") .Description (i18n "meta_description") }}
 {{ $pageTitle := cond .IsHome (printf "%s – %s" .Site.Title (i18n "tagline")) (printf "%s · %s" (cond (eq .Kind "404") (i18n "error_404_title") .Title) .Site.Title) }}
 {{ $shareTitle := $pageTitle }}
