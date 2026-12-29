@@ -66,7 +66,6 @@ ui:
   view: See the app screen
   phone: TidTil on iPhone
   pad: TidTil on iPad
-  sample: Sample screen in German
 stories:
 - src: /start/bilder/schwimmen.webp
   title: Swimming
@@ -116,7 +115,7 @@ screens:
 - src: /start/bilder/app5.webp
   title: An evening together
   text: You can see the full day in dark mode too. Tap the heart to make time for each other.
-- src: /start/bilder/ipad.webp
+- src: /start/bilder/app-ipad-en.webp
   title: More room on iPad
   text: See the whole month on the left and a single day on the right. Find a time when you’re both free.
 faq:

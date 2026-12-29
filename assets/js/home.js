@@ -38,8 +38,6 @@
     id('screen-note').textContent = item.note;
     id('screen').parentElement.classList.toggle('tablet', item.screen === 'ipad');
     id('device-label').textContent = item.label;
-    // Only the iPad view is still a German screenshot on the EN and DA pages.
-    document.querySelectorAll('.screen-language, .zoom-language').forEach(note => { note.hidden = item.screen !== 'ipad'; });
   }
   views.forEach(button => button.addEventListener('click', () => showView(button)));
   id('story-link').addEventListener('click', () => {

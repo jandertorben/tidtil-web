@@ -66,7 +66,6 @@ ui:
   view: In der App ansehen
   phone: TidTil auf dem iPhone
   pad: TidTil auf dem iPad
-  sample: Beispielansicht
 stories:
 - src: /start/bilder/schwimmen.webp
   title: Schwimmen
@@ -122,7 +121,7 @@ screens:
 - src: /start/bilder/app5.webp
   title: Der Abend gehört euch
   text: Auch in der dunklen Ansicht seht ihr den gesamten Tagesplan. Über das Herz gelangt ihr zu „Zeit für uns“.
-- src: /start/bilder/ipad.webp
+- src: /start/bilder/app-ipad-de.webp
   title: Mehr Platz auf dem iPad
   text: Links der ganze Monat, rechts der gewählte Tag. So seht ihr beim Planen, wann noch Zeit für euch ist.
 faq:
