@@ -18,16 +18,21 @@
   <a class="top-cta" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-header") }}">{{ $ui.get }}</a>
 </div></header>
 <main id="main">
-<section class="wrap hero" id="alltag" aria-labelledby="brand-promise"><div class="spread" id="video">
+<section class="wrap hero" aria-labelledby="brand-promise"><div class="spread" id="video">
   <div class="storycopy"><p class="kicker"><span class="rule"></span>{{ $ui.label }}</p>
-    <h1 id="brand-promise">{{ $t.brand }}</h1><p class="brand-benefit">{{ $t.benefit }}</p>
-    <div aria-live="polite" aria-atomic="true"><h2 id="title" class="story-head">{{ $hero.lead }}<br><em>{{ $hero.accent }}</em></h2><p class="intro" id="copy">{{ $hero.copy }}</p></div>
-    <div class="hero-download"><a class="appbadge" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-hero") }}"><img src="/img/badges/app-store-{{ $lang }}.svg" alt="{{ i18n "get_app" }}" width="135" height="45"></a><p>{{ $t.free }}<br>{{ $t.trial }}</p></div>
+    {{ $brand := split $t.brand ". " }}
+    <h1 id="brand-promise">{{ index $brand 0 }}. <br><em>{{ index $brand 1 }}</em></h1><p class="brand-benefit">{{ $t.benefit }}</p>
+    <div class="hero-download"><a class="appbadge" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-hero") }}"><img src="/img/badges/app-store-{{ $lang }}.svg" alt="{{ i18n "get_app" }}" width="135" height="45"></a><p>{{ $t.trial }}</p></div>
   </div>
-  <figure class="frame"><div class="photo">
-    <img id="scene" src="/start/bilder/oma.webp" width="830" height="1037" alt="{{ $hero.alt }}" aria-describedby="hero-credit" fetchpriority="high">
-    <a class="scene-proof" id="story-link" href="#einblicke"><span class="excerpt" id="excerpt" aria-hidden="true"><img src="/start/bilder/app3.webp" alt="" width="778" height="1690"></span>{{ if ne $lang "de" }}<span class="excerpt-language">{{ $ui.sample }}</span>{{ end }}<span class="proof-label" id="proof-label">{{ $hero.link }}</span></a>
-  </div><figcaption><span><span id="caption">{{ $hero.caption }}</span> · <a class="media-note" id="hero-credit" href="{{ $media }}">{{ $t.ai }}</a></span><time class="folio" id="folio" datetime="12:30">12:30</time></figcaption></figure>
+  <figure class="heroapp"><div class="heroapp-stage"><div class="heroapp-crop"><img src="{{ $day.src }}" width="800" height="1738" fetchpriority="high" alt="{{ $day.title }}{{ if ne $lang "de" }} · {{ $ui.sample }}{{ end }}"></div></div>
+    <figcaption><span><b>{{ $t.yourthursday }}</b>{{ if ne $lang "de" }} · {{ $ui.sample }}{{ end }}</span><span>{{ $t.free }}</span></figcaption></figure>
+</div></section>
+<section class="familyday" id="alltag" aria-labelledby="title"><div class="wrap">
+<div class="story">
+  <figure class="frame"><div class="photo"><img id="scene" src="/start/bilder/oma.webp" width="830" height="1037" alt="{{ $hero.alt }}" aria-describedby="hero-credit"></div>
+    <figcaption><span><span id="caption">{{ $hero.caption }}</span> · <a class="media-note" id="hero-credit" href="{{ $media }}">{{ $t.ai }}</a></span><time class="folio" id="folio" datetime="12:30">12:30</time></figcaption></figure>
+  <div class="storytext"><div aria-live="polite" aria-atomic="true"><h2 id="title" class="story-head">{{ $hero.lead }}<br><em>{{ $hero.accent }}</em></h2><p class="intro" id="copy">{{ $hero.copy }}</p></div>
+    <a class="editorlink" id="story-link" href="#einblicke"><span id="proof-label">{{ $hero.link }}</span></a></div>
 </div>
 <div class="daynav" id="today"><div class="daylabel"><span>{{ $t.day }}</span><b>{{ $t.thursday }}</b></div>
   <div class="moments" role="group" aria-label="{{ $t.scenechoice }}">
@@ -35,7 +40,8 @@
     {{ $src := index $.Params.stories (index (slice 2 3 5) $i) }}
     <button type="button" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}" data-story="{{ index (slice "bei-oma" "abholen" "zeit-zu-zweit") $i }}" data-lead="{{ $item.lead }}" data-accent="{{ $item.accent }}" data-copy="{{ $item.copy }}" data-caption="{{ $item.caption }}" data-alt="{{ $item.alt }}" data-image="{{ $src.src }}" data-link="{{ $item.link }}" data-time="{{ $src.time }}" data-view="{{ index (slice "oma" "add" "pair") $i }}"><span>{{ $src.time }}</span><b>{{ $item.name }}</b></button>
   {{ end }}
-  </div></div></section>
+  </div></div>
+</div></section>
 <section class="product" id="einblicke"><div class="wrap productgrid" id="features">
   <div class="productcopy"><p class="kicker"><span class="rule"></span>{{ $t.inside }}</p><h2>{{ $t.overview }}<br><em>{{ $t.yourday }}</em></h2><p class="bodycopy">{{ $t.overviewcopy }}</p>
     <div class="screens" role="group" aria-label="{{ $t.screenchoice }}">

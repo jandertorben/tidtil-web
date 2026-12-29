@@ -18,7 +18,6 @@
     id('scene').src = item.image;
     id('scene').alt = item.alt;
     id('proof-label').textContent = item.link;
-    id('excerpt').hidden = item.view !== 'oma';
     id('story-link').href = item.view === 'pair' ? '#zu-zweit' : '#einblicke';
   }
   function restoreStory() {
@@ -58,6 +57,10 @@
     const rect = viewer.getBoundingClientRect();
     if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) viewer.close();
   });
-  if (new URL(location.href).searchParams.has('moment')) restoreStory();
+  if (new URL(location.href).searchParams.has('moment')) {
+    restoreStory();
+    // The story sits below the introduction, so shared links go straight to it.
+    if (!location.hash) id('alltag').scrollIntoView({ behavior: 'instant' });
+  }
   window.addEventListener('popstate', restoreStory);
 })();
