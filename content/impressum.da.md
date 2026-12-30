@@ -30,7 +30,7 @@ sådant eksternt indhold.
 
 ## Billeder og kunstig intelligens {#media}
 
-Familiescenerne på forsiden er skabt med kunstig intelligens. Familierne er fiktive. Appbillederne er ægte skærmbilleder fra TidTil med eksempeldata, nogle gange vist som udsnit. Brugerfladen kan variere efter appversion, enhed og sprog.
+Familiescenerne i forhåndsvisninger og opslag om TidTil er skabt med kunstig intelligens. Familierne er fiktive. Appbillederne er ægte skærmbilleder fra TidTil med eksempeldata, nogle gange vist som udsnit. De to bevægelige dagskalendere på forsiden er forenklede tegninger og mærket som sådan. Brugerfladen kan variere efter appversion, enhed og sprog.
 
 ## Ophavsret
 

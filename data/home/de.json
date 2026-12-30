@@ -1,71 +1,20 @@
 {
-  "day": "Ein Familientag",
   "inside": "In der App",
   "free": "Dein privater Kalender bleibt kostenlos.",
   "trial": "14 Tage als Familie gratis testen. Keine automatische Abbuchung.",
-  "thursday": "Donnerstag",
-  "yourthursday": "Euer Donnerstag in TidTil",
-  "scenechoice": "Alltagsszene auswählen",
   "screenchoice": "App-Ansicht auswählen",
-  "ai": "KI-generiertes Bild",
   "sources": "Hinweise zu den Bildern",
   "overview": "Ein Blick genügt.",
   "yourday": "Alle im Bild.",
   "overviewcopy": "Familientermine und deine eigenen Verabredungen stehen zusammen in deiner Tagesansicht. Am Schloss erkennst du, was nur du sehen kannst.",
   "zoom": "Ansicht vergrößern",
-  "pair": "Zeit für uns",
-  "datehead": "„Donnerstag.",
-  "dateem": "Nur wir zwei?“",
-  "datecopy": "Du schlägst in TidTil einen Abend vor. Halb sieben ist zu früh? Dein Gegenüber kann eine andere Zeit vorschlagen. Die Einladung, eure Antwort und der gemeinsame Termin bleiben unter euch beiden.",
-  "datehint": "In der Tagesansicht findest du „Zeit für uns“ über das Herz oben rechts.",
-  "datealt": "Zwei Menschen sitzen bei Kerzenlicht am Tisch.",
-  "why": "Warum TidTil?",
-  "share": "Was privat ist,",
-  "decide": "bleibt privat.",
   "widget": "Das Training im Widget. Der Arzttermin bleibt privat.",
   "widgetcopy": "Auf dem Home-Bildschirm zeigt das Widget nur Familientermine. Deine privaten Termine siehst du in der App. Wenn du möchtest, schützt du sie zusätzlich mit der App-Sperre.",
-  "remind": "Nur die Richtigen erinnern.",
-  "remindcopy": "Du wählst beim Eintragen, wen ein Familientermin betrifft. Standardmäßig werden nur diese Personen erinnert.",
   "cloud": "Werbefrei. Ohne Werbetracking.",
   "cloudcopy": "Eure Kalenderdaten liegen auf euren Geräten und in Apples iCloud. Ein zusätzliches TidTil-Konto braucht ihr nicht. Keine Werbung und kein Werbetracking.",
-  "try": "TidTil ausprobieren",
-  "peryear": "im Jahr für",
-  "whole": "eure ganze Familie.",
-  "familycopy": "Ein Abo für die ganze Familie: Nur der Organisator braucht es. Alle Eingeladenen können gemeinsam Termine eintragen und ändern, ohne extra zu zahlen.",
-  "freehead": "14 Tage kostenlos testen",
-  "trialend": "14 Tage gemeinsam kostenlos testen. Der Test endet automatisch, ohne Abbuchung. Danach entscheidet ihr, ob ihr gemeinsam weiterplanen möchtet.",
   "pricefine": "Beide Preise gelten für die ganze Familie. Dein privater Kalender bleibt kostenlos. Preise im deutschen App Store.",
   "faq": "Gut zu wissen",
   "question": "Noch eine Frage?",
-  "stories": [
-    {
-      "name": "Bei Oma",
-      "lead": "Heute gibt’s",
-      "accent": "Pasta bei Oma.",
-      "copy": "Heute erst um halb eins. Mama ändert die Uhrzeit in TidTil. Papa sieht den neuen Termin unterwegs auf seinem iPhone.",
-      "caption": "Bei Oma in der Küche",
-      "alt": "Oma und ihre Enkelin lachen beim Spaghettiessen.",
-      "link": "Termin in TidTil ansehen"
-    },
-    {
-      "name": "Am Spielfeld",
-      "lead": "Wer holt",
-      "accent": "heute ab?",
-      "copy": "Die Fußballschuhe sind gepackt. Papa bringt sie zum Training, Mama holt sie ab. Die Adresse vom neuen Platz steht für beide im Termin.",
-      "caption": "Nach dem Training am Spielfeldrand",
-      "alt": "Ein Mädchen mit Fußball und sein Vater klatschen sich am Spielfeldrand ab.",
-      "link": "So tragt ihr einen Termin ein"
-    },
-    {
-      "name": "Zu zweit",
-      "lead": "Der Abend",
-      "accent": "gehört uns.",
-      "copy": "Die Kinder schlafen. Auf dem Tisch stehen noch zwei Gläser. Über „Zeit für uns“ haben sich die beiden schon am Montag zum Abendessen verabredet.",
-      "caption": "Ein Abend zu zweit",
-      "alt": "Ein Paar sitzt beim Kerzenschein am gedeckten Tisch.",
-      "link": "„Zeit für uns“ entdecken"
-    }
-  ],
   "views": [
     {
       "name": "Tagesansicht",
@@ -89,5 +38,63 @@
   "filmhead": "TidTil in",
   "filmem": "einer halben Minute.",
   "filmplay": "Film ansehen",
-  "filmnote": "26 Sekunden, ohne Ton"
+  "filmnote": "26 Sekunden, ohne Ton",
+  "nowlabel": "Donnerstag",
+  "daylabel": "Ein Donnerstag mit TidTil",
+  "mum": "Mama",
+  "dad": "Papa",
+  "dentist": "Zahnarzt",
+  "demo": "Vereinfachte Darstellung",
+  "demoalt": "Der Termin „Mittag mit Oma“ rutscht auf Mamas und Papas iPhone von 12:30 auf 13:00 Uhr.",
+  "scenes": [
+    {
+      "time": "09:41"
+    },
+    {
+      "time": "11:10",
+      "lead": "Heute gibt’s",
+      "accent": "Pasta bei Oma.",
+      "copy": "Aber erst um eins. Mama ändert die Uhrzeit in TidTil. Papa sieht den neuen Termin unterwegs auf seinem iPhone."
+    },
+    {
+      "time": "13:30",
+      "lead": "Nur die Richtigen",
+      "accent": "erinnern.",
+      "copy": "Du wählst beim Eintragen, wen ein Familientermin betrifft. Standardmäßig werden nur diese Personen erinnert."
+    },
+    {
+      "time": "17:50",
+      "lead": "„Donnerstag.",
+      "accent": "Nur wir zwei?“",
+      "copy": "Halb sieben ist zu früh? Dein Gegenüber kann eine andere Zeit vorschlagen. Einladung und Termin bleiben unter euch beiden."
+    },
+    {
+      "time": "21:40",
+      "lead": "Was privat ist,",
+      "accent": "bleibt privat.",
+      "copy": "Den Zahnarzt sieht nur Mama. Auf Papas iPhone taucht er nicht auf."
+    }
+  ],
+  "planhead": [
+    "Für dich kostenlos.",
+    "Für alle ein Abo."
+  ],
+  "solo": "Dein privater Kalender",
+  "solonote": "Dauerhaft.",
+  "sololist": [
+    "Eigene Termine planen",
+    "Kein zusätzliches TidTil-Konto",
+    "Keine Werbung, kein Werbetracking"
+  ],
+  "solocta": "Für mich starten",
+  "fam": "TidTil Family",
+  "famnote": "im Jahr für die ganze Familie. Oder {m} im Monat.",
+  "famlist": [
+    "Einer zahlt, alle planen gemeinsam",
+    "14 Tage gratis testen",
+    "Der Test endet von selbst, ohne Abbuchung"
+  ],
+  "famcta": "Als Familie testen",
+  "maker": "Gemacht von einem Vater aus Bremen.",
+  "makercopy": "Hinter TidTil steht kein Konzern, sondern Torben. Er entwickelt die App selbst. Wenn du schreibst, landet deine Nachricht bei ihm:"
 }

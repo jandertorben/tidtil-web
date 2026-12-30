@@ -47,7 +47,7 @@ def main():
         ids = {a["id"] for _, a in tags if "id" in a}
         hrefs = {a["href"] for t, a in tags if t == "a" and "href" in a}
         assert any(t == "html" and a.get("lang") == lang for t, a in tags), home
-        assert {"alltag", "testen", "zu-zweit", "hero-credit", "pair-credit"} <= ids, home
+        assert {"alltag", "bei-oma", "erinnern", "zu-zweit", "testen", "film", "einblicke", "faq"} <= ids, home
         assert {imprint, privacy, imprint + "#media"} <= hrefs, (home, hrefs)
         assert any(a.get("id") == "media" for _, a in Document(read(imprint)).tags), imprint
         assert len(read(privacy)) > 1000, privacy
@@ -74,7 +74,7 @@ def main():
                     asset_paths.add(urlsplit(urljoin(ORIGIN + path, font.strip('"\''))).path)
         sizes = [(p, len(read(p))) for p in sorted(asset_paths)]
         print(f"{home} ({lang}) OK: {len(read(home)):,} B HTML, {len(sizes)} assets checked; " +
-              f"hero {len(read('/start/bilder/oma.webp')):,} B", flush=True)
+              f"hero {len(read(f'/start/bilder/app-tag-{lang}.webp')):,} B", flush=True)
 
     for home, (lang, imprint, privacy) in LANGUAGES.items():
         check_home(home, lang, imprint, privacy)
