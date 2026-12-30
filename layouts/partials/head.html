@@ -2,7 +2,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond-semibold-latin.woff2" crossorigin>
-{{ if .IsHome }}<link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond-semibold-italic-latin.woff2" crossorigin>{{ else }}<link rel="preload" as="font" type="font/woff2" href="/fonts/jost-latin.woff2" crossorigin>{{ end }}
+{{ if or .IsHome (eq .Layout "landing") }}<link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond-semibold-italic-latin.woff2" crossorigin>{{ else }}<link rel="preload" as="font" type="font/woff2" href="/fonts/jost-latin.woff2" crossorigin>{{ end }}
 {{ $description := cond (ne .Description "") .Description (i18n "meta_description") }}
 {{ $pageTitle := cond .IsHome (printf "%s – %s" .Site.Title (i18n "tagline")) (printf "%s · %s" (cond (eq .Kind "404") (i18n "error_404_title") .Title) .Site.Title) }}
 {{ $shareTitle := $pageTitle }}
@@ -46,13 +46,7 @@
 <meta name="twitter:image" content="{{ $ogImage }}">
 <meta name="twitter:image:alt" content="{{ $ogImageAlt }}">
 
-{{ if .IsHome }}
 <meta name="theme-color" content="#F7F1E5">
-{{ else }}
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f5f1ea" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#211f1b" media="(prefers-color-scheme: dark)">
-{{ end }}
 {{ with .Site.Params.appStoreID }}
 <meta name="apple-itunes-app" content="app-id={{ . }}">
 {{ end }}
@@ -133,7 +127,7 @@
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
 {{ else }}
-{{ $css := resources.Get "css/main.css" | resources.Minify | resources.Fingerprint }}
+{{ $css := slice (resources.Get "css/home.css") (resources.Get "css/main.css") | resources.Concat "css/pages.css" | resources.Minify | resources.Fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 
 {{ end }}

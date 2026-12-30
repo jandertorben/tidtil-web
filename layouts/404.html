@@ -1,12 +1,11 @@
 {{ define "main" }}
 <section class="wrap error-page">
-  <header class="doc-head">
+  <header class="doc-head"><div class="doc-head-in">
     <div class="doc-head-copy">
-      <a class="doc-home" href="{{ .Site.Home.RelPermalink }}">TidTil</a>
       <h1 class="doc-title">{{ i18n "error_404_title" }}</h1>
       <p class="doc-lead">{{ i18n "error_404_text" }}</p>
       <p><a class="btn" href="{{ .Site.Home.RelPermalink }}">{{ i18n "error_404_cta" }}</a></p>
     </div>
-  </header>
+  </div></header>
 </section>
 {{ end }}

@@ -1,32 +1,6 @@
-{{- $home := .Site.Home.RelPermalink -}}
-{{- $privacy := .Site.GetPage "privacy" -}}
-{{- $support := .Site.GetPage "support" -}}
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="{{ $home }}">{{ partial "app-icon.html" 32 }}TidTil</a>
-
-    <nav class="site-nav" id="site-nav" aria-label="{{ i18n "nav_label" }}">
-      <a href="{{ $home }}#features">{{ i18n "nav_features" }}</a>
-      <a href="{{ $home }}#pricing">{{ i18n "nav_pricing" }}</a>
-      <a href="{{ $privacy.RelPermalink }}"{{ if eq .RelPermalink $privacy.RelPermalink }} aria-current="page"{{ end }}>{{ i18n "nav_privacy" }}</a>
-      <a href="{{ $support.RelPermalink }}"{{ if eq .RelPermalink $support.RelPermalink }} aria-current="page"{{ end }}>{{ i18n "nav_support" }}</a>
-    </nav>
-
-    {{- /* Jede Sprache verlinkt auf dieselbe Seite; fehlt eine Übersetzung, auf deren Startseite. */}}
-    <nav class="lang-switch" id="lang-switch" aria-label="{{ i18n "lang_label" }}">
-      {{- $page := . }}
-      {{- range hugo.Sites }}
-        {{- $lang := .Language.Lang }}
-        {{- $href := .Home.RelPermalink }}
-        {{- range $page.AllTranslations }}{{ if eq .Language.Lang $lang }}{{ $href = .RelPermalink }}{{ end }}{{ end }}
-        <a href="{{ $href }}" hreflang="{{ $lang }}" lang="{{ $lang }}" title="{{ .Language.Label }}"{{ if eq $lang $page.Site.Language.Lang }} aria-current="true"{{ end }}>{{ $lang | upper }}</a>
-      {{- end }}
-    </nav>
-
-    {{- /* Kein Badge im Kopf: Apple empfiehlt ein Badge pro Layout, die Seiten haben eigene. */}}
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav lang-switch">
-      <span class="nav-toggle-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">{{ i18n "nav_menu" }}</span>
-    </button>
-  </div>
-</header>
+{{- /* Kopfzeile für Startseite und Unterseiten. */ -}}
+{{- $lang := .Site.Language.Lang -}}{{- $t := index hugo.Data.home $lang -}}{{- $ui := .Site.Home.Params.ui -}}<header id="top"{{ if and (not .IsHome) (ne .Layout "landing") }} class="light"{{ end }}><div class="wrap bar">
+  <a class="brand" href="{{ if .IsHome }}#start{{ else }}{{ .Site.Home.RelPermalink }}{{ end }}"><img src="/start/bilder/icon.svg" width="38" height="38" alt="">TidTil</a>
+  <nav aria-label="{{ i18n "nav_label" }}"><a href="{{ if not .IsHome }}{{ .Site.Home.RelPermalink }}{{ end }}#einblicke">{{ $t.inside }}</a><a href="{{ if not .IsHome }}{{ .Site.Home.RelPermalink }}{{ end }}#testen">{{ $ui.prices }}</a></nav>
+  <a class="top-cta" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-header") }}">{{ $ui.get }}</a>
+</div></header>
