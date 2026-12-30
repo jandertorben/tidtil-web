@@ -53,6 +53,7 @@ def main():
         assert len(read(privacy)) > 1000, privacy
         asset_paths = set()
         for tag, a in tags:
+            a = {**a, "srcset": a.get("srcset", "").split(" ")[0]}
             for key in ["src", "data-image", "data-portrait", "srcset"] + (["href"] if tag == "link" and a.get("rel") in ("preload", "stylesheet", "icon", "apple-touch-icon") else []):
                 if a.get(key):
                     url = urlsplit(urljoin(ORIGIN + home, a[key]))

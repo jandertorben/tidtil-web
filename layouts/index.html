@@ -74,7 +74,9 @@
     </div><p class="screen-note" aria-live="polite" id="screen-note">{{ (index $t.views 0).note }}</p></div>
   <div class="stage"><div class="device"><img id="screen" src="{{ $day.src }}" width="1206" height="2622" loading="lazy" alt="{{ $day.title }}"></div><div class="stagefoot"><span id="device-label">{{ $ui.phone }}</span><button id="enlarge" aria-haspopup="dialog">{{ $t.zoom }}</button></div></div>
 </div></section>
-<section class="wrap maker" id="warum" aria-labelledby="maker-title"><div><h2 id="maker-title">{{ $t.maker }}</h2><p class="bodycopy">{{ $t.makercopy }} <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p></div>
+<section class="wrap maker" id="warum" aria-labelledby="maker-title">
+  <figure><img src="/img/torben.webp" srcset="/img/torben@2x.webp 2x" width="480" height="600" loading="lazy" alt="{{ $t.makeralt }}"><figcaption>{{ $t.makername }}</figcaption></figure>
+  <div><h2 id="maker-title">{{ $t.maker }}</h2><p class="bodycopy">{{ $t.makercopy }} <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p></div>
   <dl>{{ range slice "widget" "cloud" }}<div><dt>{{ index $t . }}</dt><dd>{{ index $t (printf "%scopy" .) }}</dd></div>{{ end }}</dl>
 </section>
 <section class="wrap faq" id="faq"><div><h2>{{ $t.question }}</h2></div><div class="answers">{{ range .Params.faq }}<details><summary>{{ .q }}</summary><p>{{ .a }}</p></details>{{ end }}</div></section>
