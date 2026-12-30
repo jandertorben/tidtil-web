@@ -1,0 +1,11 @@
+{{- /* Vereinfachter Tageskalender für die Scroll-Szenen. Dict: page, t, private.
+     --t ist die Uhrzeit in Stunden, --d die Dauer; die Maße stehen in home.css. */ -}}
+{{- $s := .page.Params.stories -}}
+{{- $dot := cond (eq .page.Site.Language.Lang "da") "." ":" -}}
+<div class="cal-head"><strong>{{ .t.nowlabel }}</strong></div><div class="cal">
+{{- range seq 7 22 }}<div class="hour" style="--t:{{ . }}"><i>{{ printf "%02d" . }}{{ $dot }}00</i></div>{{ end -}}
+{{- $ev := slice (dict "t" 7.5 "d" 1 "n" (index $s 0).title "h" "07:30 – 08:30") (dict "t" 9 "d" 1 "n" (index $s 1).title "h" "09:00 – 10:00") -}}
+{{- if .private }}{{ $ev = $ev | append (dict "t" 10 "d" 1 "n" .t.dentist "h" "10:00 – 11:00" "c" "locked") }}{{ end -}}
+{{- $ev = $ev | append (dict "t" 12.5 "d" 1.5 "n" (index $s 2).title "h" "12:30 – 14:00" "h2" "13:00 – 14:30" "c" "lunch") (dict "t" 15.5 "d" 1 "n" (index $s 3).title "h" "15:30 – 16:30") (dict "t" 17 "d" 1 "n" (index $s 4).title "h" "17:00 – 18:00") -}}
+{{- range $ev }}<div class="event {{ .c }}" style="--t:{{ .t }};--d:{{ .d }}"><strong>{{ .n }}</strong><span{{ with .h2 }} data-after="{{ replace . ":" $dot }}"{{ end }}>{{ replace .h ":" $dot }}</span>{{ if eq .c "locked" }}<svg width="13" height="15" viewBox="0 0 13 15"><rect y="6" width="13" height="9" rx="2"/><path d="M3 7V4.5a3.5 3.5 0 0 1 7 0V7" fill="none" stroke="currentColor" stroke-width="2"/></svg>{{ end }}</div>{{ end -}}
+<div class="now"></div></div>

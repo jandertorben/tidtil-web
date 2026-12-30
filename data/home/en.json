@@ -1,71 +1,20 @@
 {
-  "day": "A family day",
   "inside": "Inside the app",
   "free": "Your personal calendar stays free.",
   "trial": "Try it free as a family for 14 days. No automatic charge.",
-  "thursday": "Thursday",
-  "yourthursday": "Your Thursday in TidTil",
-  "scenechoice": "Choose a family moment",
   "screenchoice": "Choose an app view",
-  "ai": "AI-generated image",
   "sources": "About the images",
   "overview": "One glance.",
   "yourday": "Everyone in the loop.",
   "overviewcopy": "Family plans and your own appointments sit together in your day view. A little lock marks the things only you can see.",
   "zoom": "Enlarge the view",
-  "pair": "Time for us",
-  "datehead": "“Thursday.",
-  "dateem": "Just us two?”",
-  "datecopy": "Suggest an evening in TidTil. Is half past six too early? Your partner can suggest another time. The invitation, your reply and the date stay between the two of you.",
-  "datehint": "Tap the heart at the top right of the day view to find time for the two of you.",
-  "datealt": "A couple sit at a candlelit table.",
-  "why": "Why TidTil?",
-  "share": "What’s private",
-  "decide": "stays private.",
   "widget": "Practice in the widget. Your appointment stays private.",
   "widgetcopy": "The Home Screen widget shows family events. Your personal appointments stay in the app, where you can turn on the app lock for extra privacy.",
-  "remind": "Remind only the right people.",
-  "remindcopy": "Choose who a family event involves as you add it. By default, only those people receive a reminder.",
   "cloud": "Ad-free. No ad tracking.",
   "cloudcopy": "Your calendar data is stored on your devices and in Apple’s iCloud. You don’t need a separate TidTil account. No ads or ad tracking.",
-  "try": "Try TidTil",
-  "peryear": "a year for",
-  "whole": "your whole family.",
-  "familycopy": "One subscription for your whole family: only the organiser needs it. Invited family members can add and edit shared events at no extra cost.",
-  "freehead": "Try it free for 14 days",
-  "trialend": "Try the shared calendar free for 14 days. The trial ends automatically, with no charge. Then you decide whether to keep planning together.",
   "pricefine": "Both prices cover the whole family. Your personal calendar stays free. German App Store prices; local prices may vary.",
   "faq": "Good to know",
   "question": "Any questions?",
-  "stories": [
-    {
-      "name": "At Grandma’s",
-      "lead": "Today it’s",
-      "accent": "pasta at Grandma’s.",
-      "copy": "Lunch is at half past twelve today. Mum changes the time in TidTil. Dad sees the new time on his iPhone while he’s out.",
-      "caption": "In Grandma’s kitchen",
-      "alt": "Grandma and her granddaughter laugh over spaghetti.",
-      "link": "See the event in TidTil"
-    },
-    {
-      "name": "By the pitch",
-      "lead": "Who’s doing",
-      "accent": "pickup today?",
-      "copy": "Her football boots are packed. Dad drops her off and Mum picks her up. Both can find the address of the new pitch in the event.",
-      "caption": "On the touchline after practice",
-      "alt": "A girl holding a football high-fives her dad by the pitch.",
-      "link": "See how to add an event"
-    },
-    {
-      "name": "Just us",
-      "lead": "An evening",
-      "accent": "just for us.",
-      "copy": "The kids are asleep. Two glasses are still on the table. They arranged dinner together on Monday using Time for us.",
-      "caption": "An evening for two",
-      "alt": "A couple sit at a candlelit table set for dinner.",
-      "link": "Explore Time for us"
-    }
-  ],
   "views": [
     {
       "name": "Day view",
@@ -89,5 +38,63 @@
   "filmhead": "TidTil in",
   "filmem": "half a minute.",
   "filmplay": "Watch the film",
-  "filmnote": "26 seconds, no sound"
+  "filmnote": "26 seconds, no sound",
+  "nowlabel": "Thursday",
+  "daylabel": "A Thursday with TidTil",
+  "mum": "Mum",
+  "dad": "Dad",
+  "dentist": "Dentist",
+  "demo": "Simplified view",
+  "demoalt": "On Mum’s and Dad’s iPhones, “Lunch with Grandma” moves from 12:30 to 13:00.",
+  "scenes": [
+    {
+      "time": "09:41"
+    },
+    {
+      "time": "11:10",
+      "lead": "Today it’s",
+      "accent": "pasta at Grandma’s.",
+      "copy": "But not until one. Mum changes the time in TidTil. Dad sees it on his iPhone while he’s out."
+    },
+    {
+      "time": "13:30",
+      "lead": "Remind only",
+      "accent": "the right people.",
+      "copy": "Choose who a family event involves as you add it. By default, only those people receive a reminder."
+    },
+    {
+      "time": "17:50",
+      "lead": "“Thursday.",
+      "accent": "Just us two?”",
+      "copy": "Is half past six too early? Your partner can suggest another time. The invitation and the date stay between the two of you."
+    },
+    {
+      "time": "21:40",
+      "lead": "What’s private",
+      "accent": "stays private.",
+      "copy": "Only Mum can see the dentist appointment. It never appears on Dad’s iPhone."
+    }
+  ],
+  "planhead": [
+    "Free for you.",
+    "One subscription for everyone."
+  ],
+  "solo": "Your personal calendar",
+  "solonote": "For good.",
+  "sololist": [
+    "Plan your own appointments",
+    "No separate TidTil account",
+    "No ads, no ad tracking"
+  ],
+  "solocta": "Start on my own",
+  "fam": "TidTil Family",
+  "famnote": "a year for the whole family. Or {m} a month.",
+  "famlist": [
+    "One person pays, everyone plans together",
+    "Try it free for 14 days",
+    "The trial ends by itself, with no charge"
+  ],
+  "famcta": "Try it as a family",
+  "maker": "Made by a dad in Bremen.",
+  "makercopy": "There’s no big company behind TidTil, just Torben. He builds the app himself. When you write, your message goes to him:"
 }

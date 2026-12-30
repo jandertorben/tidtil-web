@@ -1,71 +1,20 @@
 {
-  "day": "En familiedag",
   "inside": "I appen",
   "free": "Din private kalender er fortsat gratis.",
   "trial": "Prøv den gratis med familien i 14 dage. Ingen automatisk betaling.",
-  "thursday": "Torsdag",
-  "yourthursday": "Jeres torsdag i TidTil",
-  "scenechoice": "Vælg en familiescene",
   "screenchoice": "Vælg en appvisning",
-  "ai": "AI-genereret billede",
   "sources": "Om billederne",
   "overview": "Ét blik.",
   "yourday": "Alle er ajour.",
   "overviewcopy": "Familiens planer og dine egne aftaler står sammen i dagsvisningen. Den lille lås viser, hvad kun du kan se.",
   "zoom": "Forstør visningen",
-  "pair": "Tid til os",
-  "datehead": "“Torsdag.",
-  "dateem": "Bare os to?”",
-  "datecopy": "Foreslå en aften i TidTil. Er halv syv for tidligt? Din partner kan foreslå et andet tidspunkt. Invitationen, svaret og aftalen bliver mellem jer to.",
-  "datehint": "Tryk på hjertet øverst til højre i dagsvisningen for at finde tid til jer to.",
-  "datealt": "Et par sidder ved et bord i stearinlysets skær.",
-  "why": "Hvorfor TidTil?",
-  "share": "Det private",
-  "decide": "forbliver privat.",
   "widget": "Træningen i widgetten. Lægetiden er privat.",
   "widgetcopy": "Widgetten på hjemmeskærmen viser kun familieaftaler. Dine private aftaler ser du i appen, som du også kan låse.",
-  "remind": "Påmind kun de rette.",
-  "remindcopy": "Når du opretter en familieaftale, vælger du, hvem den vedrører. Som standard får kun de personer en påmindelse.",
   "cloud": "Reklamefri. Uden reklamesporing.",
   "cloudcopy": "Jeres kalenderdata ligger på jeres enheder og i Apples iCloud. I behøver ingen særskilt TidTil-konto. Ingen reklamer eller reklamesporing.",
-  "try": "Prøv TidTil",
-  "peryear": "om året for",
-  "whole": "hele familien.",
-  "familycopy": "Ét abonnement til hele familien: Kun den, der opretter familien, skal have det. De inviterede kan oprette og ændre fælles aftaler uden at betale ekstra.",
-  "freehead": "Prøv gratis i 14 dage",
-  "trialend": "Prøv den fælles kalender gratis i 14 dage. Prøveperioden slutter automatisk, uden betaling. Derefter bestemmer I, om I vil fortsætte med at planlægge sammen.",
   "pricefine": "Begge priser gælder for hele familien. Din private kalender er fortsat gratis. Priser fra den danske App Store.",
   "faq": "Godt at vide",
   "question": "Flere spørgsmål?",
-  "stories": [
-    {
-      "name": "Hos mormor",
-      "lead": "I dag er der",
-      "accent": "pasta hos mormor.",
-      "copy": "I dag spiser vi først klokken halv et. Mor ændrer tidspunktet i TidTil. Far ser den nye tid på sin iPhone, mens han er ude.",
-      "caption": "I mormors køkken",
-      "alt": "Mormor og hendes barnebarn griner over spaghettien.",
-      "link": "Se aftalen i TidTil"
-    },
-    {
-      "name": "Ved banen",
-      "lead": "Hvem henter",
-      "accent": "i dag?",
-      "copy": "Fodboldstøvlerne er pakket. Far kører hende til træning, og mor henter hende. Begge kan finde den nye banes adresse i aftalen.",
-      "caption": "Ved sidelinjen efter træning",
-      "alt": "En pige med en fodbold giver sin far en highfive ved banen.",
-      "link": "Sådan tilføjer I en aftale"
-    },
-    {
-      "name": "Bare os",
-      "lead": "En aften",
-      "accent": "bare for os.",
-      "copy": "Børnene sover. Der står to glas på bordet. Allerede mandag aftalte de at spise sammen via Tid til os.",
-      "caption": "En aften for to",
-      "alt": "Et par sidder ved det dækkede bord i stearinlysets skær.",
-      "link": "Se Tid til os"
-    }
-  ],
   "views": [
     {
       "name": "Dagsvisning",
@@ -89,5 +38,63 @@
   "filmhead": "TidTil på",
   "filmem": "et halvt minut.",
   "filmplay": "Se filmen",
-  "filmnote": "26 sekunder, uden lyd"
+  "filmnote": "26 sekunder, uden lyd",
+  "nowlabel": "Torsdag",
+  "daylabel": "En torsdag med TidTil",
+  "mum": "Mor",
+  "dad": "Far",
+  "dentist": "Tandlæge",
+  "demo": "Forenklet visning",
+  "demoalt": "Aftalen „Frokost hos mormor“ flytter sig fra 12.30 til 13.00 på mors og fars iPhone.",
+  "scenes": [
+    {
+      "time": "09.41"
+    },
+    {
+      "time": "11.10",
+      "lead": "I dag er der",
+      "accent": "pasta hos mormor.",
+      "copy": "Men først klokken et. Mor ændrer tidspunktet i TidTil. Far ser den nye tid på sin iPhone, mens han er ude."
+    },
+    {
+      "time": "13.30",
+      "lead": "Påmind kun",
+      "accent": "de rette.",
+      "copy": "Når du opretter en familieaftale, vælger du, hvem den vedrører. Som standard får kun de personer en påmindelse."
+    },
+    {
+      "time": "17.50",
+      "lead": "“Torsdag.",
+      "accent": "Bare os to?”",
+      "copy": "Er halv syv for tidligt? Din partner kan foreslå et andet tidspunkt. Invitationen og aftalen bliver mellem jer to."
+    },
+    {
+      "time": "21.40",
+      "lead": "Det private",
+      "accent": "forbliver privat.",
+      "copy": "Kun mor kan se tandlægetiden. Den vises ikke på fars iPhone."
+    }
+  ],
+  "planhead": [
+    "Gratis for dig.",
+    "Ét abonnement til alle."
+  ],
+  "solo": "Din private kalender",
+  "solonote": "Altid.",
+  "sololist": [
+    "Planlæg dine egne aftaler",
+    "Ingen særskilt TidTil-konto",
+    "Ingen reklamer eller reklamesporing"
+  ],
+  "solocta": "Start for mig selv",
+  "fam": "TidTil Family",
+  "famnote": "om året for hele familien. Eller {m} om måneden.",
+  "famlist": [
+    "Én betaler, alle planlægger sammen",
+    "Prøv gratis i 14 dage",
+    "Prøveperioden slutter af sig selv, uden betaling"
+  ],
+  "famcta": "Prøv som familie",
+  "maker": "Lavet af en far fra Bremen.",
+  "makercopy": "Bag TidTil står ikke en stor virksomhed, men Torben. Han udvikler selv appen. Når du skriver, lander din besked hos ham:"
 }

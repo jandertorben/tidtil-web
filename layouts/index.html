@@ -8,25 +8,54 @@
 {{ $month := partial "money.html" (dict "amount" $price.amount_month "lang" $lang "currency" $price.currency) }}
 {{ $year := partial "money.html" (dict "amount" $price.amount_year "lang" $lang "currency" $price.currency) }}
 {{ $media := printf "%s#media" (.Site.GetPage "impressum").RelPermalink }}
-{{ $hero := index $t.stories 0 }}
 {{ $day := index .Params.screens 0 }}
 <body id="start">
 <a class="skip" href="#main">{{ i18n "skip_link" }}</a>
-<header><div class="wrap bar">
+<header id="top"><div class="wrap bar">
   <a class="brand" href="#start"><img src="/start/bilder/icon.svg" width="38" height="38" alt="">TidTil</a>
-  <nav aria-label="{{ i18n "nav_label" }}"><a href="#alltag">{{ $t.day }}</a><a href="#einblicke">{{ $t.inside }}</a><a href="#testen">{{ $ui.prices }}</a></nav>
+  <nav aria-label="{{ i18n "nav_label" }}"><a href="#einblicke">{{ $t.inside }}</a><a href="#testen">{{ $ui.prices }}</a></nav>
   <a class="top-cta" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-header") }}">{{ $ui.get }}</a>
 </div></header>
 <main id="main">
-<section class="wrap hero" aria-labelledby="brand-promise"><div class="spread" id="video">
-  <div class="storycopy"><p class="kicker"><span class="rule"></span>{{ $ui.label }}</p>
-    {{ $brand := split $t.brand ". " }}
-    <h1 id="brand-promise">{{ index $brand 0 }}. <br><em>{{ index $brand 1 }}</em></h1><p class="brand-benefit">{{ $t.benefit }}</p>
-    <div class="hero-download"><a class="appbadge" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-hero") }}"><img src="/img/badges/app-store-{{ $lang }}.svg" alt="{{ i18n "get_app" }}" width="135" height="45"></a><p>{{ $t.trial }}</p></div>
+<section class="day" id="alltag" aria-label="{{ $t.daylabel }}">
+{{/* Sprungziele für Links und ?moment=: feste Stellen auf der Scrollstrecke, siehe assets/js/home.js */}}
+<i class="stop" id="bei-oma" style="--q:1.62"></i><i class="stop" id="erinnern" style="--q:2.62"></i><i class="stop" id="zu-zweit" style="--q:3.62"></i>
+<div class="stage-day" id="stage">
+  {{ range seq 5 }}<div class="sky sky{{ . }}"></div>{{ end }}
+  <svg id="orbs" aria-hidden="true"><defs><clipPath id="orb-clip"><circle id="orb-a2"/></clipPath></defs><g id="stars">{{ range seq 46 }}<circle cx="{{ mod (mul . 377) 1000 | mul 0.1 }}%" cy="{{ mod (mul . 173) 520 | mul 0.1 }}%" r="{{ if mod . 5 }}1{{ else }}1.8{{ end }}"/>{{ end }}</g><circle id="orb-a"/><circle id="orb-b"/><circle id="orb-mix" clip-path="url(#orb-clip)"/></svg>
+  {{ partial "home-land.html" . }}
+  <div class="wrap day-in">
+    <div class="scenes">
+    {{ range $i, $s := $t.scenes }}
+      <article class="scene"><p class="clock"><span>{{ $t.nowlabel }}</span> <time>{{ $s.time }}</time></p>
+      {{ if eq $i 0 }}{{ $brand := split $t.brand ". " }}
+        <h1>{{ index $brand 0 }}. <em>{{ index $brand 1 }}</em></h1><p>{{ $t.benefit }}</p>
+        <div class="hero-download"><a class="appbadge" href="{{ partial "appstore-url.html" (dict "page" $ "ct" "web-hero") }}"><img src="/img/badges/app-store-{{ $lang }}.svg" alt="{{ i18n "get_app" }}" width="135" height="45"></a><small>{{ $t.free }} {{ $t.trial }}</small></div>
+      {{ else }}<h2>{{ $s.lead }} <em>{{ $s.accent }}</em></h2><p>{{ $s.copy }}</p>{{ end }}
+      </article>
+    {{ end }}
+    </div>
+    <div class="phones">
+      <div class="phone" id="phone-mum" aria-hidden="true"><b>{{ $t.mum }}</b><div class="glass">{{ partial "home-cal.html" (dict "page" . "t" $t "private" true) }}</div></div>
+      <div class="phone" id="phone-dad"><b aria-hidden="true">{{ $t.dad }}</b><div class="glass">
+        <div class="layer" id="demo" role="img" aria-label="{{ $t.demoalt }}">{{ partial "home-cal.html" (dict "page" . "t" $t "private" false) }}</div>
+        <img class="layer" id="shot-day" src="{{ $day.src }}" width="1206" height="2622" fetchpriority="high" alt="{{ $day.title }}">
+        {{ $add := index .Params.screens 2 }}<img class="layer" id="shot-who" src="{{ $add.src }}" width="1206" height="2622" loading="lazy" alt="{{ $add.title }}">
+        <div class="layer" id="shot-us"><img src="/img/2.7.3/phone-zeit-{{ $lang }}@2x.webp" width="458" height="936" loading="lazy" alt="{{ (index .Params.stories 5).title }}"></div>
+      </div></div>
+    </div>
+    <span class="demo-note" id="demo-note">{{ $t.demo }}</span>
   </div>
-  <figure class="heroapp"><div class="heroapp-stage"><div class="heroapp-crop"><img src="{{ $day.src }}" width="1206" height="2622" fetchpriority="high" alt="{{ $day.title }}"></div></div>
-    <figcaption><span><b>{{ $t.yourthursday }}</b></span><span>{{ $t.free }}</span></figcaption></figure>
+</div>
+</section>
+<section class="offer" id="testen"><div class="wrap" id="pricing">
+  <h2>{{ index $t.planhead 0 }}<br>{{ index $t.planhead 1 }}</h2>
+  <div class="plans">
+    <div class="plan solo"><h3>{{ $t.solo }}</h3><strong class="amount">{{ if eq $lang "en" }}€0{{ else if eq $lang "da" }}0 kr.{{ else }}0 €{{ end }}</strong><p>{{ $t.solonote }}</p><ul>{{ range $t.sololist }}<li>{{ . }}</li>{{ end }}</ul><a class="store" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-closing-free") }}">{{ $t.solocta }}</a></div>
+    <div class="plan family"><h3>{{ $t.fam }}</h3><strong class="amount">{{ $year }}</strong><p>{{ replace $t.famnote "{m}" $month }}</p><ul>{{ range $t.famlist }}<li>{{ . }}</li>{{ end }}</ul><a class="store" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-closing") }}">{{ $t.famcta }}</a></div>
+  </div><p class="fine">{{ $t.pricefine }}</p>
 </div></section>
+<div class="morning">
 {{ $film := printf "/start/film/tidtil-film-%s" $lang }}
 <section class="wrap film" id="film" aria-labelledby="film-title">
   <div class="film-head"><h2 id="film-title">{{ $t.filmhead }} <em>{{ $t.filmem }}</em></h2><p>{{ $t.filmnote }}</p></div>
@@ -34,23 +63,9 @@
     <picture><source media="(max-width:650px)" srcset="{{ $film }}-hoch.webp" width="1080" height="1440"><img src="{{ $film }}.webp" width="1920" height="1080" loading="lazy" alt=""></picture>
     <span class="film-button"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>{{ $t.filmplay }}</span></a></div>
 </section>
-<section class="familyday" id="alltag" aria-labelledby="title"><div class="wrap">
-<div class="story">
-  <figure class="frame"><div class="photo"><img id="scene" src="/start/bilder/oma.webp" width="830" height="1037" alt="{{ $hero.alt }}" aria-describedby="hero-credit"></div>
-    <figcaption><span><span id="caption">{{ $hero.caption }}</span> · <a class="media-note" id="hero-credit" href="{{ $media }}">{{ $t.ai }}</a></span><time class="folio" id="folio" datetime="12:30">12:30</time></figcaption></figure>
-  <div class="storytext"><div aria-live="polite" aria-atomic="true"><h2 id="title" class="story-head">{{ $hero.lead }}<br><em>{{ $hero.accent }}</em></h2><p class="intro" id="copy">{{ $hero.copy }}</p></div>
-    <a class="editorlink" id="story-link" href="#einblicke"><span id="proof-label">{{ $hero.link }}</span></a></div>
 </div>
-<div class="daynav" id="today"><div class="daylabel"><span>{{ $t.day }}</span><b>{{ $t.thursday }}</b></div>
-  <div class="moments" role="group" aria-label="{{ $t.scenechoice }}">
-  {{ range $i, $item := $t.stories }}
-    {{ $src := index $.Params.stories (index (slice 2 3 5) $i) }}
-    <button type="button" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}" data-story="{{ index (slice "bei-oma" "abholen" "zeit-zu-zweit") $i }}" data-lead="{{ $item.lead }}" data-accent="{{ $item.accent }}" data-copy="{{ $item.copy }}" data-caption="{{ $item.caption }}" data-alt="{{ $item.alt }}" data-image="{{ $src.src }}" data-link="{{ $item.link }}" data-time="{{ $src.time }}" data-view="{{ index (slice "oma" "add" "pair") $i }}"><span>{{ $src.time }}</span><b>{{ $item.name }}</b></button>
-  {{ end }}
-  </div></div>
-</div></section>
 <section class="product" id="einblicke"><div class="wrap productgrid" id="features">
-  <div class="productcopy"><p class="kicker"><span class="rule"></span>{{ $t.inside }}</p><h2>{{ $t.overview }}<br><em>{{ $t.yourday }}</em></h2><p class="bodycopy">{{ $t.overviewcopy }}</p>
+  <div class="productcopy"><h2>{{ $t.overview }}<br><em>{{ $t.yourday }}</em></h2><p class="bodycopy">{{ $t.overviewcopy }}</p>
     <div class="screens" role="group" aria-label="{{ $t.screenchoice }}">
       {{ range $i,$item := $t.views }}
         {{ $shot := index $.Params.screens (index (slice 0 2 3 5) $i) }}
@@ -59,17 +74,10 @@
     </div><p class="screen-note" aria-live="polite" id="screen-note">{{ (index $t.views 0).note }}</p></div>
   <div class="stage"><div class="device"><img id="screen" src="{{ $day.src }}" width="1206" height="2622" loading="lazy" alt="{{ $day.title }}"></div><div class="stagefoot"><span id="device-label">{{ $ui.phone }}</span><button id="enlarge" aria-haspopup="dialog">{{ $t.zoom }}</button></div></div>
 </div></section>
-<section class="together" id="zu-zweit" aria-labelledby="together-title"><div class="wrap evening">
-  <figure><img src="/start/bilder/zweisamkeit.webp" width="830" height="1037" loading="lazy" alt="{{ $t.datealt }}" aria-describedby="pair-credit"><figcaption><a class="media-note" id="pair-credit" href="{{ $media }}">{{ $t.ai }}</a></figcaption></figure>
-  <div><p class="kicker"><span class="rule"></span>{{ $t.pair }}</p><h2 id="together-title">{{ $t.datehead }}<br><em>{{ $t.dateem }}</em></h2><p class="bodycopy">{{ $t.datecopy }}</p><p class="aside-note">{{ $t.datehint }}</p></div>
-</div></section>
-<section class="wrap promises" id="warum" aria-labelledby="why-title"><div><p class="kicker"><span class="rule"></span>{{ $t.why }}</p><h2 id="why-title">{{ $t.share }}<br><em>{{ $t.decide }}</em></h2></div>
-  <dl>{{ range slice "widget" "remind" "cloud" }}<div><dt>{{ index $t . }}</dt><dd>{{ index $t (printf "%scopy" .) }}</dd></div>{{ end }}</dl>
+<section class="wrap maker" id="warum" aria-labelledby="maker-title"><div><h2 id="maker-title">{{ $t.maker }}</h2><p class="bodycopy">{{ $t.makercopy }} <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p></div>
+  <dl>{{ range slice "widget" "cloud" }}<div><dt>{{ index $t . }}</dt><dd>{{ index $t (printf "%scopy" .) }}</dd></div>{{ end }}</dl>
 </section>
-<section class="offer" id="testen"><div class="wrap offergrid" id="pricing"><div><p class="kicker"><span class="rule"></span>{{ $t.try }}</p><h2>{{ $year }} {{ $t.peryear }}<br><em>{{ $t.whole }}</em></h2><p>{{ $t.familycopy }}</p><a class="store" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-closing") }}">{{ i18n "get_app" }}</a></div>
-  <div class="pricebox"><h3>{{ $t.freehead }}</h3><p>{{ $t.trialend }}</p><div class="pricerow"><span>{{ $ui.monthly }}</span><strong>{{ $month }}</strong></div><div class="pricerow"><span>{{ $ui.yearly }}</span><strong>{{ $year }}</strong></div><p>{{ $t.pricefine }}</p></div>
-</div></section>
-<section class="wrap faq" id="faq"><div><p class="kicker"><span class="rule"></span>{{ $t.faq }}</p><h2>{{ $t.question }}</h2></div><div class="answers">{{ range .Params.faq }}<details><summary>{{ .q }}</summary><p>{{ .a }}</p></details>{{ end }}</div></section>
+<section class="wrap faq" id="faq"><div><h2>{{ $t.question }}</h2></div><div class="answers">{{ range .Params.faq }}<details><summary>{{ .q }}</summary><p>{{ .a }}</p></details>{{ end }}</div></section>
 </main>
 <footer><div class="wrap foot"><a class="brand" href="#start"><img src="/start/bilder/icon.svg" width="32" height="32" alt="">TidTil</a><div>
   <a href="{{ (.Site.GetPage "impressum").RelPermalink }}">{{ i18n "nav_impressum" }}</a><a href="{{ (.Site.GetPage "privacy").RelPermalink }}">{{ i18n "nav_privacy" }}</a><a href="{{ $media }}">{{ $t.sources }}</a><a href="{{ (.Site.GetPage "support").RelPermalink }}">{{ i18n "nav_support" }}</a><a href="mailto:{{ .Site.Params.email }}">{{ i18n "nav_contact" }}</a>

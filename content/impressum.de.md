@@ -28,7 +28,7 @@ jeweilige Anbieter verantwortlich.
 
 ## Bilder und KI-Hinweise {#media}
 
-Die Familienszenen auf der Startseite wurden mit künstlicher Intelligenz erstellt. Die dargestellten Familien sind erfunden. Die App-Bilder zeigen echte Bildschirmaufnahmen von TidTil mit Beispieldaten, teilweise als Ausschnitt. Die Oberfläche kann je nach App-Version, Gerät und Sprache abweichen.
+Die Familienszenen in Vorschaubildern und Beiträgen zu TidTil wurden mit künstlicher Intelligenz erstellt. Die dargestellten Familien sind erfunden. Die App-Bilder zeigen echte Bildschirmaufnahmen von TidTil mit Beispieldaten, teilweise als Ausschnitt. Die beiden bewegten Tageskalender auf der Startseite sind vereinfacht nachgezeichnet und dort gekennzeichnet. Die Oberfläche kann je nach App-Version, Gerät und Sprache abweichen.
 
 ## Urheberrecht
 

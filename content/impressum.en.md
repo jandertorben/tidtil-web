@@ -30,7 +30,7 @@ responsible for such external content.
 
 ## Images and AI disclosures {#media}
 
-The family scenes on the homepage were created using artificial intelligence. The families are fictional. The app images are real TidTil screenshots with sample data, sometimes shown as a crop. The interface may vary by app version, device and language.
+The family scenes in preview images and posts about TidTil were created using artificial intelligence. The families are fictional. The app images are real TidTil screenshots with sample data, sometimes shown as a crop. The two animated day calendars on the homepage are simplified drawings and labelled as such. The interface may vary by app version, device and language.
 
 ## Copyright
 
