@@ -37,7 +37,7 @@
         <div class="layer" id="demo" role="img" aria-label="{{ $t.demoalt }}">{{ partial "home-cal.html" (dict "page" . "t" $t "private" false) }}</div>
         <img class="layer" id="shot-day" src="{{ $day.src }}" width="1206" height="2622" fetchpriority="high" alt="{{ $day.title }}">
         {{ $add := index .Params.screens 2 }}<img class="layer" id="shot-who" src="{{ $add.src }}" width="1206" height="2622" loading="lazy" alt="{{ $add.title }}">
-        <div class="layer" id="shot-us"><img src="/img/2.7.3/phone-zeit-{{ $lang }}@2x.webp" width="458" height="936" loading="lazy" alt="{{ (index .Params.stories 5).title }}"></div>
+        <img class="layer" id="shot-us" src="/start/bilder/app-einladung-{{ $lang }}.webp" width="1206" height="2622" loading="lazy" alt="{{ $t.inviteAlt }}">
       </div></div>
     </div>
     <span class="demo-note" id="demo-note">{{ $t.demo }}</span>
