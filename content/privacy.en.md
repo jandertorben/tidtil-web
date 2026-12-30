@@ -1,7 +1,7 @@
 ---
 title: "Privacy"
 slug: "privacy"
-updated: "21 December 2026"
+updated: "30 December 2026"
 description: "Privacy at TidTil – transparent information about the app and website."
 ---
 
@@ -306,7 +306,7 @@ The font files are used under their respective **SIL Open Font License (OFL)**. 
 
 At present, we use **no proprietary web analytics, Google Analytics, advertising cookies or advertising trackers** on the website.
 
-On pages with the “Appearance” setting your browser stores your explicit choice of “Light” or “Dark” locally (`localStorage`, key `tt-theme`). These pages read the preference on later visits. It is not sent to anyone. Selecting “Automatic” or clearing site data removes it. The homepage does not access it. Storage and access are necessary for the setting you request (section 25(2) no. 2 of the German TDDDG).
+The website does not store any settings in your browser. Until December 2026, subpages had an “Appearance” setting where you could choose “Light” or “Dark”. If you used it, your browser may still hold an entry for it (`localStorage`, key `tt-theme`). The website no longer reads it and does not send it to anyone. You can remove it by clearing the site data in your browser.
 
 ### 2.4 Contact by email
 

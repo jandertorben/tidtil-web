@@ -1,7 +1,7 @@
 ---
 title: "Datenschutz"
 slug: "datenschutz"
-updated: "21. Dezember 2026"
+updated: "30. Dezember 2026"
 description: "Datenschutz bei TidTil: lokale Speicherung, iCloud/CloudKit, TidTil Familie, Käufe, Feedback und Website transparent erklärt."
 ---
 
@@ -306,7 +306,7 @@ Die Schriftdateien werden unter der jeweiligen **SIL Open Font License (OFL)** v
 
 Nach dem derzeitigen Stand der Website verwenden wir **keine eigene Webanalyse, kein Google Analytics, keine Werbe-Cookies und keine Werbetracker**.
 
-Auf Unterseiten mit der Auswahl „Darstellung“ speichert dein Browser deine ausdrückliche Wahl „Hell“ oder „Dunkel“ im lokalen Speicher (`localStorage`, Schlüssel `tt-theme`). Die Unterseiten lesen diese Einstellung bei weiteren Besuchen. Sie wird nicht übermittelt. „Automatisch“ oder das Löschen der Websitedaten entfernt den Eintrag. Die Startseite greift darauf nicht zu. Die Speicherung und der Zugriff sind für die gewünschte Funktion erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).
+Die Website speichert keine Einstellungen in deinem Browser. Bis Dezember 2026 konntest du auf Unterseiten unter „Darstellung“ zwischen „Hell“ und „Dunkel“ wählen. Hast du das genutzt, kann in deinem Browser noch ein Eintrag dazu liegen (`localStorage`, Schlüssel `tt-theme`). Die Website liest ihn nicht mehr und übermittelt ihn nicht. Du entfernst ihn, indem du die Websitedaten in deinem Browser löschst.
 
 ### 2.4 Kontaktaufnahme per E-Mail
 

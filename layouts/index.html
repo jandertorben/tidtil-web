@@ -11,11 +11,7 @@
 {{ $day := index .Params.screens 0 }}
 <body id="start">
 <a class="skip" href="#main">{{ i18n "skip_link" }}</a>
-<header id="top"><div class="wrap bar">
-  <a class="brand" href="#start"><img src="/start/bilder/icon.svg" width="38" height="38" alt="">TidTil</a>
-  <nav aria-label="{{ i18n "nav_label" }}"><a href="#einblicke">{{ $t.inside }}</a><a href="#testen">{{ $ui.prices }}</a></nav>
-  <a class="top-cta" href="{{ partial "appstore-url.html" (dict "page" . "ct" "web-header") }}">{{ $ui.get }}</a>
-</div></header>
+{{ partial "header.html" . }}
 <main id="main">
 <section class="day" id="alltag" aria-label="{{ $t.daylabel }}">
 {{/* Sprungziele für Links und ?moment=: feste Stellen auf der Scrollstrecke, siehe assets/js/home.js */}}
@@ -81,13 +77,6 @@
 </section>
 <section class="wrap faq" id="faq"><div><h2>{{ $t.question }}</h2></div><div class="answers">{{ range .Params.faq }}<details><summary>{{ .q }}</summary><p>{{ .a }}</p></details>{{ end }}</div></section>
 </main>
-<footer><div class="wrap foot"><a class="brand" href="#start"><img src="/start/bilder/icon.svg" width="32" height="32" alt="">TidTil</a><div>
-  <a href="{{ (.Site.GetPage "impressum").RelPermalink }}">{{ i18n "nav_impressum" }}</a><a href="{{ (.Site.GetPage "privacy").RelPermalink }}">{{ i18n "nav_privacy" }}</a><a href="{{ $media }}">{{ $t.sources }}</a><a href="{{ (.Site.GetPage "support").RelPermalink }}">{{ i18n "nav_support" }}</a><a href="mailto:{{ .Site.Params.email }}">{{ i18n "nav_contact" }}</a>
-</div></div><div class="wrap foot-extra">
-  <nav aria-label="{{ i18n "nav_family_calendar" }}">{{ range $page,$key := dict "familienkalender-iphone" "nav_family_calendar" "familienkalender-ohne-werbung" "nav_no_ads" "familienkalender-kinder-ohne-handy" "nav_kids" "alternativen" "nav_alternatives" }}{{ with $.Site.GetPage $page }}<a href="{{ .RelPermalink }}">{{ i18n $key }}</a>{{ end }}{{ end }}</nav>
-  <nav aria-label="{{ i18n "lang_label" }}">{{ range .AllTranslations }}<a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}"{{ if eq .Language.Lang $lang }} aria-current="page"{{ end }}>{{ .Language.Label }}</a>{{ end }}</nav>
-  <nav aria-label="{{ i18n "footer_social" }}">{{ range $name,$url := dict "Instagram" .Site.Params.instagramURL "Facebook" .Site.Params.facebookURL "Threads" .Site.Params.threadsURL "TikTok" .Site.Params.tiktokURL "Pinterest" .Site.Params.pinterestURL }}{{ with $url }}<a href="{{ . }}">{{ $name }}</a>{{ end }}{{ end }}</nav>
-  <small lang="en">Apple, the Apple logo, iPhone, iPad and iCloud are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</small>
-</div></footer>
+{{ partial "footer.html" . }}
 <dialog id="viewer" aria-label="{{ $t.zoom }}"><button id="close" autofocus>{{ $ui.close }}</button><img id="large" alt=""></dialog>
 </body></html>

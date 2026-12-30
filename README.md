@@ -19,7 +19,7 @@ Dann im Browser `http://localhost:1313/` öffnen.
 
 - `content/` – Inhalte je Sprache (`*.de.md`, `*.en.md`, `*.da.md`)
 - `layouts/` – eigenes, schlankes Theme (kein externes Theme)
-- `assets/css/main.css` – Design im TidTil-Look (hell & dunkel)
+- `assets/css/home.css` – Startseite und gemeinsame Grundlage, `assets/css/main.css` – Ergänzungen für die Unterseiten
 - `i18n/` – Oberflächen-Texte je Sprache
 - `hugo.toml` – Konfiguration
 

@@ -1,7 +1,7 @@
 ---
 title: "Privatliv"
 slug: "privatliv"
-updated: "21. december 2026"
+updated: "30. december 2026"
 description: "Privatliv hos TidTil – transparent information om appen og hjemmesiden."
 ---
 
@@ -306,7 +306,7 @@ Skriftfilerne anvendes under den respektive **SIL Open Font License (OFL)**. Lic
 
 Vi bruger på nuværende tidspunkt **ingen egen webanalyse, Google Analytics, reklamecookies eller reklametrackere** på hjemmesiden.
 
-På undersider med valget „Udseende“ gemmer browseren dit aktive valg af „Lyst“ eller „Mørkt“ lokalt (`localStorage`, nøglen `tt-theme`). Undersiderne læser indstillingen ved senere besøg. Den videregives ikke. Vælg „Automatisk“ eller slet webstedsdata for at fjerne indstillingen. Forsiden læser den ikke. Lagring og adgang er nødvendige for den ønskede funktion (§ 25, stk. 2, nr. 2 i den tyske TDDDG).
+Hjemmesiden gemmer ingen indstillinger i din browser. Indtil december 2026 kunne du på undersiderne vælge „Lyst“ eller „Mørkt“ under „Udseende“. Har du brugt det, kan der stadig ligge en post om det i din browser (`localStorage`, nøglen `tt-theme`). Hjemmesiden læser den ikke længere og videregiver den ikke. Du fjerner den ved at slette webstedsdata i din browser.
 
 ### 2.4 Kontakt via e-mail
 

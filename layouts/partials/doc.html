@@ -13,11 +13,14 @@
   {{- end -}}
 {{- end -}}
 
-<div class="wrap">
-  <header class="doc-head">
+{{- $landing := eq .Layout "landing" -}}
+<header class="doc-head{{ if $landing }} doc-sky{{ end }}">
+  {{- if $landing }}{{ partial "home-land.html" . }}{{ end }}
+  <div class="wrap doc-head-in">
     <div class="doc-head-copy">
-      <a class="doc-home" href="{{ .Site.Home.RelPermalink }}">TidTil</a>
-      <h1 class="doc-title">{{ .Title }}</h1>
+      {{- /* „Thema – Zusatz“: der Zusatz steht wie auf der Startseite kursiv in einer eigenen Zeile. */}}
+      {{- $part := split .Title " – " }}
+      <h1 class="doc-title">{{ index $part 0 }}{{ if eq (len $part) 2 }}<span class="vh"> – </span><em>{{ index $part 1 }}</em>{{ else if gt (len $part) 2 }} – {{ delimit (after 1 $part) " – " }}{{ end }}</h1>
       {{- with .Params.hero_lead | default .Description }}
       <p class="doc-lead">{{ . }}</p>
       {{- end }}
@@ -26,13 +29,15 @@
       {{- end }}
     </div>
     {{- with .Params.hero_image }}
-    <figure class="photo doc-photo">
+    <figure class="doc-photo">
       {{- $src2 := replace . ".webp" "@2x.webp" -}}
       <img src="{{ . | relURL }}"{{ if fileExists (printf "static/%s" $src2) }} srcset="{{ . | relURL }} 1x, {{ $src2 | relURL }} 2x"{{ end }} alt="{{ $.Params.hero_alt }}" width="{{ $.Params.hero_width | default 1536 }}" height="{{ $.Params.hero_height | default 1024 }}" loading="eager" fetchpriority="high">
     </figure>
     {{- end }}
-  </header>
+  </div>
+</header>
 
+<div class="wrap">
   <div class="doc-body">
     {{- with $toc }}
     <nav class="toc" aria-labelledby="toc-label">
