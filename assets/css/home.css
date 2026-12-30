@@ -4,7 +4,7 @@
 
 :root{--bg:#F7F1E5;--paper:#FBF8F1;--ink:#20382E;--mute:#48594C;--line:#BAC8B7;--sage:#355B43;--sage-light:#DDE6D7;--night:#1B3A35;--dawn:#F3CFAE;--ochre:#D9A751;--serif:Cormorant,Georgia,serif;--pad:clamp(20px,5.4vw,86px);--day-ink:#20382E}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
+html{--bar:72px;scroll-behavior:smooth;scroll-padding-top:var(--bar)}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.55 Jost,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 :is(a,button,summary):focus-visible{outline:3px solid #9D502F;outline-offset:4px}
@@ -29,7 +29,7 @@ b,strong{font-weight:600}
 /* Ein Donnerstag: die Bühne bleibt stehen, das Scrollen dreht die Zeit weiter. */
 .day{position:relative;height:640vh;background:var(--night)}
 .stop{position:absolute;left:0;width:0;height:0;scroll-margin-top:0;top:calc((100% - 100vh)*var(--q)/4.76)}
-html:has(.day){scroll-padding-top:72px}.stop{scroll-margin-top:-72px}
+.stop{scroll-margin-top:calc(var(--bar)*-1)}
 .stage-day{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;color:var(--day-ink)}
 .sky{position:absolute;inset:0;opacity:0}
 .sky1{opacity:1;background:linear-gradient(var(--dawn),#FBEEDA 68%)}
@@ -101,7 +101,8 @@ h2{font-size:clamp(2.7rem,5vw,4.7rem);line-height:1}h2 em{color:var(--sage)}.sce
 .device{width:clamp(170px,15.5vw,223px);border:4px solid #302F2B;border-radius:clamp(25px,2.4vw,36px);background:var(--ink);overflow:hidden;box-shadow:6px 12px 21px #302F2B21}.device img{width:100%;height:auto}
 .device.tablet{width:min(72%,310px);border-radius:15px}.device.tablet img{aspect-ratio:2064/2700}
 .stagefoot{position:absolute;bottom:6px;left:18px;right:18px;display:flex;justify-content:space-between;align-items:center;font-size:.9rem}.stagefoot button{min-height:44px;text-decoration:underline;text-underline-offset:4px}
-.maker{align-items:start}.maker dl{margin:0}.maker dl div{border-top:1px solid var(--line);padding:22px 0}.maker dt{font:600 clamp(1.6rem,2.2vw,2.1rem)/1.1 var(--serif);letter-spacing:-.03em}.maker dd{margin:10px 0 0;color:var(--mute);max-width:54ch}
+.maker{grid-template-columns:minmax(0,400px) 1fr}.maker figure img{width:100%;height:auto;border-radius:22px}.maker figcaption{margin-top:10px;font-size:.95rem;color:var(--mute)}.maker figcaption a{text-decoration:underline;text-underline-offset:3px}
+.maker dl{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(30px,6vw,100px);margin:0}.maker dl div{border-top:1px solid var(--line);padding:22px 0}.maker dt{font:600 clamp(1.6rem,2.2vw,2.1rem)/1.1 var(--serif);letter-spacing:-.03em}.maker dd{margin:10px 0 0;color:var(--mute);max-width:54ch}
 .film,.faq{scroll-margin-top:32px}
 .faq{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,8vw,130px);padding-bottom:clamp(60px,8vw,124px)}
 details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
@@ -109,7 +110,7 @@ summary{list-style:none;cursor:pointer;display:flex;justify-content:space-betwee
 footer{border-top:1px solid var(--line);padding:28px 0}.foot{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}.foot .brand{font-size:2rem}
 .foot div,.foot-extra nav{display:flex;flex-wrap:wrap;gap:8px 18px}.foot-extra{display:grid;gap:10px;margin-top:20px;color:var(--mute);font-size:.9rem}.foot-extra small{font-size:.8rem}.foot a,.foot-extra a{padding-block:3px}
 dialog{max-width:100vw;max-height:100dvh;border:0;background:var(--paper);padding:10px 16px 16px}dialog::backdrop{background:#1F382DD9}dialog img{max-width:100%;max-height:80vh;max-height:80dvh;width:auto;margin:auto;object-fit:contain}dialog button{display:block;margin:0 0 6px auto;text-decoration:underline;min-height:44px}
-@media(max-width:760px){.bar{height:62px;gap:14px}.brand{font-size:1.9rem}.brand img{width:31px;height:31px}.bar nav{gap:0}.bar nav a:first-child{display:none}.top-cta{padding:8px 14px;font-size:.98rem}
+@media(max-width:760px){html{--bar:62px}.maker dl{grid-template-columns:minmax(0,1fr)}.bar{height:62px;gap:14px}.brand{font-size:1.9rem}.brand img{width:31px;height:31px}.bar nav{gap:0}.bar nav a:first-child{display:none}.top-cta{padding:8px 14px;font-size:.98rem}
 .plans,.productgrid,.maker,.faq{grid-template-columns:minmax(0,1fr)}.productgrid,.maker{gap:30px}.device{width:180px}.screen-note{min-height:0}.foot{flex-direction:column;align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#top{transition:none}}
 
