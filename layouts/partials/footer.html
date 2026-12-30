@@ -1,5 +1,12 @@
 {{- /* Fußzeile für Startseite und Unterseiten. */ -}}
-{{- $lang := .Site.Language.Lang -}}{{- $t := index hugo.Data.home $lang -}}{{- $ui := .Site.Home.Params.ui -}}<footer><div class="wrap foot"><a class="brand" href="{{ if .IsHome }}#start{{ else }}{{ .Site.Home.RelPermalink }}{{ end }}"><img src="/start/bilder/icon.svg" width="32" height="32" alt="">TidTil</a><div>
+{{- $lang := .Site.Language.Lang -}}{{- $t := index hugo.Data.home $lang -}}{{- $ui := .Site.Home.Params.ui -}}<footer><div class="dusk" aria-hidden="true"><svg viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice">
+  <circle class="sun" cx="1010" cy="170" r="92"/>
+  <path class="h1" d="M-60 190C160 90 330 120 520 175S900 70 1130 120s280 60 400 20V400H-60Z"/>
+  <path class="h2" d="M-60 270C120 190 300 180 520 240s420 60 620 0 300-50 400-10V400H-60Z"/>
+  <g transform="translate(395 12)"><path fill="#241f1c" d="M322 156v-44h14v54Z"/><path fill="#8A4231" d="M236 262V178l58-46 58 46v84Z"/><path fill="#653024" d="M294 132l58 46v84h-26V170Z"/><path fill="#241f1c" d="M224 184l70-57 70 57-8 8-62-50-62 50Z"/><path fill="#FFD98A" d="M256 184h24v26h-24zM300 184h24v26h-24zM256 224h24v22h-24z"/><path fill="#241f1c" d="M302 262v-40h22v40Z"/></g>
+  <path class="tr" d="M575 282q-34-20-22-62 8-42 24-62 18 22 26 62 10 44-22 62ZM797 274q-22-12-16-42 6-28 17-44 13 16 18 44 6 30-14 42ZM90 292q-26-16-18-48 6-34 19-52 15 18 21 52 7 34-17 48ZM1290 262q-34-20-22-62 8-42 24-62 18 22 26 62 10 44-22 62Z"/>
+  <path class="h3" d="M-60 330C200 230 420 270 700 320s560 20 800-50V430H-60Z"/>
+</svg></div><div class="wrap foot"><a class="brand" href="{{ if .IsHome }}#start{{ else }}{{ .Site.Home.RelPermalink }}{{ end }}"><img src="/start/bilder/icon.svg" width="32" height="32" alt="">TidTil</a><div>
   <a href="{{ (.Site.GetPage "impressum").RelPermalink }}">{{ i18n "nav_impressum" }}</a><a href="{{ (.Site.GetPage "privacy").RelPermalink }}">{{ i18n "nav_privacy" }}</a><a href="{{ printf "%s#media" (.Site.GetPage "impressum").RelPermalink }}">{{ $t.sources }}</a><a href="{{ (.Site.GetPage "support").RelPermalink }}">{{ i18n "nav_support" }}</a><a href="mailto:{{ .Site.Params.email }}">{{ i18n "nav_contact" }}</a>
 </div></div><div class="wrap foot-extra">
   <nav aria-label="{{ i18n "nav_family_calendar" }}">{{ range $page,$key := dict "familienkalender-iphone" "nav_family_calendar" "familienkalender-ohne-werbung" "nav_no_ads" "familienkalender-kinder-ohne-handy" "nav_kids" "alternativen" "nav_alternatives" }}{{ with $.Site.GetPage $page }}<a href="{{ .RelPermalink }}">{{ i18n $key }}</a>{{ end }}{{ end }}</nav>
