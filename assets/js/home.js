@@ -145,8 +145,8 @@
       if (!el) return;
       const s = n === i ? 1 - ease(k, 0, .7) : n === j ? ease(k, .3, 1) : 0;
       el.style.opacity = s; el.style.visibility = s ? 'visible' : 'hidden';
-      // Im Hochformat fährt die Aufnahme zur entscheidenden Stelle.
-      const seen = (innerHeight - phoneTop) / scale - 9, room = tallView && n ? Math.max(0, 613 - seen) : 0;
+      // Im Hochformat fährt die Aufnahme zur entscheidenden Stelle, bei der Einladung bis unter die Antwortleiste.
+      const seen = (innerHeight - phoneTop) / scale - 9, room = tallView && n ? Math.max(0, (n === 3 ? 583 : 613) - seen) : 0;
       el.style.transform = `translateY(${-room * (n === i ? ease(l, .1, .5) : n > i ? 0 : 1)}px)`;
     });
 

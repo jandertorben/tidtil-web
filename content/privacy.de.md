@@ -26,6 +26,7 @@ Ein Datenschutzbeauftragter ist derzeit nicht benannt, da nach der aktuellen Unt
 - Es gibt **keine Drittanbieter-SDKs**.
 - Für den **Kalenderimport** liest TidTil nur mit deiner Erlaubnis den Apple Kalender auf deinem Gerät. Übernommen werden nur **Titel, Beginn und Ende** der Termine, die du auswählst, ab Version 2.8 auch **Ort und Notizen**. Nichts davon wird an uns übermittelt.
 - Erinnerungen und Hinweise auf neue Familientermine werden als **lokale iOS-Mitteilungen** erzeugt.
+- **„Zeit für uns“** ist nur für dich und deinen Partner sichtbar. Ein Foto von dir ist dort **freiwillig** und lässt sich jederzeit ausschalten oder entfernen (ab Version 2.8.6, Abschnitt 1.4).
 - **TidTil Familie** kann einmalig 14 Tage kostenlos getestet werden. Der Testzugang endet automatisch und wird nicht kostenpflichtig verlängert.
 - Käufe und Abonnements werden über **Apple StoreKit/App Store** abgewickelt.
 - Die **App-Sperre** mit Face ID, Touch ID oder Gerätecode ist standardmäßig aus. Die Prüfung übernimmt iOS; TidTil erhält keine biometrischen Daten.
@@ -74,11 +75,12 @@ Im eigenen Profil können folgende Daten gespeichert werden:
 
 - Name,
 - frei gewählter Text für die Startkarte,
-- optionales Profilfoto.
+- optionales Profilfoto,
+- optionales eigenes Foto für „Zeit für uns“ (ab Version 2.8.6, siehe 1.4).
 
 Versionen vor 2.4 konnten im Profil auch eine Telefonnummer und eine E-Mail-Adresse speichern. Ab Version 2.6 leert TidTil diese beiden Felder beim Start der App; die Leerung wird auch über iCloud synchronisiert.
 
-Diese Profildaten werden grundsätzlich dem privaten CloudKit-Bereich des jeweiligen Nutzers zugeordnet. Wenn du einen gemeinsamen Familienkalender verwendest, wird dein **Profilname zusätzlich im gemeinsamen Familienbereich veröffentlicht**, damit andere Familienmitglieder dich in der Teilnehmerliste erkennen können. Profilfoto und Startkartentext werden durch diese Namensveröffentlichung nicht automatisch für Familienmitglieder freigegeben.
+Diese Profildaten werden grundsätzlich dem privaten CloudKit-Bereich des jeweiligen Nutzers zugeordnet. Wenn du einen gemeinsamen Familienkalender verwendest, wird dein **Profilname zusätzlich im gemeinsamen Familienbereich veröffentlicht**, damit andere Familienmitglieder dich in der Teilnehmerliste erkennen können. Profilfoto und Startkartentext werden durch diese Namensveröffentlichung nicht automatisch für Familienmitglieder freigegeben. Das eigene Foto für „Zeit für uns“ sieht nur dein Partner, und nur, wenn du es teilst.
 
 ### CloudKit-Teilnehmerdaten
 
@@ -115,7 +117,7 @@ Es gibt kein Tracking zu Werbezwecken und keine Drittanbieter-SDKs. Für den kos
 
 ### Abo-Statistik (freiwillig, standardmäßig aus)
 
-In der App findest du unter „Daten & Freigabe“ den Schalter **„Abo-Statistik teilen“**. Er ist standardmäßig **aus**. Nur wenn du ihn einschaltest, sendet die App zu den folgenden vier Ereignissen kurze Einträge an die öffentliche Datenbank unseres iCloud-Containers. Dasselbe Ereignis mit denselben Angaben meldet sie höchstens einmal pro Kalendertag. Unterscheiden sich die Angaben, etwa weil du die Abo-Seite von zwei verschiedenen Stellen aus öffnest, kann es mehrere Meldungen am selben Tag geben.
+In der App findest du unter „Datenschutz & Daten“ den Schalter **„Abo-Statistik teilen“**. Er ist standardmäßig **aus**. Nur wenn du ihn einschaltest, sendet die App zu den folgenden vier Ereignissen kurze Einträge an die öffentliche Datenbank unseres iCloud-Containers. Dasselbe Ereignis mit denselben Angaben meldet sie höchstens einmal pro Kalendertag. Unterscheiden sich die Angaben, etwa weil du die Abo-Seite von zwei verschiedenen Stellen aus öffnest, kann es mehrere Meldungen am selben Tag geben.
 
 - die Abo-Seite wurde geöffnet (mit der Angabe, von wo aus),
 - der kostenlose Test wurde gestartet,
@@ -142,6 +144,28 @@ Für die Auswahl eines Profilfotos verwendet TidTil Apples **System-Fotoauswahl 
 
 Das gewählte Bild wird für das Profil verkleinert und in den Profildaten gespeichert. Es wird nicht an einen eigenen TidTil-Server übertragen.
 
+### „Zeit für uns“: Einladungen, Nachrichten und Fotos
+
+Für die Date-Einladung („Zeit für uns“) legt TidTil eine **eigene CloudKit-Freigabe nur für zwei Personen** an. Einladung, Antwort und der daraus entstehende Termin liegen in einem eigenen Bereich, auf den ausschließlich du und die eingeladene Person Zugriff haben. Andere Familienmitglieder sehen ihn nicht, weil CloudKit ihnen diese Daten gar nicht ausliefert. Auch wir können die Inhalte nicht einsehen.
+
+**Einladung und Nachrichten.** Gespeichert werden der vorgeschlagene Zeitraum, gegebenenfalls ein Gegenvorschlag, eine optionale Nachricht zur Einladung, der Status (offen, Gegenvorschlag, Zusage, Absage), Zeitstempel und die technischen Teilnehmerkennungen der beiden Personen. Ab Version 2.8.6 könnt ihr auch zu einem Gegenvorschlag eine Nachricht schreiben; auch sie ist freiwillig. Offene Einladungen, deren Zeitpunkt vorbei ist, löscht die App automatisch; abgeschlossene Einladungen nach 30 Tagen. Die Nachrichten werden jeweils mit gelöscht.
+
+**Dein Foto (ab Version 2.8.6).** Du kannst deinem Partner bei „Zeit für uns“ ein Foto von dir zeigen. Das ist freiwillig. Ohne Foto steht dort dein Anfangsbuchstabe.
+
+- **Auswahl:** Das geht unter „Meine Familie“ oder direkt in einer Einladung. Wählst du zum ersten Mal ein Foto aus, gibst du es damit für deinen Partner frei. Darauf weist die App vor der Auswahl hin. Das Profilfoto auf deiner Startseite ist davon getrennt und wird hier nicht geteilt.
+- **Was geteilt wird:** TidTil speichert das Foto verkleinert und ohne Aufnahmeort, Kameradaten und Aufnahmezeit in deinem Profil, also auf dem Gerät und in deinem privaten iCloud-Bereich. Dein Partner bekommt eine Kopie davon im gemeinsamen Bereich für zwei Personen. Gibt es diesen Bereich noch nicht, wird sie mit eurer ersten Einladung geteilt. War iCloud beim Auswählen nicht erreichbar, holt TidTil das nach, wenn du die App wieder öffnest.
+- **Ausschalten:** Schaltest du unter „Meine Familie“ den Schalter „Mein Profilbild zeigen“ aus, löscht TidTil die geteilte Kopie. Das Foto in deinem eigenen Profil bleibt, bis du es entfernst.
+- **Löschen:** Mit „Foto entfernen“ löscht TidTil das Foto aus deinem Profil und die geteilte Kopie. Auch wenn du einen anderen Partner auswählst, wird die geteilte Kopie gelöscht.
+- **Ohne Internetverbindung** verschwindet das Foto beim Partner erst, wenn sich beide Geräte wieder mit iCloud abgeglichen haben. Bildschirmfotos, die dein Partner gemacht hat, kann TidTil nicht löschen.
+
+**Verschlüsselung.** Das Foto und die Nachricht, die die eingeladene Person zu einem Gegenvorschlag schreibt, legt TidTil in iCloud in zusätzlich verschlüsselten Feldern ab. Für die übrigen Angaben, auch für die Nachricht der einladenden Person, gilt die Standardverschlüsselung von iCloud.
+
+**Freigabe beenden.** Unter „Datenschutz & Daten“ kannst du eine Date-Freigabe beenden. Hast du den gemeinsamen Bereich angelegt, wird er mit allen Einladungen, Nachrichten, Terminen und Fotos für euch beide gelöscht. Hat ihn die andere Person angelegt, verlässt du ihn: Dein Foto wird dort gelöscht, Einladungen, Nachrichten und Termine behält die andere Person. Wählst du nur einen anderen Partner aus, bleibt die frühere Freigabe bestehen, bis du sie beendest.
+
+**Mitteilungen.** Über neue Einladungen und Antworten informiert dich TidTil mit einer **iOS-Mitteilung**. Ab Version 2.8.6 stellt Apple sie über iCloud auch zu, wenn die App geschlossen ist; den genauen Text erstellt TidTil auf deinem Gerät. Die Mitteilung kann den Namen der anderen Person, die Art der Antwort, Datum und Uhrzeit enthalten, aber weder eure Nachrichten noch Fotos. Eine Zahl am App-Symbol zeigt, wie viele Einladungen auf deine Antwort warten. Dafür merkt sich TidTil auf dem Gerät technische Kennungen dieser Einladungen.
+
+Versionen vor 2.7 haben für Date-Einladungen zusätzlich einen kurzen Datensatz (Hash der Empfänger-Kennung, Art, Zeitstempel) in der öffentlichen Datenbank unseres iCloud-Containers angelegt. Die aktuelle Version legt solche Datensätze nicht mehr an und meldet beim Start die dafür früher eingerichteten CloudKit-Abos ab.
+
 ### Kalenderimport aus Apple Kalender (ab Version 2.6)
 
 Mit dem Kalenderimport kannst du Termine aus Apples Kalender-App in TidTil übernehmen. Dafür nutzt TidTil Apples Schnittstelle **EventKit**. Erst wenn du im Import auf „Zugriff erlauben“ tippst, fragt iOS, ob TidTil auf deine Kalender zugreifen darf. Ohne diese Erlaubnis liest TidTil keine Kalenderdaten. Du kannst sie jederzeit in den iOS-Einstellungen unter TidTil widerrufen.
@@ -158,15 +182,12 @@ TidTil verwendet Apples Benachrichtigungssystem für:
 
 - selbst gewählte Erinnerungen an Termine,
 - Hinweise auf neu synchronisierte Familientermine, die dich betreffen,
-- auf Wunsch einen Tagesüberblick (standardmäßig aus, einschaltbar unter „Daten & Freigabe“): eine lokale Mitteilung am Morgen mit allem, was heute ansteht. An freien Tagen bleibt sie still.
+- Hinweise auf Einladungen und Antworten bei „Zeit für uns“ (siehe 1.4),
+- auf Wunsch einen Tagesüberblick (standardmäßig aus, einschaltbar unter „Mitteilungen“): eine lokale Mitteilung am Morgen mit allem, was heute ansteht. An freien Tagen bleibt sie still.
 
 Diese Mitteilungen werden auf dem Gerät über `UNUserNotificationCenter` erstellt. Inhalte können den Termintitel, Datum, Uhrzeit und gegebenenfalls den Namen des Familienmitglieds enthalten, das den Termin angelegt hat.
 
 CloudKit kann die App über System- bzw. Hintergrundbenachrichtigungen über Änderungen informieren. TidTil betreibt dafür keinen eigenen Push-Server.
-
-Für die Date-Einladung („Zeit für uns“) legt TidTil eine **eigene CloudKit-Freigabe nur für zwei Personen** an. Einladung, Antwort und der daraus entstehende Termin liegen in einem eigenen Bereich, auf den ausschließlich du und die eingeladene Person Zugriff haben. Andere Familienmitglieder sehen ihn nicht, weil CloudKit ihnen diese Daten gar nicht ausliefert. Gespeichert werden der vorgeschlagene Zeitraum, gegebenenfalls ein Gegenvorschlag, eine optionale Nachricht, der Status (offen, Gegenvorschlag, Zusage, Absage), Zeitstempel und die technischen Teilnehmerkennungen der beiden Personen. Über neue Einladungen und Antworten informiert dich TidTil mit einer **lokalen iOS-Mitteilung**. Offene Einladungen, deren Zeitpunkt vorbei ist, löscht die App automatisch; abgeschlossene Einladungen nach 30 Tagen.
-
-Versionen vor 2.7 haben für Date-Einladungen zusätzlich einen kurzen Datensatz (Hash der Empfänger-Kennung, Art, Zeitstempel) in der öffentlichen Datenbank unseres iCloud-Containers angelegt. Die aktuelle Version legt solche Datensätze nicht mehr an und meldet beim Start die dafür früher eingerichteten CloudKit-Abos ab.
 
 Die Berechtigung für Mitteilungen wird über den iOS-Systemdialog erteilt. Hinweise auf neue Familientermine können zusätzlich in den TidTil-Einstellungen deaktiviert werden.
 
@@ -221,6 +242,7 @@ Die aktuelle App-Version behandelt Daten insbesondere wie folgt:
 - Einzelne Termine können direkt in der App gelöscht werden.
 - „Alle meine Termine löschen“ entfernt die eigenen Termine aus dem privaten Bereich.
 - „App vollständig zurücksetzen“ entfernt bzw. leert die eigenen Termine, eigenen Personen-Einträge und Profildaten. Daten anderer Teilnehmer im gemeinsamen Kalender werden dadurch nicht pauschal gelöscht.
+- **„Zeit für uns“:** Wann Einladungen, Nachrichten und dein Foto gelöscht werden, steht in Abschnitt 1.4. „App vollständig zurücksetzen“ entfernt auch dein Foto samt geteilter Kopie und beendet deine Date-Freigaben. Löschst du nur die App, bleibt die geteilte Kopie bei deinem Partner. Schalte das Foto vorher aus, wenn du das nicht möchtest.
 - Eine bestehende CloudKit-Freigabe muss gegebenenfalls zusätzlich über die Familien-/Freigabeverwaltung beendet oder verlassen werden.
 - Das bloße Löschen der App vom iPhone bedeutet **nicht zwingend**, dass bereits in iCloud/CloudKit gespeicherte Daten gelöscht werden.
 - Beginn, Ende und Status des Testzugangs werden so lange gespeichert, wie dies für seine Bereitstellung und Abwicklung erforderlich ist. Dieselbe Speicherung ermöglicht uns die oben beschriebene Zählung in der Summe. Die Information, dass der einmalige Testzugang bereits verwendet wurde, bleibt gespeichert, solange dies erforderlich ist, um eine erneute Nutzung zu verhindern. Gesetzliche Löschungsansprüche bleiben unberührt.
@@ -279,7 +301,7 @@ Die Diagnose enthält keine Namen und keine Termininhalte, das Mitteilungs-Token
 
 ### 1.15 App-Sperre (Face ID, Touch ID oder Gerätecode)
 
-Unter „Daten & Freigabe“ kannst du TidTil mit Face ID, Touch ID, Optic ID oder dem Gerätecode schützen. Die App-Sperre ist **standardmäßig aus**.
+Unter „App-Sperre“ in den App-Einstellungen kannst du TidTil mit Face ID, Touch ID, Optic ID oder dem Gerätecode schützen. Die App-Sperre ist **standardmäßig aus**.
 
 - Die Prüfung übernimmt iOS über Apples Schnittstelle **LocalAuthentication**. TidTil erhält nur das Ergebnis „erfolgreich“ oder „nicht erfolgreich“. **Gesichts- oder Fingerabdruckdaten erhält TidTil nie**; sie verlassen das Gerät nicht.
 - Es wird immer mit Rückfall auf den Gerätecode geprüft. Ohne Gerätecode lässt sich die Sperre nicht einschalten; wird der Code später entfernt, schaltet sie sich beim nächsten Öffnen aus.
@@ -328,6 +350,7 @@ Technisch erforderliche Daten können – abhängig von der genutzten Funktion �
 
 - **Apple** für iCloud, CloudKit, CloudKit Sharing, Push-/Systembenachrichtigungen, Siri/Kurzbefehle und StoreKit/App Store,
 - **von dir eingeladene Familienmitglieder** für gemeinsam freigegebene Kalenderdaten,
+- **die Person, die du als Partner auswählst oder deren Date-Einladung du erhältst**, für Einladungen, Nachrichten, Termine und dein freigegebenes Foto bei „Zeit für uns“,
 - **GitHub** für das Hosting dieser Website,
 - **unser E-Mail-Anbieter** für den Versand und Empfang von Nachrichten.
 
@@ -344,7 +367,7 @@ Soweit die DSGVO anwendbar ist, stützen wir die Verarbeitung insbesondere auf:
 - **Art. 6 Abs. 1 lit. f DSGVO**, soweit die Verarbeitung zur sicheren und zuverlässigen Bereitstellung der Website oder zur Bearbeitung allgemeiner Anfragen erforderlich ist,
 - **Art. 6 Abs. 1 lit. f DSGVO**, soweit Beginn und Status der Datensätze zum Testzugang in der Summe ausgewertet werden, um zu zählen, wie viele Tests gestartet und in ein Abo umgewandelt wurden.
 
-Soweit eine Verarbeitung ausschließlich durch eine freiwillige Funktion ausgelöst wird – etwa das Auswählen eines Profilfotos, das Aktivieren einer Erinnerung, das Übernehmen von Terminen aus Apple Kalender, das Einladen von Familienmitgliedern, das Hinzufügen eines Widgets, das Eintragen per Siri oder das Einschalten der App-Sperre – erfolgt die Verarbeitung nur, wenn du diese Funktion aktiv nutzt.
+Soweit eine Verarbeitung ausschließlich durch eine freiwillige Funktion ausgelöst wird – etwa das Auswählen eines Profilfotos, das Teilen eines Fotos oder einer Nachricht bei „Zeit für uns“, das Aktivieren einer Erinnerung, das Übernehmen von Terminen aus Apple Kalender, das Einladen von Familienmitgliedern, das Hinzufügen eines Widgets, das Eintragen per Siri oder das Einschalten der App-Sperre – erfolgt die Verarbeitung nur, wenn du diese Funktion aktiv nutzt.
 
 ## 5. Deine Rechte
 

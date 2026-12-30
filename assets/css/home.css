@@ -56,7 +56,6 @@ b,strong{font-weight:600}
 .glass{position:relative;height:100%;border-radius:42px;overflow:hidden;background:#F4EEE4;color:#2F2822}
 .layer{isolation:isolate;position:absolute;inset:0 0 auto;width:100%;height:100%}
 #shot-who,#shot-us,#demo{opacity:0}
-#shot-us{background:#F4EEE4;overflow:hidden}#shot-us img{position:absolute;left:-14px;top:-10px;width:310px;max-width:none;height:auto}
 .cal-head{position:absolute;inset:0 0 auto;z-index:3;padding:30px 20px 13px;background:#F4EEE4;border-bottom:1px solid #DED4C5;font:600 1.75rem/1 var(--serif);letter-spacing:-.03em}
 .cal{--h:68px;position:absolute;inset:74px 0 auto;height:1160px;will-change:transform}
 .hour,.event,.now{position:absolute;top:calc((var(--t) - 6)*var(--h) + 14px)}

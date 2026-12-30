@@ -26,6 +26,7 @@ Der er på nuværende tidspunkt ikke udpeget en databeskyttelsesrådgiver, da vi
 - Der er **ingen tredjeparts-SDK'er**.
 - Til **kalenderimporten** læser TidTil kun Apple Kalender på din enhed med din tilladelse. Kun **titel, start og slut** for de aftaler, du vælger, overføres, fra version 2.8 også **sted og noter**. Intet af det sendes til os.
 - Påmindelser og beskeder om nye familieaftaler oprettes som **lokale iOS-notifikationer**.
+- **„Tid til os“** er kun synlig for dig og din partner. Et foto af dig er **frivilligt** og kan altid slås fra eller fjernes (fra version 2.8.6, afsnit 1.4).
 - **TidTil Familie** kan prøves gratis én gang i 14 dage. Prøveadgangen slutter automatisk og bliver ikke til et betalt abonnement.
 - Køb og abonnementer håndteres via **Apple StoreKit/App Store**.
 - **App-låsen** med Face ID, Touch ID eller enhedens kode er slået fra som standard. Kontrollen udføres af iOS; TidTil modtager ingen biometriske data.
@@ -74,11 +75,12 @@ Din egen profil kan indeholde:
 
 - navn,
 - en valgfri tekst til startkortet,
-- valgfrit profilbillede.
+- valgfrit profilbillede,
+- valgfrit foto af dig selv til „Tid til os“ (fra version 2.8.6, se 1.4).
 
 Versioner før 2.4 kunne også gemme et telefonnummer og en e-mailadresse i profilen. Fra version 2.6 tømmer TidTil disse to felter, når appen starter; tømningen synkroniseres også via iCloud.
 
-Disse profildata er som udgangspunkt knyttet til brugerens private CloudKit-område. Når du bruger en delt familiekalender, offentliggøres dit **profilnavn desuden i familiens delte område**, så andre familiemedlemmer kan genkende dig på deltagerlisten. Denne navnedeling deler ikke automatisk dit profilbillede eller teksten på startkortet med familien.
+Disse profildata er som udgangspunkt knyttet til brugerens private CloudKit-område. Når du bruger en delt familiekalender, offentliggøres dit **profilnavn desuden i familiens delte område**, så andre familiemedlemmer kan genkende dig på deltagerlisten. Denne navnedeling deler ikke automatisk dit profilbillede eller teksten på startkortet med familien. Dit eget foto til „Tid til os“ ses kun af din partner, og kun hvis du deler det.
 
 ### CloudKit-deltagerdata
 
@@ -142,6 +144,28 @@ TidTil bruger Apples **system-billedvælger (PhotosPicker)** til valg af profilb
 
 Det valgte billede skaleres ned til brug som profilbillede og gemmes sammen med profildataene. Det uploades ikke til en egen TidTil-server.
 
+### „Tid til os“: invitationer, beskeder og fotos
+
+Til date-invitationen („Tid til os“) opretter TidTil en **separat CloudKit-deling kun for to personer**. Invitation, svar og den aftale, der opstår deraf, ligger i et eget område, som kun du og den inviterede person har adgang til. Andre familiemedlemmer kan ikke se det, fordi CloudKit slet ikke leverer disse data til dem. Vi kan heller ikke se indholdet.
+
+**Invitation og beskeder.** Der gemmes det foreslåede tidsrum, eventuelt et modforslag, en valgfri besked til invitationen, status (åben, modforslag, accepteret, afslået), tidsstempler og de to personers tekniske deltager-id'er. Fra version 2.8.6 kan I også skrive en besked til et modforslag; det er ligeledes frivilligt. Appen sletter automatisk åbne invitationer, hvis tidspunkt er passeret, og afsluttede invitationer efter 30 dage. Beskederne slettes sammen med dem.
+
+**Dit foto (fra version 2.8.6).** Du kan vise din partner et foto af dig selv i „Tid til os“. Det er frivilligt. Uden foto vises dit forbogstav.
+
+- **Valg:** Det kan du gøre under „Min familie“ eller direkte i en invitation. Når du vælger et foto første gang, deler du det med din partner. Det oplyser appen om, før du vælger. Profilbilledet på din startside er adskilt fra dette og deles ikke her.
+- **Hvad der deles:** TidTil gemmer fotoet i din profil, dvs. på enheden og i dit private iCloud-område, i formindsket udgave og uden sted, kameradata og optagelsestidspunkt. Din partner får en kopi af det i det fælles område for to personer. Findes området ikke endnu, deles kopien med jeres første invitation. Var iCloud ikke tilgængelig, da du valgte fotoet, deler TidTil det, næste gang du åbner appen.
+- **Slå fra:** Slår du „Vis mit profilbillede“ fra under „Min familie“, sletter TidTil den delte kopi. Fotoet i din egen profil bliver liggende, indtil du fjerner det.
+- **Slet:** Med „Fjern foto“ sletter TidTil fotoet fra din profil og den delte kopi. Den delte kopi slettes også, hvis du vælger en anden partner.
+- **Uden internetforbindelse** forsvinder fotoet først hos din partner, når begge enheder igen er synkroniseret med iCloud. TidTil kan ikke slette skærmbilleder, som din partner har taget.
+
+**Kryptering.** TidTil gemmer fotoet og den besked, som den inviterede person skriver til et modforslag, i ekstra krypterede felter i iCloud. For de øvrige oplysninger, også beskeden fra den person, der inviterer, gælder iClouds standardkryptering.
+
+**Afslut delingen.** Du kan afslutte en datedeling under „Privatliv & data“. Har du oprettet det fælles område, slettes det for jer begge med alle invitationer, beskeder, aftaler og fotos. Har den anden person oprettet det, forlader du det: Dit foto slettes dér, mens den anden person beholder invitationer, beskeder og aftaler. Vælger du blot en anden partner, består den tidligere deling, indtil du afslutter den.
+
+**Notifikationer.** TidTil giver dig besked om nye invitationer og svar med en **iOS-notifikation**. Fra version 2.8.6 leverer Apple den også via iCloud, når appen er lukket; TidTil danner den præcise tekst på din enhed. Notifikationen kan indeholde den anden persons navn, svarets art, dato og tidspunkt, men hverken jeres beskeder eller fotos. Et tal på appikonet viser, hvor mange invitationer der venter på dit svar. Til det gemmer TidTil tekniske id'er for disse invitationer på enheden.
+
+Versioner før 2.7 oprettede derudover en kort post for date-invitationer (hash af modtagerens identifikator, art, tidsstempel) i den offentlige database i vores iCloud-container. Den aktuelle version opretter ikke længere sådanne poster og afmelder ved start de CloudKit-abonnementer, der tidligere blev oprettet til dem.
+
 ### Kalenderimport fra Apple Kalender (fra version 2.6)
 
 Med kalenderimporten kan du overføre aftaler fra Apples Kalender-app til TidTil. TidTil bruger hertil Apples grænseflade **EventKit**. Først når du trykker på „Tillad adgang“ i importen, spørger iOS, om TidTil må få adgang til dine kalendere. Uden denne tilladelse læser TidTil ingen kalenderdata. Du kan til enhver tid tilbagekalde den i iOS-indstillingerne under TidTil.
@@ -158,15 +182,12 @@ TidTil bruger Apples notifikationssystem til:
 
 - påmindelser, som du selv vælger til aftaler,
 - beskeder om nye synkroniserede familieaftaler, der vedrører dig,
-- efter ønske et dagsoverblik (slået fra som standard, kan slås til under „Data & deling“): en lokal notifikation om morgenen med alt, hvad der er på programmet i dag. På fridage forbliver den stille.
+- beskeder om invitationer og svar i „Tid til os“ (se 1.4),
+- efter ønske et dagsoverblik (slået fra som standard, kan slås til under „Notifikationer“): en lokal notifikation om morgenen med alt, hvad der er på programmet i dag. På fridage forbliver den stille.
 
 Disse notifikationer oprettes på enheden via `UNUserNotificationCenter`. Indholdet kan omfatte aftalens titel, dato, tidspunkt og eventuelt navnet på det familiemedlem, der oprettede aftalen.
 
 CloudKit kan vække appen via system-/baggrundsnotifikationer, når der sker ændringer. TidTil driver ikke en egen push-server til dette formål.
-
-Til date-invitationen („Tid til os“) opretter TidTil en **separat CloudKit-deling kun for to personer**. Invitation, svar og den aftale, der opstår deraf, ligger i et eget område, som kun du og den inviterede person har adgang til. Andre familiemedlemmer kan ikke se det, fordi CloudKit slet ikke leverer disse data til dem. Der gemmes det foreslåede tidsrum, eventuelt et modforslag, en valgfri besked, status (åben, modforslag, accepteret, afslået), tidsstempler og de to personers tekniske deltager-id'er. TidTil giver dig besked om nye invitationer og svar med en **lokal iOS-notifikation**. Appen sletter automatisk åbne invitationer, hvis tidspunkt er passeret, og afsluttede invitationer efter 30 dage.
-
-Versioner før 2.7 oprettede derudover en kort post for date-invitationer (hash af modtagerens identifikator, art, tidsstempel) i den offentlige database i vores iCloud-container. Den aktuelle version opretter ikke længere sådanne poster og afmelder ved start de CloudKit-abonnementer, der tidligere blev oprettet til dem.
 
 Tilladelse til notifikationer gives via iOS' systemdialog. Beskeder om nye familieaftaler kan desuden deaktiveres i TidTils indstillinger.
 
@@ -221,6 +242,7 @@ Den nuværende appversion håndterer data blandt andet således:
 - Enkeltstående aftaler kan slettes direkte i appen.
 - “Slet alle mine aftaler” fjerner dine egne aftaler fra det private område.
 - “Nulstil appen helt” fjerner eller nulstiller dine egne aftaler, egne personposter og profildata. Andre deltageres data i den fælles kalender slettes ikke generelt af denne funktion.
+- **„Tid til os“:** I afsnit 1.4 kan du se, hvornår invitationer, beskeder og dit foto slettes. “Nulstil appen helt” fjerner også dit foto og den delte kopi og afslutter dine datedelinger. Sletter du kun appen, bliver den delte kopi hos din partner. Slå fotoet fra først, hvis du ikke ønsker det.
 - En eksisterende CloudKit-deling skal eventuelt også afsluttes eller forlades via familie-/delingsadministrationen.
 - Hvis du blot sletter appen fra din iPhone, betyder det **ikke nødvendigvis**, at data, der allerede er gemt i iCloud/CloudKit, slettes.
 - Prøveadgangens start, slutning og status gemmes, så længe det er nødvendigt for at levere og administrere den. Den samme opbevaring gør det muligt for os at foretage den samlede optælling, der er beskrevet ovenfor. Oplysningen om, at engangsprøven allerede er blevet brugt, gemmes, så længe det er nødvendigt for at forhindre gentagen brug. Lovbestemte rettigheder til sletning berøres ikke.
@@ -279,7 +301,7 @@ Diagnosen indeholder ingen navne og intet aftaleindhold, aldrig notifikations-to
 
 ### 1.15 App-lås (Face ID, Touch ID eller enhedens kode)
 
-Under „Data & deling“ kan du beskytte TidTil med Face ID, Touch ID, Optic ID eller enhedens kode. App-låsen er **slået fra som standard**.
+Under „Applås“ i appindstillingerne kan du beskytte TidTil med Face ID, Touch ID, Optic ID eller enhedens kode. App-låsen er **slået fra som standard**.
 
 - Kontrollen udføres af iOS via Apples grænseflade **LocalAuthentication**. TidTil modtager kun resultatet „lykkedes“ eller „lykkedes ikke“. **TidTil modtager aldrig ansigts- eller fingeraftryksdata**; de forlader ikke enheden.
 - Der kontrolleres altid med enhedens kode som reserve. Uden kode kan låsen ikke slås til; fjernes koden senere, slår låsen sig selv fra, næste gang appen åbnes.
@@ -328,6 +350,7 @@ Afhængigt af den anvendte funktion kan teknisk nødvendige data især blive beh
 
 - **Apple** til iCloud, CloudKit, CloudKit Sharing, push-/systemnotifikationer, Siri/Genveje og StoreKit/App Store,
 - **familiemedlemmer, du inviterer**, for fælles delte kalenderdata,
+- **den person, du vælger som partner, eller hvis date-invitation du modtager**, for invitationer, beskeder, aftaler og det foto, du deler i „Tid til os“,
 - **GitHub** til hosting af denne hjemmeside,
 - **vores e-mailudbyder** til at sende og modtage beskeder.
 
@@ -344,7 +367,7 @@ Når GDPR finder anvendelse, baserer vi især behandlingen på:
 - **GDPR artikel 6, stk. 1, litra f**, når behandlingen er nødvendig for sikker og pålidelig drift af hjemmesiden eller behandling af generelle henvendelser,
 - **GDPR artikel 6, stk. 1, litra f**, når start og status for prøveadgangens poster opgøres samlet for at tælle, hvor mange prøver der er startet, og hvor mange der er blevet til et abonnement.
 
-Når behandling alene udløses af en valgfri funktion – f.eks. valg af profilbillede, aktivering af en påmindelse, overførsel af aftaler fra Apple Kalender, invitation af familiemedlemmer, tilføjelse af en widget, oprettelse af en aftale med Siri eller aktivering af app-låsen – sker behandlingen kun, når du aktivt bruger funktionen.
+Når behandling alene udløses af en valgfri funktion – f.eks. valg af profilbillede, deling af et foto eller en besked i „Tid til os“, aktivering af en påmindelse, overførsel af aftaler fra Apple Kalender, invitation af familiemedlemmer, tilføjelse af en widget, oprettelse af en aftale med Siri eller aktivering af app-låsen – sker behandlingen kun, når du aktivt bruger funktionen.
 
 ## 5. Dine rettigheder
 
