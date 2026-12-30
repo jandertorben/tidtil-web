@@ -11,12 +11,8 @@
   {{ $shareTitle = printf "%s – %s" .Site.Title .Params.ui.label }}
   {{ $shareDescription = .Params.ui.lead }}
 {{ end }}
-{{ $ogImage := printf "img/og-familie-%s.jpg" .Site.Language.Lang | absURL }}
+{{ $ogImage := printf "img/og-landschaft-%s.jpg" .Site.Language.Lang | absURL }}
 {{ $ogImageAlt := i18n "og_image_alt" }}
-{{ if and .IsHome (eq .Site.Language.Lang "de") }}
-  {{ $ogImage = "img/share-tidtil-oma-de.jpg" | absURL }}
-  {{ $ogImageAlt = "Ein Kalender. Für eure Familie. Der TidTil-Termin „Mittag mit Oma“ um 12:30 Uhr neben einem KI-generierten Bild von Oma und Enkelin beim Pastaessen." }}
-{{ end }}
 {{ $localeMap := dict "de" "de_DE" "en" "en_GB" "da" "da_DK" }}
 {{ $ogLocale := index $localeMap .Site.Language.Lang | default .Site.Language.Lang }}
 
